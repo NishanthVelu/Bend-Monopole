@@ -1,0 +1,77 @@
+{
+  "experiment": "uniform_mesh_convergence_and_graded_feed_candidate_audit",
+  "timestamp": "20261105_144442_229964",
+  "solver_version": "adjacent-near-singular-pec-vector-v2",
+  "solver_sha256_before": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_sha256_after": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_unchanged": true,
+  "frequency_hz": 1000000000.0,
+  "vertical_length_mm": 60.0,
+  "horizontal_length_mm": 25.0,
+  "bend_angle_deg": 90.0,
+  "wire_radius_mm": 1.0,
+  "quadrature_order": 32,
+  "include_pec_image": true,
+  "image_scalar_sign": -1.0,
+  "feed_model": "uniform_fixed_5mm",
+  "feed_support_mm": 5.0,
+  "cases": [
+    {
+      "name": "uniform_1p25mm",
+      "kind": "uniform",
+      "step_mm": 1.25
+    },
+    {
+      "name": "uniform_0p8333mm",
+      "kind": "uniform",
+      "step_mm": 0.8333333333333334
+    },
+    {
+      "name": "uniform_0p625mm",
+      "kind": "uniform",
+      "step_mm": 0.625
+    },
+    {
+      "name": "uniform_0p5mm_reference",
+      "kind": "uniform",
+      "step_mm": 0.5
+    },
+    {
+      "name": "graded_C_feed_0p625mm",
+      "kind": "feed_graded",
+      "feed_step_mm": 0.625
+    },
+    {
+      "name": "graded_E_feed_0p5mm",
+      "kind": "feed_graded",
+      "feed_step_mm": 0.5
+    }
+  ],
+  "reference_note": "Uniform 0.5 mm is a numerical comparison reference, not validated ground truth.",
+  "feed_port_note": "Synthetic fixed-support work-conjugate port; not a coaxial feed model.",
+  "region_definitions_arclength_mm": {
+    "feed_0_5mm": [
+      0.0,
+      5.0
+    ],
+    "vertical_5_55mm": [
+      5.0,
+      55.0
+    ],
+    "bend_55_65mm": [
+      55.0,
+      65.0
+    ],
+    "horizontal_65_85mm": [
+      65.0,
+      85.0
+    ]
+  },
+  "limitations": [
+    "Thin-wire equivalent-radius model, not finite-width strip EFIE.",
+    "PEC image formulation is not independently physically validated.",
+    "Small linear residuals do not establish physical correctness.",
+    "Finite mesh comparisons do not establish asymptotic convergence.",
+    "Uniform 0.5 mm is a comparison reference, not independently validated ground truth."
+  ]
+}

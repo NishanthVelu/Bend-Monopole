@@ -1,0 +1,65 @@
+{
+  "status": "EXPERIMENTAL_SURROGATE_METRICS",
+  "dataset_status": "EXPERIMENTAL_UNVALIDATED_SOLVER_LABELS",
+  "checkpoint": "C:\\Users\\NIB8KOR\\WorkSpace\\PDE\\Bend_Monopole_PDE\\checkpoints\\cno\\bend_monopole_cno_masked.pt",
+  "experiment": "geometry-masked conductor-loss",
+  "output_mask_applied": true,
+  "n_total_samples": 20,
+  "n_validation_samples": 4,
+  "validation_indices": [
+    15,
+    9,
+    14,
+    7
+  ],
+  "input_shape": [
+    20,
+    6,
+    64,
+    64
+  ],
+  "target_shape": [
+    20,
+    2,
+    64,
+    64
+  ],
+  "prediction_shape": [
+    4,
+    2,
+    64,
+    64
+  ],
+  "metrics": {
+    "overall": {
+      "mse": 2.584931392708861e-05,
+      "rmse": 0.0050842220572166795,
+      "mae": 0.0005373980168501546,
+      "relative_l2": 2.405437603013103,
+      "n_weighted_elements": 32768
+    },
+    "conductor_only": {
+      "mse": 0.0014356446080726094,
+      "rmse": 0.03788990113569326,
+      "mae": 0.029846539349399775,
+      "relative_l2": 2.405437603013103,
+      "n_weighted_elements": 590
+    },
+    "zero_baseline_overall": {
+      "mse": 4.467461610809513e-06,
+      "rmse": 0.0021136370574934365,
+      "mae": 0.0001675505124820731,
+      "relative_l2": 1.0,
+      "n_weighted_elements": 32768
+    },
+    "zero_baseline_conductor_only": {
+      "mse": 0.0002481182746830612,
+      "rmse": 0.015751770525342896,
+      "mae": 0.009305585072902663,
+      "relative_l2": 1.0,
+      "n_weighted_elements": 590
+    }
+  },
+  "physical_validation": "NOT_ESTABLISHED",
+  "note": "These metrics measure agreement with the supplied dataset labels. They do not establish physical accuracy because the dataset metadata identifies the solver labels as experimental and unvalidated. Relative L2 errors and zero-baseline comparisons must be interpreted with this limitation in mind."
+}

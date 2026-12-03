@@ -1,0 +1,434 @@
+{
+  "title": "Matrix decomposition, PEC ablation, and feed diagnostic",
+  "physical_settings": {
+    "vertical_length_mm": 65.0,
+    "horizontal_length_mm": 20.0,
+    "frequency_hz": 1000000000.0,
+    "wire_radius_mm": 1.0,
+    "bend_angle_deg": 90.0,
+    "quadrature_order": 32,
+    "voltage_V": {
+      "real": 1.0,
+      "imag": 0.0
+    }
+  },
+  "source_sha256_before": {
+    "physics/thin_wire_mpiemom.py": "51f37ba014b16159c3204b0577e9de951a8fcb9d9e3dff199b0a3c8d68be79da",
+    "data/generate_dataset.py": "4e7867ae49f4be6b4ea72bb3e2d3190e99ee56b791a4933ba92347337120aef2"
+  },
+  "source_sha256_after": {
+    "physics/thin_wire_mpiemom.py": "51f37ba014b16159c3204b0577e9de951a8fcb9d9e3dff199b0a3c8d68be79da",
+    "data/generate_dataset.py": "4e7867ae49f4be6b4ea72bb3e2d3190e99ee56b791a4933ba92347337120aef2"
+  },
+  "source_hashes_unchanged": true,
+  "decomposition_method": "Diagnostic-only reproduction of production element-pair assembly; sums verified against production PEC-on and PEC-off assembly.",
+  "meshes": {
+    "2.5": {
+      "segment_length_mm": 2.5,
+      "n_elements": 34,
+      "n_nodes": 35,
+      "matrix_dimensions": [
+        34,
+        34
+      ],
+      "quadrature_order": 32,
+      "include_pec_image": true,
+      "matrix_decomposition": {
+        "complete_matrix_frobenius_norm": 6256.696797393468,
+        "components": {
+          "direct_vector": {
+            "frobenius_norm": 22.65697583956519,
+            "relative_to_complete_matrix": 0.003621236024894807,
+            "feed_row_norm": 1.5493475137346164,
+            "feed_row_relative_to_total": 0.004114832457436652,
+            "feed_column_norm": 1.5493475137346164,
+            "feed_column_relative_to_total": 0.004114832457436651,
+            "near_feed_block_nodes_through_5mm": 3,
+            "near_feed_block_frobenius_norm": 4.959110762154523,
+            "near_feed_block_rms_per_entry": 1.6530369207181745
+          },
+          "direct_scalar": {
+            "frobenius_norm": 6453.7824799969885,
+            "relative_to_complete_matrix": 1.031499957403342,
+            "feed_row_norm": 1265.1885225031428,
+            "feed_row_relative_to_total": 3.360149192496772,
+            "feed_column_norm": 1265.1885225031428,
+            "feed_column_relative_to_total": 3.3601491924967717,
+            "near_feed_block_nodes_through_5mm": 3,
+            "near_feed_block_frobenius_norm": 2032.8808196788355,
+            "near_feed_block_rms_per_entry": 677.6269398929452
+          },
+          "image_vector": {
+            "frobenius_norm": 3.0048404663277544,
+            "relative_to_complete_matrix": 0.00048025988211216616,
+            "feed_row_norm": 1.296569821096199,
+            "feed_row_relative_to_total": 0.0034434931710829323,
+            "feed_column_norm": 1.2965698210961991,
+            "feed_column_relative_to_total": 0.0034434931710829323,
+            "near_feed_block_nodes_through_5mm": 3,
+            "near_feed_block_frobenius_norm": 1.9058910790630508,
+            "near_feed_block_rms_per_entry": 0.6352970263543503
+          },
+          "image_scalar": {
+            "frobenius_norm": 1143.1450013445694,
+            "relative_to_complete_matrix": 0.18270743147099636,
+            "feed_row_norm": 942.3297422491844,
+            "feed_row_relative_to_total": 2.502685146257658,
+            "feed_column_norm": 942.3297422491845,
+            "feed_column_relative_to_total": 2.502685146257658,
+            "near_feed_block_nodes_through_5mm": 3,
+            "near_feed_block_frobenius_norm": 1138.5139175707498,
+            "near_feed_block_rms_per_entry": 379.5046391902499
+          }
+        },
+        "symmetry": {
+          "direct_vector": {
+            "complex_symmetry_relative_defect": 7.498615552119265e-17,
+            "Hermitian_relative_defect": 1.991488651095166
+          },
+          "direct_scalar": {
+            "complex_symmetry_relative_defect": 2.1503048105083567e-16,
+            "Hermitian_relative_defect": 1.9999782567986262
+          },
+          "image_vector": {
+            "complex_symmetry_relative_defect": 9.389258138101592e-17,
+            "Hermitian_relative_defect": 1.7274612037779666
+          },
+          "image_scalar": {
+            "complex_symmetry_relative_defect": 1.8577457630953725e-16,
+            "Hermitian_relative_defect": 1.9993070825315649
+          },
+          "complete": {
+            "complex_symmetry_relative_defect": 2.226571021225262e-16,
+            "Hermitian_relative_defect": 1.9999998368614613
+          }
+        },
+        "near_feed_node_y_mm": [
+          0.0,
+          2.5,
+          5.0
+        ],
+        "near_feed_total_block_frobenius_norm": 1314.7876432409662,
+        "near_feed_total_block_rms_per_entry": 438.26254774698873,
+        "condition_number": 358.1991673350012,
+        "relative_linear_residual": 1.283996354706072e-14,
+        "zin_real_ohm": 72.64638168959686,
+        "zin_imag_ohm": 57.124861358307086,
+        "feed_current_real_A": 0.008505858498199058,
+        "feed_current_imag_A": -0.006688509133450494,
+        "feed_current_magnitude_A": 0.01082061843055358,
+        "feed_current_phase_deg": -38.179437722619944
+      },
+      "decomposition_sum_relative_error_vs_production_assembly": 2.085861481856102e-16,
+      "direct_sum_relative_error_vs_production_no_image_assembly": 1.42209833287121e-16,
+      "pec_ablation": {
+        "label": "mathematical ablation; not physically equivalent monopole model",
+        "matrix_frobenius_norm": 6445.256963606361,
+        "condition_number": 766.2513661658364,
+        "relative_linear_residual": 2.278966966296739e-14,
+        "input_resistance_ohm": 15.899690327220167,
+        "input_reactance_ohm": 43.97628452178927,
+        "feed_current_real_A": 0.007271043275119847,
+        "feed_current_imag_A": -0.020110672677033023,
+        "feed_current_magnitude_A": 0.021384742828274277,
+        "feed_current_phase_deg": -70.12246862307707,
+        "pec_on_minus_off": {
+          "delta_resistance_ohm": 56.746691362376694,
+          "delta_reactance_ohm": 13.148576836517819,
+          "delta_feed_current_real_A": 0.0012348152230792116,
+          "delta_feed_current_imag_A": 0.013422163543582529,
+          "current_profile_relative_L2": 0.912211405430235,
+          "current_profile_max_difference_A": 0.013478844268920985
+        }
+      },
+      "runtime_decomposition_plus_checks_seconds": 1.3445926000131294,
+      "feed": {
+        "feed_node": 0,
+        "feed_column": 0,
+        "excitation_nonzero_columns": [
+          0
+        ],
+        "excitation_value_V": {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        "feed_coordinate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feed_hat_support_length_mm": 2.5
+      }
+    },
+    "1.25": {
+      "segment_length_mm": 1.25,
+      "n_elements": 68,
+      "n_nodes": 69,
+      "matrix_dimensions": [
+        68,
+        68
+      ],
+      "quadrature_order": 32,
+      "include_pec_image": true,
+      "matrix_decomposition": {
+        "complete_matrix_frobenius_norm": 6442.166850692681,
+        "components": {
+          "direct_vector": {
+            "frobenius_norm": 12.165342294142105,
+            "relative_to_complete_matrix": 0.0018883929236998963,
+            "feed_row_norm": 0.5605840703121244,
+            "feed_row_relative_to_total": 0.0008050874569503112,
+            "feed_column_norm": 0.5605840703121244,
+            "feed_column_relative_to_total": 0.0008050874569503113,
+            "near_feed_block_nodes_through_5mm": 5,
+            "near_feed_block_frobenius_norm": 2.5847295847819782,
+            "near_feed_block_rms_per_entry": 0.5169459169563957
+          },
+          "direct_scalar": {
+            "frobenius_norm": 6596.0600371988,
+            "relative_to_complete_matrix": 1.0238884198551257,
+            "feed_row_norm": 1411.0173538298388,
+            "feed_row_relative_to_total": 2.026444262811677,
+            "feed_column_norm": 1411.0173538298388,
+            "feed_column_relative_to_total": 2.0264442628116774,
+            "near_feed_block_nodes_through_5mm": 5,
+            "near_feed_block_frobenius_norm": 2150.4158109761806,
+            "near_feed_block_rms_per_entry": 430.0831621952361
+          },
+          "image_vector": {
+            "frobenius_norm": 1.638436642725871,
+            "relative_to_complete_matrix": 0.0002543300539553243,
+            "feed_row_norm": 0.6506703947727742,
+            "feed_row_relative_to_total": 0.0009344656781788292,
+            "feed_column_norm": 0.6506703947727742,
+            "feed_column_relative_to_total": 0.0009344656781788294,
+            "near_feed_block_nodes_through_5mm": 5,
+            "near_feed_block_frobenius_norm": 1.1063135820795524,
+            "near_feed_block_rms_per_entry": 0.2212627164159105
+          },
+          "image_scalar": {
+            "frobenius_norm": 2284.9396550243337,
+            "relative_to_complete_matrix": 0.3546849542989794,
+            "feed_row_norm": 1883.982018613015,
+            "feed_row_relative_to_total": 2.70569638459536,
+            "feed_column_norm": 1883.982018613015,
+            "feed_column_relative_to_total": 2.7056963845953605,
+            "near_feed_block_nodes_through_5mm": 5,
+            "near_feed_block_frobenius_norm": 2283.138403490217,
+            "near_feed_block_rms_per_entry": 456.62768069804343
+          }
+        },
+        "symmetry": {
+          "direct_vector": {
+            "complex_symmetry_relative_defect": 9.038376306917081e-17,
+            "Hermitian_relative_defect": 1.9924368490572526
+          },
+          "direct_scalar": {
+            "complex_symmetry_relative_defect": 3.7440038819472087e-16,
+            "Hermitian_relative_defect": 1.9999792637861211
+          },
+          "image_vector": {
+            "complex_symmetry_relative_defect": 9.529690263382021e-17,
+            "Hermitian_relative_defect": 1.7687701079873561
+          },
+          "image_scalar": {
+            "complex_symmetry_relative_defect": 1.9172644423416248e-16,
+            "Hermitian_relative_defect": 1.9998271867685993
+          },
+          "complete": {
+            "complex_symmetry_relative_defect": 3.914056088557421e-16,
+            "Hermitian_relative_defect": 1.9999999607018422
+          }
+        },
+        "near_feed_node_y_mm": [
+          0.0,
+          1.25,
+          2.5,
+          3.75,
+          5.0
+        ],
+        "near_feed_total_block_frobenius_norm": 1633.5084096215671,
+        "near_feed_total_block_rms_per_entry": 326.70168192431345,
+        "condition_number": 520.800336703906,
+        "relative_linear_residual": 1.9833723395896627e-14,
+        "zin_real_ohm": 52.488521165984515,
+        "zin_imag_ohm": 60.42107677277953,
+        "feed_current_real_A": 0.008193967906826867,
+        "feed_current_imag_A": -0.009432316875654758,
+        "feed_current_magnitude_A": 0.0124943872078974,
+        "feed_current_phase_deg": -49.01875822070042
+      },
+      "decomposition_sum_relative_error_vs_production_assembly": 3.862763980738338e-16,
+      "direct_sum_relative_error_vs_production_no_image_assembly": 2.699555788700811e-16,
+      "pec_ablation": {
+        "label": "mathematical ablation; not physically equivalent monopole model",
+        "matrix_frobenius_norm": 6592.128724859887,
+        "condition_number": 1449.4987981886263,
+        "relative_linear_residual": 2.991205133400138e-14,
+        "input_resistance_ohm": 16.2839357341481,
+        "input_reactance_ohm": 45.96439896396961,
+        "feed_current_real_A": 0.0068480536835426814,
+        "feed_current_imag_A": -0.019329889086761656,
+        "feed_current_magnitude_A": 0.020507082955876242,
+        "feed_current_phase_deg": -70.49214908238038,
+        "pec_on_minus_off": {
+          "delta_resistance_ohm": 36.20458543183642,
+          "delta_reactance_ohm": 14.456677808809921,
+          "delta_feed_current_real_A": 0.0013459142232841855,
+          "delta_feed_current_imag_A": 0.009897572211106898,
+          "current_profile_relative_L2": 0.879232890719226,
+          "current_profile_max_difference_A": 0.012300588130297486
+        }
+      },
+      "runtime_decomposition_plus_checks_seconds": 4.970802099909633,
+      "feed": {
+        "feed_node": 0,
+        "feed_column": 0,
+        "excitation_nonzero_columns": [
+          0
+        ],
+        "excitation_value_V": {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        "feed_coordinate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feed_hat_support_length_mm": 1.25
+      }
+    }
+  },
+  "near_feed_aligned_block_differences_2p5_vs_1p25": {
+    "direct_vector": {
+      "shared_physical_y_mm": [
+        0.0,
+        2.5,
+        5.0
+      ],
+      "coarse_frobenius_norm": 4.959110762154523,
+      "fine_frobenius_norm": 1.384641287208115,
+      "difference_frobenius_norm": 3.59393547229779,
+      "relative_difference_to_coarse": 0.7247136925686204,
+      "caution": "Same nodal coordinates but mesh-dependent basis supports; coefficient comparison is diagnostic, not basis-invariant."
+    },
+    "direct_scalar": {
+      "shared_physical_y_mm": [
+        0.0,
+        2.5,
+        5.0
+      ],
+      "coarse_frobenius_norm": 2032.8808196788355,
+      "fine_frobenius_norm": 1750.6125502046116,
+      "difference_frobenius_norm": 597.8463753896056,
+      "relative_difference_to_coarse": 0.29408825623336654,
+      "caution": "Same nodal coordinates but mesh-dependent basis supports; coefficient comparison is diagnostic, not basis-invariant."
+    },
+    "image_vector": {
+      "shared_physical_y_mm": [
+        0.0,
+        2.5,
+        5.0
+      ],
+      "coarse_frobenius_norm": 1.9058910790630508,
+      "fine_frobenius_norm": 0.6151443851341464,
+      "difference_frobenius_norm": 1.3437236633325804,
+      "relative_difference_to_coarse": 0.7050369656975173,
+      "caution": "Same nodal coordinates but mesh-dependent basis supports; coefficient comparison is diagnostic, not basis-invariant."
+    },
+    "image_scalar": {
+      "shared_physical_y_mm": [
+        0.0,
+        2.5,
+        5.0
+      ],
+      "coarse_frobenius_norm": 1138.5139175707498,
+      "fine_frobenius_norm": 1615.8301963028198,
+      "difference_frobenius_norm": 958.8375703963759,
+      "relative_difference_to_coarse": 0.8421834424670454,
+      "caution": "Same nodal coordinates but mesh-dependent basis supports; coefficient comparison is diagnostic, not basis-invariant."
+    },
+    "complete": {
+      "shared_physical_y_mm": [
+        0.0,
+        2.5,
+        5.0
+      ],
+      "coarse_frobenius_norm": 1314.7876432409662,
+      "fine_frobenius_norm": 1095.171716785075,
+      "difference_frobenius_norm": 737.7454401843968,
+      "relative_difference_to_coarse": 0.5611137615849857,
+      "caution": "Same nodal coordinates but mesh-dependent basis supports; coefficient comparison is diagnostic, not basis-invariant."
+    }
+  },
+  "current_profile_comparisons": {
+    "pec_on_vs_off_h2.5": {
+      "relative_L2": 0.912211405430235,
+      "max_absolute_difference_A": 0.013478844268920985
+    },
+    "pec_on_vs_off_h1.25": {
+      "relative_L2": 0.879232890719226,
+      "max_absolute_difference_A": 0.012300588130297486
+    },
+    "mesh_fine_vs_coarse_pec_on": {
+      "relative_L2": 0.02978881032913754,
+      "max_absolute_difference_A": 0.0027614772617507743
+    }
+  },
+  "feed_consistency": {
+    "same_feed_node_coordinate_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "same_unit_voltage_at_feed_column": true,
+    "physical_finite_gap_length_modeled": false,
+    "feed_hat_support_changes_with_segment_length": true,
+    "support_lengths_mm": {
+      "2.5": 2.5,
+      "1.25": 1.25
+    },
+    "interpretation": "Point feed location and RHS coefficient are unchanged; no fixed finite physical gap is modeled. The discrete feed hat support changes with mesh, as expected for nodal basis refinement; physical port convergence is unestablished."
+  },
+  "additional_refinement": {
+    "segment_length_mm": 0.625,
+    "estimated_elements": 136,
+    "estimated_matrix_dimensions": [
+      136,
+      136
+    ],
+    "status": "not_run",
+    "reason": "Although build_mesh accepts this spacing, h=0.625 mm is below the 1 mm radius. Direct nonadjacent interactions use the unregularized centerline kernel, so distinct nonadjacent segments can have sub-radius separation. That regime is not established as reliable and could make further-refinement evidence misleading.",
+    "cost_estimate": "Approximately four times the 68-element q32 pair count, plus a 136x136 condition estimate; expected order of tens of seconds on this runtime. Skipped due to kernel-regime limitation rather than cost alone."
+  },
+  "limitations": [
+    "No EFIE/physical validation is established.",
+    "PEC-off results are mathematical ablations, not physically equivalent monopole models.",
+    "Relative component norms can sum above 100% due cancellation.",
+    "Aligned-node blocks use mesh-dependent basis support and are not basis-invariant.",
+    "Matching production assembly verifies implementation of diagnostic decomposition, not correctness of the formulation."
+  ],
+  "no_image_mesh_sensitivity": {
+    "from_segment_length_mm": 2.5,
+    "to_segment_length_mm": 1.25,
+    "delta_resistance_ohm": 0.3842454069279313,
+    "delta_reactance_ohm": 1.9881144421803398,
+    "complex_impedance_difference_ohm": 2.0249058170569945,
+    "relative_complex_impedance_difference": 0.043302090149240434
+  },
+  "diagnostic_interpretation": {
+    "finding": "The mesh-dependent impedance change is strongly associated with enabling the PEC image, particularly the scalar image term near the feed. This is a numerical attribution from ablation and component diagnostics, not proof of an incorrect formula.",
+    "evidence": {
+      "pec_on_mesh_relative_impedance_change": 0.221017422927741,
+      "pec_off_mesh_relative_impedance_change": 0.043302090149240434,
+      "image_scalar_frobenius_norm_coarse": 1143.1450013445694,
+      "image_scalar_frobenius_norm_fine": 2284.9396550243337,
+      "image_scalar_feed_row_norm_coarse": 942.3297422491844,
+      "image_scalar_feed_row_norm_fine": 1883.982018613015,
+      "image_scalar_aligned_near_feed_block_relative_difference": 0.8421834424670454
+    },
+    "candidate_mechanism": "PEC image Green function uses unregularized centerline R_img; source and observation arms meet their mirror at the feed-plane endpoint. The quadrature/mesh sensitivity is therefore a candidate source for targeted investigation. Feed hat support also changes with h, but the no-image impedance variation is much smaller.",
+    "confirmed_bug": false
+  }
+}

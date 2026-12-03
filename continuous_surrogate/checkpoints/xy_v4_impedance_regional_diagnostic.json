@@ -1,0 +1,335 @@
+{
+  "status": "HELD_OUT_IMPEDANCE_REGIONAL_EVALUATION",
+  "checkpoint": "C:\\Users\\NIB8KOR\\WorkSpace\\PDE\\3. Bend_Monopole_PDE_Manager\\continuous_surrogate\\checkpoints\\continuous_surrogate_xy_v4_focused_candidate.pt",
+  "dataset": "C:\\Users\\NIB8KOR\\WorkSpace\\PDE\\3. Bend_Monopole_PDE_Manager\\data\\continuous_mom_dataset_xy_v4_expanded(3).npz",
+  "training_samples": 480,
+  "validation_samples": 120,
+  "overall": {
+    "resistance": {
+      "samples": 120,
+      "mae_ohm": 11.532390594482422,
+      "rmse_ohm": 20.26591682434082,
+      "bias_ohm": -0.2481761872768402,
+      "max_absolute_error_ohm": 81.20989990234375
+    },
+    "reactance": {
+      "samples": 120,
+      "mae_ohm": 13.14595890045166,
+      "rmse_ohm": 20.741300582885742,
+      "bias_ohm": -1.8377454280853271,
+      "max_absolute_error_ohm": 107.77423095703125
+    }
+  },
+  "horizontal_regions": {
+    "H_0_to_30_mm": {
+      "resistance": {
+        "samples": 70,
+        "mae_ohm": 10.039982795715332,
+        "rmse_ohm": 17.462125778198242,
+        "bias_ohm": 0.6592579483985901,
+        "max_absolute_error_ohm": 74.61029052734375
+      },
+      "reactance": {
+        "samples": 70,
+        "mae_ohm": 10.248845100402832,
+        "rmse_ohm": 14.192543029785156,
+        "bias_ohm": 0.2913177013397217,
+        "max_absolute_error_ohm": 63.851234436035156
+      },
+      "vertical_range_mm": [
+        40.908077239990234,
+        119.47464752197266
+      ],
+      "frequency_range_hz": [
+        524549888.0,
+        2988912640.0
+      ]
+    },
+    "H_30_to_60_mm": {
+      "resistance": {
+        "samples": 50,
+        "mae_ohm": 13.621760368347168,
+        "rmse_ohm": 23.63898468017578,
+        "bias_ohm": -1.518583059310913,
+        "max_absolute_error_ohm": 81.20989990234375
+      },
+      "reactance": {
+        "samples": 50,
+        "mae_ohm": 17.201919555664062,
+        "rmse_ohm": 27.39496612548828,
+        "bias_ohm": -4.8184332847595215,
+        "max_absolute_error_ohm": 107.77423095703125
+      },
+      "vertical_range_mm": [
+        40.40888214111328,
+        119.13475036621094
+      ],
+      "frequency_range_hz": [
+        505537952.0,
+        2986748672.0
+      ]
+    }
+  },
+  "worst_predictions": {
+    "resistance": [
+      {
+        "V_mm": 109.30384063720703,
+        "H_mm": 36.333030700683594,
+        "frequency_hz": 2029616896.0,
+        "predicted_ohm": 537.708984375,
+        "reference_ohm": 618.9188842773438,
+        "absolute_error_ohm": 81.20989990234375
+      },
+      {
+        "V_mm": 83.22248077392578,
+        "H_mm": 14.723488807678223,
+        "frequency_hz": 2944771840.0,
+        "predicted_ohm": 433.6654357910156,
+        "reference_ohm": 508.2757263183594,
+        "absolute_error_ohm": 74.61029052734375
+      },
+      {
+        "V_mm": 97.9402084350586,
+        "H_mm": 35.871917724609375,
+        "frequency_hz": 2122129152.0,
+        "predicted_ohm": 394.2025146484375,
+        "reference_ohm": 465.9629211425781,
+        "absolute_error_ohm": 71.76040649414062
+      },
+      {
+        "V_mm": 78.75654602050781,
+        "H_mm": 31.58547019958496,
+        "frequency_hz": 2756639232.0,
+        "predicted_ohm": 288.6727294921875,
+        "reference_ohm": 349.5993347167969,
+        "absolute_error_ohm": 60.926605224609375
+      },
+      {
+        "V_mm": 52.259002685546875,
+        "H_mm": 20.617021560668945,
+        "frequency_hz": 1992362368.0,
+        "predicted_ohm": 681.5145263671875,
+        "reference_ohm": 624.9942626953125,
+        "absolute_error_ohm": 56.520263671875
+      },
+      {
+        "V_mm": 95.9651870727539,
+        "H_mm": 43.08462142944336,
+        "frequency_hz": 2027460224.0,
+        "predicted_ohm": 321.1668701171875,
+        "reference_ohm": 377.1170959472656,
+        "absolute_error_ohm": 55.950225830078125
+      },
+      {
+        "V_mm": 53.01198959350586,
+        "H_mm": 24.02555274963379,
+        "frequency_hz": 1927746304.0,
+        "predicted_ohm": 580.97802734375,
+        "reference_ohm": 525.1404418945312,
+        "absolute_error_ohm": 55.83758544921875
+      },
+      {
+        "V_mm": 112.57051849365234,
+        "H_mm": 44.854393005371094,
+        "frequency_hz": 2855349504.0,
+        "predicted_ohm": 282.164794921875,
+        "reference_ohm": 235.44308471679688,
+        "absolute_error_ohm": 46.721710205078125
+      },
+      {
+        "V_mm": 44.950077056884766,
+        "H_mm": 2.4750096797943115,
+        "frequency_hz": 2967304704.0,
+        "predicted_ohm": 308.0892333984375,
+        "reference_ohm": 352.3441467285156,
+        "absolute_error_ohm": 44.254913330078125
+      },
+      {
+        "V_mm": 76.9891128540039,
+        "H_mm": 22.701873779296875,
+        "frequency_hz": 2733673728.0,
+        "predicted_ohm": 206.66192626953125,
+        "reference_ohm": 247.35887145996094,
+        "absolute_error_ohm": 40.69694519042969
+      },
+      {
+        "V_mm": 101.47795104980469,
+        "H_mm": 40.72945785522461,
+        "frequency_hz": 1010740224.0,
+        "predicted_ohm": 1051.72021484375,
+        "reference_ohm": 1089.7979736328125,
+        "absolute_error_ohm": 38.0777587890625
+      },
+      {
+        "V_mm": 50.91416931152344,
+        "H_mm": 44.94624328613281,
+        "frequency_hz": 2954862336.0,
+        "predicted_ohm": 267.1223449707031,
+        "reference_ohm": 233.19422912597656,
+        "absolute_error_ohm": 33.92811584472656
+      },
+      {
+        "V_mm": 40.58298873901367,
+        "H_mm": 46.63106155395508,
+        "frequency_hz": 1584571776.0,
+        "predicted_ohm": 920.32177734375,
+        "reference_ohm": 886.7857055664062,
+        "absolute_error_ohm": 33.53607177734375
+      },
+      {
+        "V_mm": 100.11304473876953,
+        "H_mm": 0.9677253365516663,
+        "frequency_hz": 2731358464.0,
+        "predicted_ohm": 420.559326171875,
+        "reference_ohm": 453.2022399902344,
+        "absolute_error_ohm": 32.642913818359375
+      },
+      {
+        "V_mm": 47.82591247558594,
+        "H_mm": 45.95354461669922,
+        "frequency_hz": 1444958080.0,
+        "predicted_ohm": 772.89013671875,
+        "reference_ohm": 741.2516479492188,
+        "absolute_error_ohm": 31.63848876953125
+      }
+    ],
+    "reactance": [
+      {
+        "V_mm": 40.58298873901367,
+        "H_mm": 46.63106155395508,
+        "frequency_hz": 1584571776.0,
+        "predicted_ohm": 153.07559204101562,
+        "reference_ohm": 260.8498229980469,
+        "absolute_error_ohm": 107.77423095703125
+      },
+      {
+        "V_mm": 76.9891128540039,
+        "H_mm": 22.701873779296875,
+        "frequency_hz": 2733673728.0,
+        "predicted_ohm": 123.42984771728516,
+        "reference_ohm": 187.2810821533203,
+        "absolute_error_ohm": 63.851234436035156
+      },
+      {
+        "V_mm": 47.82591247558594,
+        "H_mm": 45.95354461669922,
+        "frequency_hz": 1444958080.0,
+        "predicted_ohm": 352.17919921875,
+        "reference_ohm": 415.7264099121094,
+        "absolute_error_ohm": 63.547210693359375
+      },
+      {
+        "V_mm": 97.9402084350586,
+        "H_mm": 35.871917724609375,
+        "frequency_hz": 2122129152.0,
+        "predicted_ohm": 95.36443328857422,
+        "reference_ohm": 158.59283447265625,
+        "absolute_error_ohm": 63.22840118408203
+      },
+      {
+        "V_mm": 78.75654602050781,
+        "H_mm": 31.58547019958496,
+        "frequency_hz": 2756639232.0,
+        "predicted_ohm": -235.893310546875,
+        "reference_ohm": -295.86480712890625,
+        "absolute_error_ohm": 59.97149658203125
+      },
+      {
+        "V_mm": 57.39986038208008,
+        "H_mm": 46.972660064697266,
+        "frequency_hz": 1348738048.0,
+        "predicted_ohm": 32.96893310546875,
+        "reference_ohm": 87.42635345458984,
+        "absolute_error_ohm": 54.457420349121094
+      },
+      {
+        "V_mm": 95.9651870727539,
+        "H_mm": 43.08462142944336,
+        "frequency_hz": 2027460224.0,
+        "predicted_ohm": 111.88504791259766,
+        "reference_ohm": 161.1592559814453,
+        "absolute_error_ohm": 49.274208068847656
+      },
+      {
+        "V_mm": 50.91416931152344,
+        "H_mm": 44.94624328613281,
+        "frequency_hz": 2954862336.0,
+        "predicted_ohm": 12.430946350097656,
+        "reference_ohm": -29.652685165405273,
+        "absolute_error_ohm": 42.08363342285156
+      },
+      {
+        "V_mm": 117.56993865966797,
+        "H_mm": 33.67454528808594,
+        "frequency_hz": 1843760128.0,
+        "predicted_ohm": 210.10940551757812,
+        "reference_ohm": 251.5426788330078,
+        "absolute_error_ohm": 41.43327331542969
+      },
+      {
+        "V_mm": 50.77018356323242,
+        "H_mm": 33.194786071777344,
+        "frequency_hz": 1698057472.0,
+        "predicted_ohm": -210.89584350585938,
+        "reference_ohm": -239.90689086914062,
+        "absolute_error_ohm": 29.01104736328125
+      },
+      {
+        "V_mm": 87.15867614746094,
+        "H_mm": 23.2020320892334,
+        "frequency_hz": 2817911808.0,
+        "predicted_ohm": -344.3146057128906,
+        "reference_ohm": -370.95782470703125,
+        "absolute_error_ohm": 26.643218994140625
+      },
+      {
+        "V_mm": 66.423095703125,
+        "H_mm": 5.057502269744873,
+        "frequency_hz": 625899456.0,
+        "predicted_ohm": -203.38031005859375,
+        "reference_ohm": -176.98268127441406,
+        "absolute_error_ohm": 26.397628784179688
+      },
+      {
+        "V_mm": 87.2245101928711,
+        "H_mm": 20.813386917114258,
+        "frequency_hz": 2845513472.0,
+        "predicted_ohm": -354.65435791015625,
+        "reference_ohm": -380.3793029785156,
+        "absolute_error_ohm": 25.724945068359375
+      },
+      {
+        "V_mm": 115.8475112915039,
+        "H_mm": 3.9854366779327393,
+        "frequency_hz": 1128244608.0,
+        "predicted_ohm": -79.1781234741211,
+        "reference_ohm": -104.34970092773438,
+        "absolute_error_ohm": 25.17157745361328
+      },
+      {
+        "V_mm": 57.612735748291016,
+        "H_mm": 35.47063446044922,
+        "frequency_hz": 2811797248.0,
+        "predicted_ohm": 45.50159454345703,
+        "reference_ohm": 70.447509765625,
+        "absolute_error_ohm": 24.94591522216797
+      }
+    ]
+  },
+  "training_ranges": {
+    "vertical_mm": [
+      30.022830963134766,
+      179.82525634765625
+    ],
+    "horizontal_mm": [
+      0.1708846539258957,
+      99.8682861328125
+    ],
+    "frequency_hz": [
+      507956160.0,
+      2996464128.0
+    ]
+  },
+  "physical_validation": "NOT_ESTABLISHED",
+  "note": "This evaluates held-out agreement with the dataset's solver-generated impedance labels. It is not independent physical validation."
+}

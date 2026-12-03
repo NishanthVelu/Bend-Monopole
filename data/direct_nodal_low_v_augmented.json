@@ -1,0 +1,38 @@
+{
+  "dataset_type": "direct_nodal_current_resampled_on_arclength_v1",
+  "solver": "physics.thin_wire_mpiemom",
+  "samples_requested": 1200,
+  "samples_written": 1200,
+  "samples_skipped": 0,
+  "path_points": 256,
+  "vertical_range_mm": [
+    8.0,
+    35.0
+  ],
+  "horizontal_range_mm": [
+    0.0,
+    100.0
+  ],
+  "frequency_range_hz": [
+    500000000.0,
+    3000000000.0
+  ],
+  "wire_radius_mm": 1.0,
+  "quadrature_order": 8,
+  "include_pec_image": false,
+  "target_source": "reconstruct_nodal_currents(result), linearly resampled in physical arclength; not sampled from the 96x96 raster",
+  "feature_channels": [
+    "V/200",
+    "H/120",
+    "log10(f_GHz)",
+    "s/total_length",
+    "x/120",
+    "y/200",
+    "horizontal_arm_flag",
+    "total_length/wavelength"
+  ],
+  "physical_validation": "NOT_ESTABLISHED",
+  "warning": "Direct labels remove 2-D raster target loss but remain labels from this experimental thin-wire solver. Mesh convergence and independent physical validation are still required.",
+  "skipped_samples": [],
+  "runtime_seconds": 119.15307879447937
+}

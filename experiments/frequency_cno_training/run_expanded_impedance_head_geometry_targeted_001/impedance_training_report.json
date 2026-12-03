@@ -1,0 +1,53 @@
+{
+  "status": "EXPERIMENTAL_HELD_OUT_SOLVER_LABEL_AGREEMENT_ONLY_NOT_PHYSICAL_VALIDATION",
+  "architecture": "geometry_conditioned_spatial_impedance_head",
+  "feature_definition": "4x4 conductor-aware spatial bins + global masked mean + masked max + standardized [vertical_mm,horizontal_mm,log10_frequency_hz]",
+  "validation_samples": 459,
+  "validation_vertical_lengths_mm": [
+    40.0,
+    50.0,
+    60.0,
+    70.0,
+    80.0,
+    90.0,
+    100.0,
+    110.0,
+    120.0
+  ],
+  "training_samples": 1632,
+  "excluded_by_quality_gate": 0,
+  "best_epoch": 53,
+  "best_validation_normalized_mse": 0.0028742814902216196,
+  "impedance_metrics": {
+    "resistance": {
+      "mae_ohm": 4.229228700286224,
+      "rmse_ohm": 11.40849677345236,
+      "mape_percent": 3.1747225129715897,
+      "max_absolute_error_ohm": 85.71112001867976
+    },
+    "reactance": {
+      "mae_ohm": 3.2877389501171272,
+      "rmse_ohm": 7.707161133942111,
+      "mape_percent": 3.010359660804936,
+      "max_absolute_error_ohm": 70.01142263575207
+    }
+  },
+  "dataset_sha256": "33bba07482e37b28f5be3c1e0f3500ebb1a3cd9152174878b1f476a3791ce21a",
+  "metadata_sha256": "43f2192c3a79825f4808d7434daf1d6ea220cc7be4dd2e45948b9584c5766421",
+  "base_checkpoint_sha256": "9442a39e571954211b9fd38d86a753627417e06a4bdb0704f71fb8c83311f964",
+  "base_current_checkpoint": "C:\\Users\\NIB8KOR\\WorkSpace\\PDE\\Bend_Monopole_PDE\\experiments\\frequency_cno_training\\run_expanded_001\\frequency_cno_best.pt",
+  "backbone_frozen": true,
+  "physical_validation": "NOT_ESTABLISHED",
+  "resonance_weight_strength": 1.0,
+  "max_sample_weight": 3.0,
+  "training_objective": "component_specific_resonance_weighted_mse",
+  "notes": [
+    "Resonance emphasis is computed from training labels only, using local impedance gradients versus horizontal length.",
+    "This is a candidate objective; it must beat the existing head on the identical held-out split before deployment.",
+    "This is a new candidate head; it does not overwrite the original impedance head.",
+    "Validation holds out complete vertical-length/frequency groups.",
+    "Geometry normalization and impedance scaling use training groups only.",
+    "Targets are experimental EFIE/MoM solver labels, not measured antenna impedances.",
+    "The app must implement the same feature extraction and head architecture before this checkpoint can be deployed."
+  ]
+}

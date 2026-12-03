@@ -1,0 +1,23 @@
+{
+  "status": "EXPERIMENTAL_SOLVER_LABEL_COMPARISON_ONLY",
+  "physical_validation": "NOT_ESTABLISHED",
+  "dataset_sha256": "33bba07482e37b28f5be3c1e0f3500ebb1a3cd9152174878b1f476a3791ce21a",
+  "metadata_sha256": "43f2192c3a79825f4808d7434daf1d6ea220cc7be4dd2e45948b9584c5766421",
+  "cno_sha256": "5e2e651d8c419ee08ffd65961ec8ba3e3cabb0f9495305e2487fddc087d51b36",
+  "geometries_evaluated": 2091,
+  "current_profile_points": 188858,
+  "overall_point_weighted_metrics": {
+    "points": 188858,
+    "mae_mA": 8.800362187975923,
+    "rmse_mA": 14.079230004078202,
+    "max_abs_error_mA": 81.5559949874878,
+    "bias_mA": 8.800362187975923
+  },
+  "geometry_macro_average": {
+    "mae_mA": 10.239927677676423,
+    "rmse_mA": 11.253932155325808,
+    "max_abs_error_mA": 81.5559949874878,
+    "bias_mA": 10.239927677676423
+  },
+  "warning": "This reproduces the dashboard's current-profile extraction and compares frozen-CNO predictions with the dataset targets over all 2091 geometries. It is not an independent physical validation. Results are conditional on the correctness of the supplied MoM reference labels and path extraction."
+}

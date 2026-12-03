@@ -1,0 +1,39 @@
+{
+  "solver_sha256_before": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_sha256_after": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_unchanged": true,
+  "geometries": 2,
+  "mesh_sizes_mm": [
+    2.5,
+    1.25,
+    0.625
+  ],
+  "element_pairs": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "independent_gauss_orders": [
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024
+  ],
+  "method": "Independent tensor Gauss-Legendre integration in physical y coordinates for vertical-arm image scalar kernel.",
+  "warning": "This checks the local scalar integral implementation; it does not validate the full EFIE or physical antenna model."
+}

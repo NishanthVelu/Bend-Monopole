@@ -1,0 +1,105 @@
+{
+  "solver_sha256_before": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_sha256_after": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_unchanged": true,
+  "expected_solver_sha256": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "frequency_hz": 1249000000.0,
+  "production_q": 64,
+  "composite_panels": [
+    2,
+    4
+  ],
+  "quadrature_order_per_panel": 8,
+  "cases_completed": 4,
+  "summaries": [
+    {
+      "vertical_mm": 60.0,
+      "horizontal_mm": 15.0,
+      "segment_length_mm": 0.625,
+      "frequency_hz": 1249000000.0,
+      "element_count": 120,
+      "ordered_nonadjacent_pair_count": 14042,
+      "unknown_count": 120,
+      "production_quadrature_order": 64,
+      "composite_panels_per_element": [
+        2,
+        4
+      ],
+      "reference_matrix": "composite_4x8",
+      "relative_frobenius_matrix_error_production_vs_reference": 3.112714347396018e-16,
+      "matrix_norm_production": 24986.644224052037,
+      "matrix_norm_reference": 24986.644224052034,
+      "max_pair_relative_error_production_vs_reference": 5.928745771922692e-16,
+      "p95_pair_relative_error_production_vs_reference": 2.2538864490345195e-16,
+      "elapsed_seconds": 8.764423847198486,
+      "scope": "all ordered direct nonadjacent element pairs; no PEC image, no self/adjacent terms; numerical quadrature audit only"
+    },
+    {
+      "vertical_mm": 60.0,
+      "horizontal_mm": 15.0,
+      "segment_length_mm": 1.25,
+      "frequency_hz": 1249000000.0,
+      "element_count": 60,
+      "ordered_nonadjacent_pair_count": 3422,
+      "unknown_count": 60,
+      "production_quadrature_order": 64,
+      "composite_panels_per_element": [
+        2,
+        4
+      ],
+      "reference_matrix": "composite_4x8",
+      "relative_frobenius_matrix_error_production_vs_reference": 3.1249902782005983e-16,
+      "matrix_norm_production": 8779.951628476194,
+      "matrix_norm_reference": 8779.951628476196,
+      "max_pair_relative_error_production_vs_reference": 4.743305009978171e-16,
+      "p95_pair_relative_error_production_vs_reference": 2.2308760442226685e-16,
+      "elapsed_seconds": 2.2964367866516113,
+      "scope": "all ordered direct nonadjacent element pairs; no PEC image, no self/adjacent terms; numerical quadrature audit only"
+    },
+    {
+      "vertical_mm": 60.0,
+      "horizontal_mm": 30.0,
+      "segment_length_mm": 0.625,
+      "frequency_hz": 1249000000.0,
+      "element_count": 144,
+      "ordered_nonadjacent_pair_count": 20306,
+      "unknown_count": 144,
+      "production_quadrature_order": 64,
+      "composite_panels_per_element": [
+        2,
+        4
+      ],
+      "reference_matrix": "composite_4x8",
+      "relative_frobenius_matrix_error_production_vs_reference": 2.994022482860264e-16,
+      "matrix_norm_production": 27399.413790723716,
+      "matrix_norm_reference": 27399.413790723716,
+      "max_pair_relative_error_production_vs_reference": 5.928745771922692e-16,
+      "p95_pair_relative_error_production_vs_reference": 2.1710832286525226e-16,
+      "elapsed_seconds": 12.635905742645264,
+      "scope": "all ordered direct nonadjacent element pairs; no PEC image, no self/adjacent terms; numerical quadrature audit only"
+    },
+    {
+      "vertical_mm": 60.0,
+      "horizontal_mm": 30.0,
+      "segment_length_mm": 1.25,
+      "frequency_hz": 1249000000.0,
+      "element_count": 72,
+      "ordered_nonadjacent_pair_count": 4970,
+      "unknown_count": 72,
+      "production_quadrature_order": 64,
+      "composite_panels_per_element": [
+        2,
+        4
+      ],
+      "reference_matrix": "composite_4x8",
+      "relative_frobenius_matrix_error_production_vs_reference": 3.472430331786754e-16,
+      "matrix_norm_production": 9637.799125240132,
+      "matrix_norm_reference": 9637.799125240135,
+      "max_pair_relative_error_production_vs_reference": 4.743305009978171e-16,
+      "p95_pair_relative_error_production_vs_reference": 2.2071085449620822e-16,
+      "elapsed_seconds": 3.095928907394409,
+      "scope": "all ordered direct nonadjacent element pairs; no PEC image, no self/adjacent terms; numerical quadrature audit only"
+    }
+  ],
+  "scope": "direct nonadjacent interactions only; no physical validation"
+}

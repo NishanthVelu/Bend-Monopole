@@ -1,0 +1,488 @@
+{
+  "title": "Fine-mesh mesh/quadrature interaction audit",
+  "scope": "Three requested 1.25 mm cases; reuse existing 1.25 mm q32 scalar result after source/settings verification. Repeated existing configurations only to recover profiles absent from the prior JSON.",
+  "physical_settings": {
+    "vertical_length_mm": 65.0,
+    "horizontal_length_mm": 20.0,
+    "frequency_hz": 1000000000.0,
+    "wire_radius_mm": 1.0,
+    "bend_angle_deg": 90.0,
+    "voltage_V": {
+      "real": 1.0,
+      "imag": 0.0
+    },
+    "include_pec_image": true
+  },
+  "existing_result_provenance": {
+    "artifact": "results/evaluation/convergence_audit/convergence_results.json",
+    "prior_q32_fine_case_settings_match": true,
+    "prior_source_hashes_match_current": true,
+    "prior_fine_q32_impedance_reused": true,
+    "prior_artifact_contained_current_profiles": false
+  },
+  "requested_fine_mesh_cases": [
+    {
+      "label": "new_68_q16",
+      "segment_length_mm": 1.25,
+      "quadrature_order": 16,
+      "n_elements": 68,
+      "n_nodes": 69,
+      "matrix_dimensions": [
+        68,
+        68
+      ],
+      "input_resistance_ohm": 52.446826092011776,
+      "input_reactance_ohm": 60.4137299954424,
+      "feed_current_real_A": 0.008194191335638826,
+      "feed_current_imag_A": -0.009438925093651717,
+      "feed_current_magnitude_A": 0.012499523133648998,
+      "feed_current_phase_deg": -49.037850252425635,
+      "condition_number": 520.8101913850751,
+      "relative_linear_residual": 2.107121699521069e-14,
+      "runtime_seconds": 1.2694083000533283,
+      "warnings": [],
+      "finite": true,
+      "quality_checks": {
+        "condition_le_1e8": true,
+        "relative_residual_le_1e-9": true
+      }
+    },
+    {
+      "case_id": 2,
+      "segment_length_mm": 1.25,
+      "quadrature_order": 32,
+      "physical_settings": {
+        "vertical_length_mm": 65.0,
+        "horizontal_length_mm": 20.0,
+        "frequency_hz": 1000000000.0,
+        "wire_radius_mm": 1.0,
+        "bend_angle_deg": 90.0,
+        "voltage_V": {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        "include_pec_image": true
+      },
+      "n_elements": 68,
+      "n_nodes": 69,
+      "matrix_dimensions": [
+        68,
+        68
+      ],
+      "status": "completed",
+      "input_resistance_ohm": 52.48852116598379,
+      "input_reactance_ohm": 60.42107677277619,
+      "input_impedance_magnitude_ohm": 80.03593800645834,
+      "feed_current_real_A": 0.008193967906827368,
+      "feed_current_imag_A": -0.009432316875654944,
+      "feed_current_magnitude_A": 0.01249438720789787,
+      "feed_current_phase_deg": -49.01875822069924,
+      "condition_number": 520.8003367039224,
+      "linear_system_relative_residual": 1.7826773355362124e-14,
+      "runtime_seconds": 2.558587599894963,
+      "finite": true,
+      "warnings": [],
+      "quality_checks": {
+        "finite": true,
+        "condition_number_le_1e8": true,
+        "relative_residual_le_1e-9": true
+      },
+      "comparison_to_baseline": {
+        "complex_impedance_absolute_difference_ohm": 20.42558143476033,
+        "complex_impedance_relative_difference": 0.221017422927741,
+        "current_profile_relative_L2_on_common_arclength_grid": 0.02979706684605796,
+        "current_profile_max_absolute_difference_A": 0.0027614772617509204
+      },
+      "provenance_verified_against_current_source_hashes": true,
+      "recorded_original_runtime_seconds": 2.558587599894963,
+      "profile_recovery_run_label": "profile_recovery_existing_68_q32",
+      "profile_recovery_runtime_seconds": 2.3138008000096306,
+      "profile_recovery_impedance_difference_ohm": 0.0
+    },
+    {
+      "label": "new_68_q64",
+      "segment_length_mm": 1.25,
+      "quadrature_order": 64,
+      "n_elements": 68,
+      "n_nodes": 69,
+      "matrix_dimensions": [
+        68,
+        68
+      ],
+      "input_resistance_ohm": 52.499230450084234,
+      "input_reactance_ohm": 60.422962230634745,
+      "feed_current_real_A": 0.008193910077673016,
+      "feed_current_imag_A": -0.009430620504336549,
+      "feed_current_magnitude_A": 0.012493068696593498,
+      "feed_current_phase_deg": -49.01385628311066,
+      "condition_number": 520.797787215212,
+      "relative_linear_residual": 1.9680719104329415e-14,
+      "runtime_seconds": 7.085301600047387,
+      "warnings": [],
+      "finite": true,
+      "quality_checks": {
+        "condition_le_1e8": true,
+        "relative_residual_le_1e-9": true
+      }
+    }
+  ],
+  "profile_recovery_reruns": [
+    {
+      "label": "profile_recovery_existing_34_q32",
+      "segment_length_mm": 2.5,
+      "quadrature_order": 32,
+      "n_elements": 34,
+      "n_nodes": 35,
+      "matrix_dimensions": [
+        34,
+        34
+      ],
+      "input_resistance_ohm": 72.64638168959691,
+      "input_reactance_ohm": 57.12486135830678,
+      "feed_current_real_A": 0.008505858498199091,
+      "feed_current_imag_A": -0.00668850913345048,
+      "feed_current_magnitude_A": 0.010820618430553597,
+      "feed_current_phase_deg": -38.179437722619774,
+      "condition_number": 358.1991673350122,
+      "relative_linear_residual": 1.2160745535026879e-14,
+      "runtime_seconds": 0.7315041999099776,
+      "warnings": [],
+      "finite": true,
+      "quality_checks": {
+        "condition_le_1e8": true,
+        "relative_residual_le_1e-9": true
+      },
+      "repeat_vs_saved_impedance_difference_ohm": 0.0,
+      "matches_saved_impedance_within_1e-8_ohm": true
+    },
+    {
+      "label": "profile_recovery_existing_34_q64",
+      "segment_length_mm": 2.5,
+      "quadrature_order": 64,
+      "n_elements": 34,
+      "n_nodes": 35,
+      "matrix_dimensions": [
+        34,
+        34
+      ],
+      "input_resistance_ohm": 72.67284661344868,
+      "input_reactance_ohm": 57.11883047974842,
+      "feed_current_real_A": 0.008505813204293253,
+      "feed_current_imag_A": -0.006685331938250003,
+      "feed_current_magnitude_A": 0.010818619199829292,
+      "feed_current_phase_deg": -38.16635901534061,
+      "condition_number": 358.1956804356249,
+      "relative_linear_residual": 1.2221313955075155e-14,
+      "runtime_seconds": 1.807299300096929,
+      "warnings": [],
+      "finite": true,
+      "quality_checks": {
+        "condition_le_1e8": true,
+        "relative_residual_le_1e-9": true
+      },
+      "repeat_vs_saved_impedance_difference_ohm": 0.0,
+      "matches_saved_impedance_within_1e-8_ohm": true
+    },
+    {
+      "label": "profile_recovery_existing_68_q32",
+      "segment_length_mm": 1.25,
+      "quadrature_order": 32,
+      "n_elements": 68,
+      "n_nodes": 69,
+      "matrix_dimensions": [
+        68,
+        68
+      ],
+      "input_resistance_ohm": 52.48852116598379,
+      "input_reactance_ohm": 60.42107677277619,
+      "feed_current_real_A": 0.008193967906827368,
+      "feed_current_imag_A": -0.009432316875654944,
+      "feed_current_magnitude_A": 0.01249438720789787,
+      "feed_current_phase_deg": -49.01875822069924,
+      "condition_number": 520.8003367039224,
+      "relative_linear_residual": 1.7826773355362124e-14,
+      "runtime_seconds": 2.3138008000096306,
+      "warnings": [],
+      "finite": true,
+      "quality_checks": {
+        "condition_le_1e8": true,
+        "relative_residual_le_1e-9": true
+      },
+      "repeat_vs_saved_impedance_difference_ohm": 0.0,
+      "matches_saved_impedance_within_1e-8_ohm": true
+    },
+    {
+      "label": "new_68_q16",
+      "segment_length_mm": 1.25,
+      "quadrature_order": 16,
+      "n_elements": 68,
+      "n_nodes": 69,
+      "matrix_dimensions": [
+        68,
+        68
+      ],
+      "input_resistance_ohm": 52.446826092011776,
+      "input_reactance_ohm": 60.4137299954424,
+      "feed_current_real_A": 0.008194191335638826,
+      "feed_current_imag_A": -0.009438925093651717,
+      "feed_current_magnitude_A": 0.012499523133648998,
+      "feed_current_phase_deg": -49.037850252425635,
+      "condition_number": 520.8101913850751,
+      "relative_linear_residual": 2.107121699521069e-14,
+      "runtime_seconds": 1.2694083000533283,
+      "warnings": [],
+      "finite": true,
+      "quality_checks": {
+        "condition_le_1e8": true,
+        "relative_residual_le_1e-9": true
+      }
+    },
+    {
+      "label": "new_68_q64",
+      "segment_length_mm": 1.25,
+      "quadrature_order": 64,
+      "n_elements": 68,
+      "n_nodes": 69,
+      "matrix_dimensions": [
+        68,
+        68
+      ],
+      "input_resistance_ohm": 52.499230450084234,
+      "input_reactance_ohm": 60.422962230634745,
+      "feed_current_real_A": 0.008193910077673016,
+      "feed_current_imag_A": -0.009430620504336549,
+      "feed_current_magnitude_A": 0.012493068696593498,
+      "feed_current_phase_deg": -49.01385628311066,
+      "condition_number": 520.797787215212,
+      "relative_linear_residual": 1.9680719104329415e-14,
+      "runtime_seconds": 7.085301600047387,
+      "warnings": [],
+      "finite": true,
+      "quality_checks": {
+        "condition_le_1e8": true,
+        "relative_residual_le_1e-9": true
+      }
+    }
+  ],
+  "profile_comparison_method": {
+    "method": "Nodal complex currents reconstructed and interpolated linearly in real/imaginary parts to 1701 points uniform in conductor arclength (0 to 85 mm); error L2 computed with arclength integration. No raw arrays across discretizations are directly compared.",
+    "comparisons": {
+      "fine_q16_vs_q32": {
+        "relative_L2": 5.068528348002158e-05,
+        "max_absolute_difference_A": 6.611994065837381e-06,
+        "squared_error_region_shares": {
+          "feed_first_5mm": {
+            "squared_error_share": 0.8634583956482947,
+            "relative_L2_to_comparison_profile": 0.0001596926598872076
+          },
+          "feed_first_10mm": {
+            "squared_error_share": 0.8780471715113127,
+            "relative_L2_to_comparison_profile": 0.00011151832336709436
+          },
+          "remaining_vertical_10_to_65mm": {
+            "squared_error_share": 0.11635348657955305,
+            "relative_L2_to_comparison_profile": 1.956317861901301e-05
+          },
+          "horizontal_arm_65_to_85mm": {
+            "squared_error_share": 0.0055993419091341775,
+            "relative_L2_to_comparison_profile": 1.9560427186372917e-05
+          }
+        }
+      },
+      "fine_q64_vs_q32": {
+        "relative_L2": 1.3026792632531798e-05,
+        "max_absolute_difference_A": 1.6973567276700245e-06,
+        "squared_error_region_shares": {
+          "feed_first_5mm": {
+            "squared_error_share": 0.8615944301261214,
+            "relative_L2_to_comparison_profile": 4.09988153234986e-05
+          },
+          "feed_first_10mm": {
+            "squared_error_share": 0.8763734034918255,
+            "relative_L2_to_comparison_profile": 2.8634362705234615e-05
+          },
+          "remaining_vertical_10_to_65mm": {
+            "squared_error_share": 0.11795037001989998,
+            "relative_L2_to_comparison_profile": 5.062382932228109e-06
+          },
+          "horizontal_arm_65_to_85mm": {
+            "squared_error_share": 0.005676226488274503,
+            "relative_L2_to_comparison_profile": 5.06168739012346e-06
+          }
+        }
+      },
+      "fine_q64_vs_q16": {
+        "relative_L2": 6.371114781518927e-05,
+        "max_absolute_difference_A": 8.309350740999086e-06,
+        "squared_error_region_shares": {
+          "feed_first_5mm": {
+            "squared_error_share": 0.863078138402822,
+            "relative_L2_to_comparison_profile": 0.00020068715781185157
+          },
+          "feed_first_10mm": {
+            "squared_error_share": 0.8777057144324866,
+            "relative_L2_to_comparison_profile": 0.00014015035500972395
+          },
+          "remaining_vertical_10_to_65mm": {
+            "squared_error_share": 0.11667925880962991,
+            "relative_L2_to_comparison_profile": 2.4625233031939586e-05
+          },
+          "horizontal_arm_65_to_85mm": {
+            "squared_error_share": 0.005615026757883415,
+            "relative_L2_to_comparison_profile": 2.4621784214481656e-05
+          }
+        }
+      },
+      "mesh_change_q32_fine_vs_coarse": {
+        "relative_L2": 0.02978881032911359,
+        "max_absolute_difference_A": 0.0027614772617509204,
+        "squared_error_region_shares": {
+          "feed_first_5mm": {
+            "squared_error_share": 0.49359817316628757,
+            "relative_L2_to_comparison_profile": 0.07093467130553673
+          },
+          "feed_first_10mm": {
+            "squared_error_share": 0.5568547469568376,
+            "relative_L2_to_comparison_profile": 0.05211399868724639
+          },
+          "remaining_vertical_10_to_65mm": {
+            "squared_error_share": 0.41365902367879137,
+            "relative_L2_to_comparison_profile": 0.021676383389376115
+          },
+          "horizontal_arm_65_to_85mm": {
+            "squared_error_share": 0.02948622936437119,
+            "relative_L2_to_comparison_profile": 0.026653244099847446
+          }
+        }
+      },
+      "mesh_change_q64_fine_vs_coarse": {
+        "relative_L2": 0.02979979536074793,
+        "max_absolute_difference_A": 0.0027629500305798157,
+        "squared_error_region_shares": {
+          "feed_first_5mm": {
+            "squared_error_share": 0.49400457482767557,
+            "relative_L2_to_comparison_profile": 0.07099007982089314
+          },
+          "feed_first_10mm": {
+            "squared_error_share": 0.5572120476180255,
+            "relative_L2_to_comparison_profile": 0.05214996653240442
+          },
+          "remaining_vertical_10_to_65mm": {
+            "squared_error_share": 0.41332602924128464,
+            "relative_L2_to_comparison_profile": 0.0216756444085552
+          },
+          "horizontal_arm_65_to_85mm": {
+            "squared_error_share": 0.029461923140689798,
+            "relative_L2_to_comparison_profile": 0.02665208375148382
+          }
+        }
+      }
+    }
+  },
+  "impedance_pairwise_comparisons": {
+    "fine_q16_to_q32": {
+      "from": {
+        "segment_length_mm": 1.25,
+        "quadrature_order": 16
+      },
+      "to": {
+        "segment_length_mm": 1.25,
+        "quadrature_order": 32
+      },
+      "delta_resistance_ohm": 0.041695073972014995,
+      "delta_reactance_ohm": 0.007346777333786747,
+      "complex_impedance_difference_ohm": 0.0423373869142162,
+      "relative_complex_impedance_difference": 0.0005291971471524938,
+      "resistance_change_magnitude_ohm": 0.041695073972014995,
+      "reactance_change_magnitude_ohm": 0.007346777333786747
+    },
+    "fine_q32_to_q64": {
+      "from": {
+        "segment_length_mm": 1.25,
+        "quadrature_order": 32
+      },
+      "to": {
+        "segment_length_mm": 1.25,
+        "quadrature_order": 64
+      },
+      "delta_resistance_ohm": 0.010709284100443028,
+      "delta_reactance_ohm": 0.0018854578585560944,
+      "complex_impedance_difference_ohm": 0.010873992701873253,
+      "relative_complex_impedance_difference": 0.00013586387531305997,
+      "resistance_change_magnitude_ohm": 0.010709284100443028,
+      "reactance_change_magnitude_ohm": 0.0018854578585560944
+    },
+    "fine_q16_to_q64": {
+      "from": {
+        "segment_length_mm": 1.25,
+        "quadrature_order": 16
+      },
+      "to": {
+        "segment_length_mm": 1.25,
+        "quadrature_order": 64
+      },
+      "delta_resistance_ohm": 0.052404358072458024,
+      "delta_reactance_ohm": 0.009232235192342841,
+      "complex_impedance_difference_ohm": 0.0532113795313853,
+      "relative_complex_impedance_difference": 0.0006651168694259274,
+      "resistance_change_magnitude_ohm": 0.052404358072458024,
+      "reactance_change_magnitude_ohm": 0.009232235192342841
+    },
+    "mesh_q32_coarse_to_fine": {
+      "from": {
+        "segment_length_mm": 2.5,
+        "quadrature_order": 32
+      },
+      "to": {
+        "segment_length_mm": 1.25,
+        "quadrature_order": 32
+      },
+      "delta_resistance_ohm": -20.157860523613117,
+      "delta_reactance_ohm": 3.2962154144694082,
+      "complex_impedance_difference_ohm": 20.42558143476033,
+      "relative_complex_impedance_difference": 0.221017422927741,
+      "resistance_change_magnitude_ohm": 20.157860523613117,
+      "reactance_change_magnitude_ohm": 3.2962154144694082
+    },
+    "mesh_q64_coarse_to_fine": {
+      "from": {
+        "segment_length_mm": 2.5,
+        "quadrature_order": 64
+      },
+      "to": {
+        "segment_length_mm": 1.25,
+        "quadrature_order": 64
+      },
+      "delta_resistance_ohm": -20.17361616336445,
+      "delta_reactance_ohm": 3.3041317508863273,
+      "complex_impedance_difference_ohm": 20.442408755671984,
+      "relative_complex_impedance_difference": 0.2211586358548714,
+      "resistance_change_magnitude_ohm": 20.17361616336445,
+      "reactance_change_magnitude_ohm": 3.3041317508863273
+    }
+  },
+  "source_audit": {
+    "basis_testing": "Piecewise linear nodal hat functions; Galerkin element-pair integrals with both observation and source basis functions. Open-end nodal unknown excluded.",
+    "self": "G=exp(-j k R_eff)/(4 pi R_eff), R_eff=sqrt((s-s')^2+a^2).",
+    "adjacent": "Endpoint-clustered t-to-t^2 tensor quadrature, order max(16,2q), R_eff=sqrt(R^2+a^2).",
+    "nonadjacent": "Centerline Green function exp(-j k R)/(4 pi R), no radius regularization.",
+    "direct_vector": "A_mn=integral integral (f_m f_n t_m dot t_n) G d s d s'; matrix term +j k eta A_mn.",
+    "direct_scalar": "Phi_mn=integral integral (df_m/ds)(df_n/ds') G d s d s'; matrix term -j eta/k Phi_mn.",
+    "pec_image": "Reflect source y coordinate; reflected tangent (-t_x,+t_y,-t_z); scalar image sign default -1. Image distance uses unregularized centerline R_img, then exp(-j k R_img)/(4 pi R_img).",
+    "feed": "Delta-gap vector places 1 V at feed-node basis coefficient. For build_mesh feed_node=0; solve_mom extracts I[feed_node] and Zin=V/I_feed.",
+    "potential_limitations": [
+      "Finite-radius kernel is used for direct self and adjacent pairs, but not direct nonadjacent pairs or PEC image pairs. This is an implementation fact; whether it is inadequate for these geometries requires convergence/reference evidence.",
+      "Source comment in PEC branch calls its baseline validated; the reviewed reports provide no validation evidence for that claim.",
+      "solve_mom's I[mesh.feed_node] indexing is valid for current build_mesh feed node 0, but is not general for a nonzero feed-node index because the assembly maps nodes to columns excluding the open endpoint."
+    ]
+  },
+  "source_sha256_before": {
+    "data/generate_dataset.py": "4e7867ae49f4be6b4ea72bb3e2d3190e99ee56b791a4933ba92347337120aef2",
+    "physics/thin_wire_mpiemom.py": "51f37ba014b16159c3204b0577e9de951a8fcb9d9e3dff199b0a3c8d68be79da"
+  },
+  "source_sha256_after": {
+    "data/generate_dataset.py": "4e7867ae49f4be6b4ea72bb3e2d3190e99ee56b791a4933ba92347337120aef2",
+    "physics/thin_wire_mpiemom.py": "51f37ba014b16159c3204b0577e9de951a8fcb9d9e3dff199b0a3c8d68be79da"
+  },
+  "source_hashes_unchanged": true
+}

@@ -1,0 +1,47 @@
+﻿C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_mesh_convergence_v30.py:77: residual = float(np.linalg.norm(Z @ I - V) / max(np.linalg.norm(V), 1e-30))
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_mesh_convergence_v30.py:107: "relative_solve_residual": residual,
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_mesh_convergence_v30.py:118: f"cond={cond:.6e} residual={residual:.3e}"
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_mesh_convergence_v30.py:122: f"| relative change vs previous mesh={change_text}"
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_mesh_convergence_v30.py:151: print("- Small solve residual means the linear system was solved, not that the physics is correct.")
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_mesh_convergence_v30.py:152: print("- Relative changes compare successive segment sizes at fixed quadrature order.")
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_mesh_q16_v32.py:35: print("BEND MONOPOLE - MESH CONVERGENCE AT Q16 V32")
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_mesh_q16_v32.py:68: residual = float(np.linalg.norm(Z @ I - V) / max(np.linalg.norm(V), 1e-30))
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_mesh_q16_v32.py:89: "relative_solve_residual": residual,
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_mesh_q16_v32.py:100: f"cond={cond:.6e} residual={residual:.3e}"
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_mesh_q16_v32.py:125: print("Judge convergence from impedance changes, not solve residual alone.")
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_pec_feed_port_formulation_v19.py:488: print("OVERALL V19 SOFTWARE AUDIT: COMPLETE")
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_pec_image_kernel_math_v22.py:138: print("The pointwise 1/R kernel is singular for those quadrature pairs.")
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_pec_image_kernel_math_v22.py:139: print("A real cross-section average needs an explicitly defined singular-integral")
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_pec_image_kernel_math_v22.py:166: print("Scope: Green-kernel identities and feed/image cross-section singular geometry.")
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:630: # Production source-direction image sign.
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:844: # Residuals.
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:847: production_residual = (
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:853: independent_residual = (
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:859: production_relative_residual = (
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:861: production_residual
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:871: independent_relative_residual = (
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:873: independent_residual
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:967: "production_relative_residual":
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:968: production_relative_residual,
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:970: "independent_relative_residual":
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:971: independent_relative_residual,
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:1125: print("RESIDUALS")
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:1129: f"Production residual : "
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:1130: f"{audit['production_relative_residual']:.12e}"
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:1134: f"Independent residual: "
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:1135: f"{audit['independent_relative_residual']:.12e}"
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:1216: "production_relative_residual"
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:1223: "independent_relative_residual"
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:1342: overall_pass = (
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:1364: if overall_pass:
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:1367: "OVERALL BENT PRODUCTION MATRIX AUDIT: PASS"
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_production_matrix_audit.py:1385: "OVERALL BENT PRODUCTION MATRIX AUDIT: FAIL"
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_quadrature_sensitivity_v31.py:84: residual = float(
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_quadrature_sensitivity_v31.py:109: "relative_solve_residual": residual,
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_quadrature_sensitivity_v31.py:116: f"    finite={finite} cond={cond:.6e} residual={residual:.3e} "
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_bent_quadrature_sensitivity_v31.py:168: print("- If results still change with quadrature order, fixed-order mesh convergence is not reliable.")
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_efie_term_ablation_v34.py:32: residual = float(np.linalg.norm(Z @ I - V) / max(np.linalg.norm(V), 1e-300))
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_efie_term_ablation_v34.py:34: return zin, cond, residual, finite
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_efie_term_ablation_v34.py:70: zin, cond, residual, finite = metrics(systems[label], V, feed)
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_efie_term_ablation_v34.py:79: "relative_linear_residual": residual,
+C:\Users\NIB8KOR\WorkSpace\PDE\Bend_Monopole_PDE\verification\verify_efie_term_ablation_v34.py:85: f"|Z|={abs(zin):.6f} Ω cond={cond:.3e} residual={residual:.3e} finite={finite}")

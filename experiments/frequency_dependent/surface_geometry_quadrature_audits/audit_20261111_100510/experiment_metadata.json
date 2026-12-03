@@ -1,0 +1,78 @@
+{
+  "experiment": "finite_radius_geometry_clearance_and_decoupled_quadrature_audit_corrected",
+  "timestamp": "audit_20261111_100510",
+  "frequency_hz": 1000000000.0,
+  "geometry_mm": {
+    "vertical": 60.0,
+    "horizontal": 25.0,
+    "bend_angle_deg": 90.0
+  },
+  "wire_radius_mm": 1.0,
+  "meshes_mm": [
+    0.8333333333333334,
+    0.625,
+    0.5
+  ],
+  "focus_pairs": [
+    [
+      94,
+      97
+    ],
+    [
+      94,
+      96
+    ],
+    [
+      95,
+      97
+    ]
+  ],
+  "axial_sweep": [
+    8,
+    12,
+    16,
+    20,
+    28,
+    36
+  ],
+  "azimuth_sweep": [
+    8,
+    12,
+    16,
+    24,
+    32,
+    48
+  ],
+  "fixed_axial_for_azimuth_sweep": 24,
+  "fixed_azimuth_for_axial_sweep": 32,
+  "clearance_sampling": {
+    "axial_samples_per_segment": 161,
+    "azimuth_samples": 360,
+    "method": "161 axial samples and 360 azimuth samples per side surface; screening estimate, not certified global minimum; end caps excluded"
+  },
+  "physical_scope": [
+    "The uniform-azimuth cylindrical side-surface model omits end caps and circumferential current variation.",
+    "Centreline distance below 2a is not by itself a finite-segment cylinder-overlap test.",
+    "Sampled side-surface clearance is a screening estimate, not a certified global minimum; end caps are excluded.",
+    "Pairs flagged as touching by the surface screen are excluded; remaining pairs still need geometric validation.",
+    "A continuous elbow/junction geometry is needed where finite-radius arms overlap.",
+    "This audit does not modify or validate the production EFIE solver."
+  ],
+  "source_sha256_before": {
+    "physics/thin_wire_mpiemom.py": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+    "geometry/bend_monopole.py": "13b1d021c6edc7895568ca8df661af7dbb11103e9a1d54f81c1874cbf8081afe"
+  },
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "source_sha256_after": {
+    "physics/thin_wire_mpiemom.py": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+    "geometry/bend_monopole.py": "13b1d021c6edc7895568ca8df661af7dbb11103e9a1d54f81c1874cbf8081afe"
+  },
+  "solver_and_geometry_unchanged": true,
+  "geometry_records": 27,
+  "quadrature_records": 276,
+  "entry_records": 1104,
+  "axis_distance_below_diameter_count": 27,
+  "surface_touch_screen_count": 4,
+  "eligible_surface_pair_count": 23
+}

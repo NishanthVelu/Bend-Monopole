@@ -1,0 +1,25 @@
+{
+  "status": "EXPERIMENTAL_SOLVER_LABEL_COMPARISON_ONLY",
+  "physical_validation": "NOT_ESTABLISHED",
+  "dataset_sha256": "33bba07482e37b28f5be3c1e0f3500ebb1a3cd9152174878b1f476a3791ce21a",
+  "metadata_sha256": "43f2192c3a79825f4808d7434daf1d6ea220cc7be4dd2e45948b9584c5766421",
+  "cno_sha256": "5e2e651d8c419ee08ffd65961ec8ba3e3cabb0f9495305e2487fddc087d51b36",
+  "geometries_evaluated": 2091,
+  "current_profile_points": 188858,
+  "overall_point_weighted_metrics": {
+    "points": 188858,
+    "mae_mA": 0.051561739603789576,
+    "rmse_mA": 0.08440148190050895,
+    "max_abs_error_mA": 1.3662185668945312,
+    "bias_mA": 0.008280316595748726
+  },
+  "geometry_macro_average": {
+    "mae_mA": 0.060880468428052295,
+    "rmse_mA": 0.07728294749781639,
+    "max_abs_error_mA": 1.3662185668945312,
+    "bias_mA": 0.010911340001903047
+  },
+  "reference_target_scaling": "Targets are already in physical amperes; no RMS scaling applied.",
+  "prediction_scaling": "CNO normalized output multiplied by current_channel_rms_A.",
+  "warning": "This corrected evaluation reproduces the dashboard scaling: reference targets are already in physical amperes, while only CNO predictions are multiplied by current_channel_rms_A. It compares frozen-CNO predictions with dataset targets over all 2091 geometries. It is not independent physical validation."
+}

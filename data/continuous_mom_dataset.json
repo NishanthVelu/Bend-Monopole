@@ -1,0 +1,28 @@
+{
+  "dataset_type": "continuous_geometry_frequency_mom_labels",
+  "samples_requested": 600,
+  "samples_written": 600,
+  "samples_skipped": 0,
+  "vertical_range_mm": [
+    30.0,
+    180.0
+  ],
+  "horizontal_range_mm": [
+    0.0,
+    100.0
+  ],
+  "frequency_range_hz": [
+    500000000.0,
+    3000000000.0
+  ],
+  "grid_size": 96,
+  "wire_radius_mm": 1.0,
+  "nominal_segment_length_mm": 2.5,
+  "quadrature_order": 8,
+  "include_pec_image": false,
+  "bend_angle_deg": 90,
+  "solver": "physics.thin_wire_mpiemom.build_mesh + solve_mom",
+  "target_representation": "real/imaginary nodal current rasterized to 2D centreline mask; input impedance Re/Im",
+  "warning": "Experimental solver-generated labels. Numerical execution is not physical validation. Extrapolation outside these generated parameter ranges is not validated.",
+  "skipped_samples": []
+}

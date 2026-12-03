@@ -1,0 +1,50 @@
+{
+  "status": "HELD_OUT_REGIONAL_CURRENT_EVALUATION",
+  "dataset": "C:\\Users\\NIB8KOR\\WorkSpace\\PDE\\3. Bend_Monopole_PDE_Manager\\data\\direct_nodal_path_v1.npz",
+  "checkpoint": "C:\\Users\\NIB8KOR\\WorkSpace\\PDE\\3. Bend_Monopole_PDE_Manager\\continuous_surrogate\\checkpoints\\direct_nodal_path_v1.pt",
+  "validation_samples": 120,
+  "overall": {
+    "real_mae_mA": 2.585052490234375,
+    "imag_mae_mA": 3.5731751918792725,
+    "magnitude_mae_mA": 3.594062566757202
+  },
+  "regions": {
+    "feed_0_to_10mm": {
+      "real_mae_mA": 3.7462158203125,
+      "imag_mae_mA": 5.197663307189941,
+      "magnitude_mae_mA": 5.5521159172058105,
+      "evaluated_points": 1745
+    },
+    "vertical_arm_excluding_feed_and_bend": {
+      "real_mae_mA": 3.3039371967315674,
+      "imag_mae_mA": 4.586156368255615,
+      "magnitude_mae_mA": 4.591892719268799,
+      "evaluated_points": 17913
+    },
+    "bend_within_5mm_of_V": {
+      "real_mae_mA": 2.5000741481781006,
+      "imag_mae_mA": 3.4346632957458496,
+      "magnitude_mae_mA": 3.3610446453094482,
+      "evaluated_points": 2021
+    },
+    "horizontal_arm_excluding_bend": {
+      "real_mae_mA": 0.9529564380645752,
+      "imag_mae_mA": 1.230001449584961,
+      "magnitude_mae_mA": 1.2845853567123413,
+      "evaluated_points": 7151
+    },
+    "open_end_last_10mm": {
+      "real_mae_mA": 1.1132919788360596,
+      "imag_mae_mA": 1.6746296882629395,
+      "magnitude_mae_mA": 1.4700767993927002,
+      "evaluated_points": 2084
+    }
+  },
+  "physical_validation": "NOT_ESTABLISHED",
+  "region_definitions_mm": {
+    "feed": "s <= min(10 mm, 0.10*V)",
+    "bend": "|s - V| <= 5 mm",
+    "open_end": "s >= V + H - 10 mm"
+  },
+  "note": "This is held-out agreement with the dataset's experimental thin-wire solver labels; it is not independent physical validation."
+}

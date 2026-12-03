@@ -1,0 +1,43 @@
+{
+  "solver_sha256_before": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_sha256_after": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_unchanged": true,
+  "cases": 24,
+  "ordered_pair_types": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      3,
+      0
+    ]
+  ],
+  "quadrature_orders": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "note": "Read-only extraction of local image scalar/vector 2x2 blocks."
+}

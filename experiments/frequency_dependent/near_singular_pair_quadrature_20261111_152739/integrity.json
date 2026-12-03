@@ -1,0 +1,36 @@
+{
+  "solver_sha256_before": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_sha256_after": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_unchanged": true,
+  "expected_solver_sha256": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "geometries_mm": [
+    [
+      60.0,
+      15.0
+    ],
+    [
+      60.0,
+      30.0
+    ]
+  ],
+  "mesh_sizes_mm": [
+    0.625,
+    1.25
+  ],
+  "quadrature_orders": [
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "assembled_max_order": 64,
+  "wire_radius_mm": 1.0,
+  "max_distance_radii": 2.5,
+  "max_pairs_per_case": 12,
+  "selected_pair_count": 48,
+  "pair_quadrature_rows": 240,
+  "assembled_rows": 12,
+  "pec": false,
+  "scope": "independent quadrature convergence for selected direct nonadjacent pair integrals; same EFIE kernel, not independent physical validation"
+}

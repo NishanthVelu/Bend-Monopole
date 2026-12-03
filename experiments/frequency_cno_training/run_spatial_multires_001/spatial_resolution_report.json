@@ -1,0 +1,74 @@
+{
+  "status": "EXPERIMENTAL_FROZEN_CNO_SPATIAL_RESOLUTION_ABLATION",
+  "physical_validation": "NOT_ESTABLISHED",
+  "interpretation_warning": "The historical test split was previously inspected and must not be treated as an untouched independent test set. Use validation metrics for this controlled ablation; historical test metrics are diagnostic only.",
+  "device": "cpu",
+  "seed": 20261116,
+  "dataset_sha256": "33bba07482e37b28f5be3c1e0f3500ebb1a3cd9152174878b1f476a3791ce21a",
+  "metadata_sha256": "43f2192c3a79825f4808d7434daf1d6ea220cc7be4dd2e45948b9584c5766421",
+  "cno_checkpoint_sha256": "5e2e651d8c419ee08ffd65961ec8ba3e3cabb0f9495305e2487fddc087d51b36",
+  "cno_checkpoint": "experiments\\frequency_cno_training\\run_horizontal_resonance_aware_001\\frequency_cno_best.pt",
+  "split_sizes": {
+    "train": 1681,
+    "validation": 205,
+    "historical_test_exposed": 205
+  },
+  "feature_variant": "8x8_plus_16x16",
+  "fixed_conditions": {
+    "same_frozen_cno": true,
+    "same_head_architecture": true,
+    "same_optimizer_and_loss": true,
+    "same_train_validation_test_indices": true,
+    "training_only_normalization_and_resonance_weights": true
+  },
+  "results": {
+    "8x8_plus_16x16": {
+      "spatial_bins": [
+        [
+          8,
+          8
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "feature_width": 10307,
+      "best_epoch": 69,
+      "best_validation_objective": 0.02016758732497692,
+      "validation_metrics_ohm": {
+        "resistance": {
+          "mae_ohm": 7.653539657592773,
+          "rmse_ohm": 15.528436660766602,
+          "max_abs_error_ohm": 80.53118896484375,
+          "bias_ohm": -4.002835750579834
+        },
+        "reactance": {
+          "mae_ohm": 8.821695327758789,
+          "rmse_ohm": 16.05035972595215,
+          "max_abs_error_ohm": 100.19839477539062,
+          "bias_ohm": -2.904325246810913
+        },
+        "reactance_sign_mismatches": 0,
+        "sample_count": 205
+      },
+      "historical_test_metrics_ohm": {
+        "resistance": {
+          "mae_ohm": 18.47025489807129,
+          "rmse_ohm": 33.6713981628418,
+          "max_abs_error_ohm": 146.2615966796875,
+          "bias_ohm": 0.018772665411233902
+        },
+        "reactance": {
+          "mae_ohm": 16.12228775024414,
+          "rmse_ohm": 36.08928680419922,
+          "max_abs_error_ohm": 296.951416015625,
+          "bias_ohm": -2.66339373588562
+        },
+        "reactance_sign_mismatches": 1,
+        "sample_count": 205
+      },
+      "checkpoint": "experiments\\frequency_cno_training\\run_spatial_multires_001\\pool_8x8_plus_16x16\\impedance_head.pt"
+    }
+  }
+}

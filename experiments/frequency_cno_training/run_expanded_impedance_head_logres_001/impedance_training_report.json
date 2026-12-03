@@ -1,0 +1,217 @@
+{
+  "status": "EXPERIMENTAL_HELD_OUT_SOLVER_LABEL_AGREEMENT_ONLY_NOT_PHYSICAL_VALIDATION",
+  "target_transform": {
+    "resistance": "natural_log_then_standardize; inverse=exp",
+    "reactance": "signed_linear_standardize"
+  },
+  "validation_samples": 459,
+  "validation_vertical_lengths_mm": [
+    40.0,
+    50.0,
+    60.0,
+    70.0,
+    80.0,
+    90.0,
+    100.0,
+    110.0,
+    120.0
+  ],
+  "training_samples": 1632,
+  "excluded_by_quality_gate": 0,
+  "best_epoch": 12,
+  "best_validation_transformed_target_mse": 0.09680192172527313,
+  "impedance_metrics": {
+    "resistance": {
+      "mae_ohm": 28.32973233367737,
+      "rmse_ohm": 98.98547748286363,
+      "mape_percent": 13.782670649462592,
+      "max_absolute_error_ohm": 697.2739778982217,
+      "truth_min_ohm": 7.703821807145727,
+      "truth_max_ohm": 1091.3329838131208
+    },
+    "reactance": {
+      "mae_ohm": 22.260871870230943,
+      "rmse_ohm": 61.117196231507606,
+      "mape_percent": 11.322595895500207,
+      "max_absolute_error_ohm": 415.0783907959932,
+      "truth_min_ohm": -637.7322647466917,
+      "truth_max_ohm": 476.48784386728784
+    },
+    "validation_samples": 459,
+    "validation_vertical_lengths_mm": [
+      40.0,
+      50.0,
+      60.0,
+      70.0,
+      80.0,
+      90.0,
+      100.0,
+      110.0,
+      120.0
+    ],
+    "best_epoch": 12,
+    "best_validation_transformed_target_mse": 0.09680192172527313,
+    "positive_resistance_guarantee": true
+  },
+  "group_metrics": [
+    {
+      "vertical_length_mm": 40.0,
+      "component": "resistance",
+      "sample_count": 51,
+      "mae_ohm": 146.29838595210407,
+      "rmse_ohm": 260.2745974408861,
+      "max_absolute_error_ohm": 697.2739778982217
+    },
+    {
+      "vertical_length_mm": 40.0,
+      "component": "reactance",
+      "sample_count": 51,
+      "mae_ohm": 71.76069338575235,
+      "rmse_ohm": 125.04876389397393,
+      "max_absolute_error_ohm": 415.0783907959932
+    },
+    {
+      "vertical_length_mm": 50.0,
+      "component": "resistance",
+      "sample_count": 51,
+      "mae_ohm": 59.36188218395075,
+      "rmse_ohm": 126.66176696390902,
+      "max_absolute_error_ohm": 391.1351664365509
+    },
+    {
+      "vertical_length_mm": 50.0,
+      "component": "reactance",
+      "sample_count": 51,
+      "mae_ohm": 58.91091879592899,
+      "rmse_ohm": 121.04951921215493,
+      "max_absolute_error_ohm": 410.21895668917404
+    },
+    {
+      "vertical_length_mm": 60.0,
+      "component": "resistance",
+      "sample_count": 51,
+      "mae_ohm": 23.912360822532932,
+      "rmse_ohm": 63.50134263110832,
+      "max_absolute_error_ohm": 302.5871270438106
+    },
+    {
+      "vertical_length_mm": 60.0,
+      "component": "reactance",
+      "sample_count": 51,
+      "mae_ohm": 26.812976271728175,
+      "rmse_ohm": 51.60638799331102,
+      "max_absolute_error_ohm": 164.73501997000977
+    },
+    {
+      "vertical_length_mm": 70.0,
+      "component": "resistance",
+      "sample_count": 51,
+      "mae_ohm": 7.915491094239519,
+      "rmse_ohm": 12.324340949699256,
+      "max_absolute_error_ohm": 27.726249308234685
+    },
+    {
+      "vertical_length_mm": 70.0,
+      "component": "reactance",
+      "sample_count": 51,
+      "mae_ohm": 11.490855192168238,
+      "rmse_ohm": 17.938464448318882,
+      "max_absolute_error_ohm": 74.26183236302148
+    },
+    {
+      "vertical_length_mm": 80.0,
+      "component": "resistance",
+      "sample_count": 51,
+      "mae_ohm": 6.686497092828125,
+      "rmse_ohm": 11.58689626593331,
+      "max_absolute_error_ohm": 29.58216499764299
+    },
+    {
+      "vertical_length_mm": 80.0,
+      "component": "reactance",
+      "sample_count": 51,
+      "mae_ohm": 5.957881232410132,
+      "rmse_ohm": 7.241387246089631,
+      "max_absolute_error_ohm": 14.053810290330574
+    },
+    {
+      "vertical_length_mm": 90.0,
+      "component": "resistance",
+      "sample_count": 51,
+      "mae_ohm": 3.3176994467774277,
+      "rmse_ohm": 5.833401644842006,
+      "max_absolute_error_ohm": 18.953052235350896
+    },
+    {
+      "vertical_length_mm": 90.0,
+      "component": "reactance",
+      "sample_count": 51,
+      "mae_ohm": 4.121325989303094,
+      "rmse_ohm": 5.2412983349434,
+      "max_absolute_error_ohm": 11.755183460500916
+    },
+    {
+      "vertical_length_mm": 100.0,
+      "component": "resistance",
+      "sample_count": 51,
+      "mae_ohm": 1.6376761908495676,
+      "rmse_ohm": 2.451730520046243,
+      "max_absolute_error_ohm": 8.538604777965332
+    },
+    {
+      "vertical_length_mm": 100.0,
+      "component": "reactance",
+      "sample_count": 51,
+      "mae_ohm": 5.47812538584006,
+      "rmse_ohm": 6.359835814287546,
+      "max_absolute_error_ohm": 11.907846726193839
+    },
+    {
+      "vertical_length_mm": 110.0,
+      "component": "resistance",
+      "sample_count": 51,
+      "mae_ohm": 1.7401735769593403,
+      "rmse_ohm": 2.5035400060529787,
+      "max_absolute_error_ohm": 5.092580806715063
+    },
+    {
+      "vertical_length_mm": 110.0,
+      "component": "reactance",
+      "sample_count": 51,
+      "mae_ohm": 6.850868118988017,
+      "rmse_ohm": 8.396637999994203,
+      "max_absolute_error_ohm": 14.654696168388341
+    },
+    {
+      "vertical_length_mm": 120.0,
+      "component": "resistance",
+      "sample_count": 51,
+      "mae_ohm": 4.097424642854548,
+      "rmse_ohm": 5.672755805547183,
+      "max_absolute_error_ohm": 10.934202615207496
+    },
+    {
+      "vertical_length_mm": 120.0,
+      "component": "reactance",
+      "sample_count": 51,
+      "mae_ohm": 8.964202459959418,
+      "rmse_ohm": 12.3190055057077,
+      "max_absolute_error_ohm": 25.096501243421102
+    }
+  ],
+  "dataset_sha256": "33bba07482e37b28f5be3c1e0f3500ebb1a3cd9152174878b1f476a3791ce21a",
+  "metadata_sha256": "43f2192c3a79825f4808d7434daf1d6ea220cc7be4dd2e45948b9584c5766421",
+  "base_checkpoint_sha256": "9442a39e571954211b9fd38d86a753627417e06a4bdb0704f71fb8c83311f964",
+  "base_current_checkpoint": "C:\\Users\\NIB8KOR\\WorkSpace\\PDE\\Bend_Monopole_PDE\\experiments\\frequency_cno_training\\run_expanded_001\\frequency_cno_best.pt",
+  "backbone_frozen": true,
+  "current_field_model_modified": false,
+  "physical_validation": "NOT_ESTABLISHED",
+  "notes": [
+    "Resistance is predicted in log space and exponentiated, so the output is strictly positive.",
+    "Reactance remains signed and is trained as a standardized linear target.",
+    "The same quality filter and complete-vertical-group validation split as the base CNO are enforced.",
+    "The current-field CNO checkpoint is preserved unchanged.",
+    "Targets are experimental EFIE/MoM solver labels, not measured antenna impedances.",
+    "Improved held-out metrics must be demonstrated; the transform alone does not guarantee lower error."
+  ]
+}

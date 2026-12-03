@@ -1,0 +1,18 @@
+{
+  "status": "EXPERIMENTAL_SURROGATE_METRICS",
+  "dataset_status": "EXPERIMENTAL_UNVALIDATED_SOLVER_LABELS",
+  "n_total_samples": 20,
+  "n_validation_samples": 4,
+  "validation_indices": [
+    15,
+    9,
+    14,
+    7
+  ],
+  "mse": 0.030796341598033905,
+  "rmse_A_per_pixel": 0.17548886459839527,
+  "mae_A_per_pixel": 0.12093106657266617,
+  "metal_mask_rmse_A_per_pixel": 0.03788990154862404,
+  "relative_l2_error": 83.0269546508789,
+  "note": "Small grid datasets and unvalidated MoM labels are not engineering-grade physical validation."
+}

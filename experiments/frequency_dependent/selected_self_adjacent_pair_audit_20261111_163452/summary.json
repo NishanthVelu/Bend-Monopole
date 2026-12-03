@@ -1,0 +1,242 @@
+[
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 15.0,
+    "mesh_mm": 0.625,
+    "pair": "bend_adjacent",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 1.5505383197651812e-15,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 15.0,
+    "mesh_mm": 0.625,
+    "pair": "bend_image_adjacent",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 1.9630822872362355e-16,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 15.0,
+    "mesh_mm": 0.625,
+    "pair": "first_vertical_adjacent",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 2.000474467215289e-15,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 15.0,
+    "mesh_mm": 0.625,
+    "pair": "first_vertical_image_adjacent",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 3.5572474631536173e-16,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 15.0,
+    "mesh_mm": 0.625,
+    "pair": "first_vertical_image_self",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 0.00010399506908107496,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 15.0,
+    "mesh_mm": 0.625,
+    "pair": "first_vertical_self",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 6.135817892668609e-16,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 15.0,
+    "mesh_mm": 1.25,
+    "pair": "bend_adjacent",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 2.861321738973898e-15,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 15.0,
+    "mesh_mm": 1.25,
+    "pair": "bend_image_adjacent",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 1.0705071957189304e-16,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 15.0,
+    "mesh_mm": 1.25,
+    "pair": "first_vertical_adjacent",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 3.0774375648197948e-15,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 15.0,
+    "mesh_mm": 1.25,
+    "pair": "first_vertical_image_adjacent",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 4.743883991366955e-16,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 15.0,
+    "mesh_mm": 1.25,
+    "pair": "first_vertical_image_self",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 0.00010402126641472924,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 15.0,
+    "mesh_mm": 1.25,
+    "pair": "first_vertical_self",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 1.094303821560541e-15,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 30.0,
+    "mesh_mm": 0.625,
+    "pair": "bend_adjacent",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 1.5505383197651812e-15,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 30.0,
+    "mesh_mm": 0.625,
+    "pair": "bend_image_adjacent",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 1.9630822872362355e-16,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 30.0,
+    "mesh_mm": 0.625,
+    "pair": "first_vertical_adjacent",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 2.000474467215289e-15,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 30.0,
+    "mesh_mm": 0.625,
+    "pair": "first_vertical_image_adjacent",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 3.5572474631536173e-16,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 30.0,
+    "mesh_mm": 0.625,
+    "pair": "first_vertical_image_self",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 0.00010399506908107496,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 30.0,
+    "mesh_mm": 0.625,
+    "pair": "first_vertical_self",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 6.135817892668609e-16,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 30.0,
+    "mesh_mm": 1.25,
+    "pair": "bend_adjacent",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 2.861321738973898e-15,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 30.0,
+    "mesh_mm": 1.25,
+    "pair": "bend_image_adjacent",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 1.0705071957189304e-16,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 30.0,
+    "mesh_mm": 1.25,
+    "pair": "first_vertical_adjacent",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 3.0774375648197948e-15,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 30.0,
+    "mesh_mm": 1.25,
+    "pair": "first_vertical_image_adjacent",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 4.743883991366955e-16,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 30.0,
+    "mesh_mm": 1.25,
+    "pair": "first_vertical_image_self",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 0.00010402126641472924,
+    "first_to_last_change_not_recomputed": true
+  },
+  {
+    "vertical_mm": 60.0,
+    "horizontal_mm": 30.0,
+    "mesh_mm": 1.25,
+    "pair": "first_vertical_self",
+    "first_order": 32,
+    "last_order": 128,
+    "last_step_relative_change": 1.094303821560541e-15,
+    "first_to_last_change_not_recomputed": true
+  }
+]

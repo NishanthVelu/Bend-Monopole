@@ -1,0 +1,116 @@
+{
+  "status": "EXPERIMENTAL_RASTERIZATION_DIAGNOSTIC",
+  "physical_validation": "NOT_ESTABLISHED",
+  "dataset": "data\\processed\\bend_monopole_experimental_63.npz",
+  "metadata": "data\\metadata\\bend_monopole_experimental_63.json",
+  "samples": [
+    {
+      "sample": 5,
+      "parameters_mm": [
+        50.0,
+        22.5
+      ],
+      "mesh_elements": 29,
+      "total_pixel_visits": 145,
+      "unique_pixels_visited": 62,
+      "pixels_written_multiple_times": 45,
+      "excess_writes_beyond_first": 83,
+      "pixels_with_shared_node_between_elements": 45,
+      "repeated_pixels_without_shared_node": 0,
+      "max_overwritten_current_difference_A": 0.0012851669606649854,
+      "mean_overwritten_current_difference_A": 0.00030371776760993564,
+      "max_difference_from_stored_target_A": 1.8299224635587308e-09,
+      "stored_target_reproduced_with_same_solver_and_rasterizer": true
+    },
+    {
+      "sample": 7,
+      "parameters_mm": [
+        50.0,
+        27.5
+      ],
+      "mesh_elements": 31,
+      "total_pixel_visits": 155,
+      "unique_pixels_visited": 68,
+      "pixels_written_multiple_times": 49,
+      "excess_writes_beyond_first": 87,
+      "pixels_with_shared_node_between_elements": 49,
+      "repeated_pixels_without_shared_node": 0,
+      "max_overwritten_current_difference_A": 0.0077083116680949325,
+      "mean_overwritten_current_difference_A": 0.0017303358894283924,
+      "max_difference_from_stored_target_A": 7.420494357868179e-09,
+      "stored_target_reproduced_with_same_solver_and_rasterizer": true
+    },
+    {
+      "sample": 18,
+      "parameters_mm": [
+        60.0,
+        10.0
+      ],
+      "mesh_elements": 28,
+      "total_pixel_visits": 140,
+      "unique_pixels_visited": 53,
+      "pixels_written_multiple_times": 46,
+      "excess_writes_beyond_first": 87,
+      "pixels_with_shared_node_between_elements": 46,
+      "repeated_pixels_without_shared_node": 0,
+      "max_overwritten_current_difference_A": 0.0009849132990628875,
+      "mean_overwritten_current_difference_A": 0.000303985290681423,
+      "max_difference_from_stored_target_A": 1.6803368974027677e-09,
+      "stored_target_reproduced_with_same_solver_and_rasterizer": true
+    },
+    {
+      "sample": 27,
+      "parameters_mm": [
+        65.0,
+        10.0
+      ],
+      "mesh_elements": 30,
+      "total_pixel_visits": 150,
+      "unique_pixels_visited": 56,
+      "pixels_written_multiple_times": 49,
+      "excess_writes_beyond_first": 94,
+      "pixels_with_shared_node_between_elements": 49,
+      "repeated_pixels_without_shared_node": 0,
+      "max_overwritten_current_difference_A": 0.008245207324941274,
+      "mean_overwritten_current_difference_A": 0.0017336394941185654,
+      "max_difference_from_stored_target_A": 7.20146017818557e-09,
+      "stored_target_reproduced_with_same_solver_and_rasterizer": true
+    },
+    {
+      "sample": 28,
+      "parameters_mm": [
+        65.0,
+        12.5
+      ],
+      "mesh_elements": 31,
+      "total_pixel_visits": 155,
+      "unique_pixels_visited": 59,
+      "pixels_written_multiple_times": 51,
+      "excess_writes_beyond_first": 96,
+      "pixels_with_shared_node_between_elements": 51,
+      "repeated_pixels_without_shared_node": 0,
+      "max_overwritten_current_difference_A": 0.004168539135764709,
+      "mean_overwritten_current_difference_A": 0.0008573592044148311,
+      "max_difference_from_stored_target_A": 3.689941019402454e-09,
+      "stored_target_reproduced_with_same_solver_and_rasterizer": true
+    },
+    {
+      "sample": 52,
+      "parameters_mm": [
+        75.0,
+        27.5
+      ],
+      "mesh_elements": 41,
+      "total_pixel_visits": 205,
+      "unique_pixels_visited": 85,
+      "pixels_written_multiple_times": 66,
+      "excess_writes_beyond_first": 120,
+      "pixels_with_shared_node_between_elements": 66,
+      "repeated_pixels_without_shared_node": 0,
+      "max_overwritten_current_difference_A": 0.00023697878687655032,
+      "mean_overwritten_current_difference_A": 5.356169891364628e-05,
+      "max_difference_from_stored_target_A": 2.3228344421533098e-10,
+      "stored_target_reproduced_with_same_solver_and_rasterizer": true
+    }
+  ]
+}

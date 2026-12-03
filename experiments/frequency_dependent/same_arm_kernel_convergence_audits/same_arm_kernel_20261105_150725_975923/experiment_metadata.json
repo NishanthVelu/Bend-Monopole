@@ -1,0 +1,47 @@
+{
+  "experiment": "same_arm_nonadjacent_kernel_convergence_audit",
+  "timestamp": "20261105_150725_975923",
+  "solver_version": "adjacent-near-singular-pec-vector-v2",
+  "solver_sha256_before": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "frequency_hz": 1000000000.0,
+  "geometry_mm": {
+    "vertical": 60.0,
+    "horizontal": 25.0
+  },
+  "radius_mm": 1.0,
+  "quadrature": {
+    "production_order": 32,
+    "independent_gl_order": 12,
+    "composite_panels": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ]
+  },
+  "pec_image_in_full_system": true,
+  "image_scalar_sign": -1.0,
+  "kernel_modes": {
+    "centerline": "production nonadjacent kernel, independently integrated",
+    "radius_regularized": "diagnostic alternative only; not a proposed correction"
+  },
+  "limitations": [
+    "Independent quadrature tests integration of the stated kernel, not physical validity.",
+    "The radius-regularized alternative is diagnostic only and is not applied to production.",
+    "Only representative same-arm nonadjacent pairs are sampled.",
+    "PEC image formulation and equivalent-wire physical model remain independently unvalidated."
+  ],
+  "solver_sha256_after": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_unchanged": true,
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "mesh_cases_mm": [
+    0.8333333333333334,
+    0.625,
+    0.5
+  ],
+  "pair_count": 18,
+  "all_finite": true
+}

@@ -1,0 +1,696 @@
+{
+  "status": "HELD_OUT_XY_V4_RESIDUAL_ANALYSIS",
+  "dataset": "C:\\Users\\NIB8KOR\\WorkSpace\\PDE\\3. Bend_Monopole_PDE_Manager\\data\\continuous_mom_dataset_xy_v4_expanded(3).npz",
+  "checkpoint": "C:\\Users\\NIB8KOR\\WorkSpace\\PDE\\3. Bend_Monopole_PDE_Manager\\continuous_surrogate\\checkpoints\\continuous_surrogate_xy_v4_focused_candidate.pt",
+  "validation_samples_evaluated": 120,
+  "reference": "Stored impedances_ohm labels in the supplied dataset",
+  "residual_sign": "CNO prediction minus stored MoM reference",
+  "physical_validation": "NOT_ESTABLISHED",
+  "overall": {
+    "resistance": {
+      "samples": 120,
+      "mae_ohm": 11.532385797550281,
+      "rmse_ohm": 20.26592498784225,
+      "bias_ohm": -0.24816628967722257,
+      "max_absolute_error_ohm": 81.20989990234375,
+      "p95_absolute_error_ohm": 55.84328155517578
+    },
+    "reactance": {
+      "samples": 120,
+      "mae_ohm": 13.145959436893463,
+      "rmse_ohm": 20.741307307146293,
+      "bias_ohm": -1.8377478162447611,
+      "max_absolute_error_ohm": 107.77426147460938,
+      "p95_absolute_error_ohm": 49.53347434997557
+    }
+  },
+  "by_parameter": {
+    "vertical_V_mm": {
+      "resistance": [
+        {
+          "x_min": 40.40888214111328,
+          "x_max": 50.7029914855957,
+          "x_median": 46.80478286743164,
+          "samples": 20,
+          "mae_ohm": 11.731367951631546,
+          "mean_signed_error_ohm": 4.437749749422073,
+          "rmse_ohm": 16.89623976635851
+        },
+        {
+          "x_min": 50.77018356323242,
+          "x_max": 60.87003707885742,
+          "x_median": 56.94001388549805,
+          "samples": 20,
+          "mae_ohm": 13.54115816950798,
+          "mean_signed_error_ohm": 10.144800060987473,
+          "rmse_ohm": 20.99963403050593
+        },
+        {
+          "x_min": 61.5186882019043,
+          "x_max": 76.09720611572266,
+          "x_median": 67.8593521118164,
+          "samples": 20,
+          "mae_ohm": 4.480937814712524,
+          "mean_signed_error_ohm": 1.5531793117523194,
+          "rmse_ohm": 6.292637772644407
+        },
+        {
+          "x_min": 76.26248931884766,
+          "x_max": 88.80117797851562,
+          "x_median": 83.87413024902344,
+          "samples": 20,
+          "mae_ohm": 12.00350193977356,
+          "mean_signed_error_ohm": -7.571470880508423,
+          "rmse_ohm": 23.797772130197462
+        },
+        {
+          "x_min": 89.51306915283203,
+          "x_max": 105.18968200683594,
+          "x_median": 97.15900039672852,
+          "samples": 20,
+          "mae_ohm": 16.78403102606535,
+          "mean_signed_error_ohm": -8.83675778657198,
+          "rmse_ohm": 25.584778202535972
+        },
+        {
+          "x_min": 107.12522888183594,
+          "x_max": 119.47464752197266,
+          "x_median": 112.41471862792969,
+          "samples": 20,
+          "mae_ohm": 10.653317883610725,
+          "mean_signed_error_ohm": -1.2164981931447982,
+          "rmse_ohm": 21.846432703033276
+        }
+      ],
+      "reactance": [
+        {
+          "x_min": 40.40888214111328,
+          "x_max": 50.7029914855957,
+          "x_median": 46.80478286743164,
+          "samples": 20,
+          "mae_ohm": 15.637693786621094,
+          "mean_signed_error_ohm": -6.716339874267578,
+          "rmse_ohm": 29.542136355148823
+        },
+        {
+          "x_min": 50.77018356323242,
+          "x_max": 60.87003707885742,
+          "x_median": 56.94001388549805,
+          "samples": 20,
+          "mae_ohm": 16.06025004386902,
+          "mean_signed_error_ohm": -2.934378957748413,
+          "rmse_ohm": 20.892122590714227
+        },
+        {
+          "x_min": 61.5186882019043,
+          "x_max": 76.09720611572266,
+          "x_median": 67.8593521118164,
+          "samples": 20,
+          "mae_ohm": 7.885515594482422,
+          "mean_signed_error_ohm": 0.28031578063964846,
+          "rmse_ohm": 10.544368440292441
+        },
+        {
+          "x_min": 76.26248931884766,
+          "x_max": 88.80117797851562,
+          "x_median": 83.87413024902344,
+          "samples": 20,
+          "mae_ohm": 13.198567199707032,
+          "mean_signed_error_ohm": 4.0493415832519535,
+          "rmse_ohm": 21.988013925215117
+        },
+        {
+          "x_min": 89.51306915283203,
+          "x_max": 105.18968200683594,
+          "x_median": 97.15900039672852,
+          "samples": 20,
+          "mae_ohm": 14.537916564941407,
+          "mean_signed_error_ohm": -5.326473999023437,
+          "rmse_ohm": 21.08733980207887
+        },
+        {
+          "x_min": 107.12522888183594,
+          "x_max": 119.47464752197266,
+          "x_median": 112.41471862792969,
+          "samples": 20,
+          "mae_ohm": 11.555813431739807,
+          "mean_signed_error_ohm": -0.37895143032073975,
+          "rmse_ohm": 15.253196516691654
+        }
+      ]
+    },
+    "horizontal_H_mm": {
+      "resistance": [
+        {
+          "x_min": 0.17041654884815216,
+          "x_max": 9.654845237731934,
+          "x_median": 3.9502722024917603,
+          "samples": 20,
+          "mae_ohm": 9.232423478364945,
+          "mean_signed_error_ohm": -3.330465334653854,
+          "rmse_ohm": 14.91691426732741
+        },
+        {
+          "x_min": 9.909082412719727,
+          "x_max": 17.67213249206543,
+          "x_median": 13.896040916442871,
+          "samples": 20,
+          "mae_ohm": 9.376684075593948,
+          "mean_signed_error_ohm": -1.3916439831256866,
+          "rmse_ohm": 18.684266320678432
+        },
+        {
+          "x_min": 17.693552017211914,
+          "x_max": 25.113906860351562,
+          "x_median": 22.579401969909668,
+          "samples": 20,
+          "mae_ohm": 13.190120100975037,
+          "mean_signed_error_ohm": 4.46813395023346,
+          "rmse_ohm": 21.409910280113607
+        },
+        {
+          "x_min": 26.578237533569336,
+          "x_max": 33.67454528808594,
+          "x_median": 30.152621269226074,
+          "samples": 20,
+          "mae_ohm": 9.697557820379734,
+          "mean_signed_error_ohm": 2.586573399603367,
+          "rmse_ohm": 16.243809569313754
+        },
+        {
+          "x_min": 34.25209426879883,
+          "x_max": 41.52204895019531,
+          "x_median": 36.96859359741211,
+          "samples": 20,
+          "mae_ohm": 14.302381271123886,
+          "mean_signed_error_ohm": -8.368661838769913,
+          "rmse_ohm": 26.522564043323577
+        },
+        {
+          "x_min": 41.72918701171875,
+          "x_max": 49.84123992919922,
+          "x_median": 44.90031814575195,
+          "samples": 20,
+          "mae_ohm": 13.395148038864136,
+          "mean_signed_error_ohm": 4.547066068649292,
+          "rmse_ohm": 21.608751549254638
+        }
+      ],
+      "reactance": [
+        {
+          "x_min": 0.17041654884815216,
+          "x_max": 9.654845237731934,
+          "x_median": 3.9502722024917603,
+          "samples": 20,
+          "mae_ohm": 10.815264129638672,
+          "mean_signed_error_ohm": 1.0775222778320312,
+          "rmse_ohm": 13.035592343050142
+        },
+        {
+          "x_min": 9.909082412719727,
+          "x_max": 17.67213249206543,
+          "x_median": 13.896040916442871,
+          "samples": 20,
+          "mae_ohm": 9.682789039611816,
+          "mean_signed_error_ohm": 0.6137887954711914,
+          "rmse_ohm": 11.377126344778837
+        },
+        {
+          "x_min": 17.693552017211914,
+          "x_max": 25.113906860351562,
+          "x_median": 22.579401969909668,
+          "samples": 20,
+          "mae_ohm": 12.132699584960937,
+          "mean_signed_error_ohm": -1.3359886169433595,
+          "rmse_ohm": 19.32661090768917
+        },
+        {
+          "x_min": 26.578237533569336,
+          "x_max": 33.67454528808594,
+          "x_median": 30.152621269226074,
+          "samples": 20,
+          "mae_ohm": 12.401156687736512,
+          "mean_signed_error_ohm": 1.1668643712997437,
+          "rmse_ohm": 19.18686710752893
+        },
+        {
+          "x_min": 34.25209426879883,
+          "x_max": 41.52204895019531,
+          "x_median": 36.96859359741211,
+          "samples": 20,
+          "mae_ohm": 12.672834968566894,
+          "mean_signed_error_ohm": -3.2362482070922853,
+          "rmse_ohm": 18.67205105076523
+        },
+        {
+          "x_min": 41.72918701171875,
+          "x_max": 49.84123992919922,
+          "x_median": 44.90031814575195,
+          "samples": 20,
+          "mae_ohm": 21.171012210845948,
+          "mean_signed_error_ohm": -9.312425518035889,
+          "rmse_ohm": 34.518778255263676
+        }
+      ]
+    },
+    "frequency_GHz": {
+      "resistance": [
+        {
+          "x_min": 0.505537952,
+          "x_max": 0.981629504,
+          "x_median": 0.773066112,
+          "samples": 20,
+          "mae_ohm": 3.5781867682933806,
+          "mean_signed_error_ohm": 0.44926878809928894,
+          "rmse_ohm": 4.285051892245979
+        },
+        {
+          "x_min": 0.996606272,
+          "x_max": 1.44495808,
+          "x_median": 1.194274752,
+          "samples": 20,
+          "mae_ohm": 9.149385833740235,
+          "mean_signed_error_ohm": 3.6505733489990235,
+          "rmse_ohm": 13.53788954894288
+        },
+        {
+          "x_min": 1.47479424,
+          "x_max": 1.843760128,
+          "x_median": 1.689811072,
+          "samples": 20,
+          "mae_ohm": 5.86520539522171,
+          "mean_signed_error_ohm": 4.868458318710327,
+          "rmse_ohm": 10.118605196561235
+        },
+        {
+          "x_min": 1.85380096,
+          "x_max": 2.260511488,
+          "x_median": 2.02853856,
+          "samples": 20,
+          "mae_ohm": 21.900932168960573,
+          "mean_signed_error_ohm": -2.5159896850585937,
+          "rmse_ohm": 33.83642809550822
+        },
+        {
+          "x_min": 2.26753664,
+          "x_max": 2.733673728,
+          "x_median": 2.52076224,
+          "samples": 20,
+          "mae_ohm": 9.827772304415703,
+          "mean_signed_error_ohm": -1.979867771267891,
+          "rmse_ohm": 14.642637418999204
+        },
+        {
+          "x_min": 2.75066752,
+          "x_max": 2.98891264,
+          "x_median": 2.880807424,
+          "samples": 20,
+          "mae_ohm": 18.872832314670084,
+          "mean_signed_error_ohm": -5.96144073754549,
+          "rmse_ohm": 28.30041170279729
+        }
+      ],
+      "reactance": [
+        {
+          "x_min": 0.505537952,
+          "x_max": 0.981629504,
+          "x_median": 0.773066112,
+          "samples": 20,
+          "mae_ohm": 10.059281969070435,
+          "mean_signed_error_ohm": -1.182191514968872,
+          "rmse_ohm": 12.775374278206227
+        },
+        {
+          "x_min": 0.996606272,
+          "x_max": 1.44495808,
+          "x_median": 1.194274752,
+          "samples": 20,
+          "mae_ohm": 12.43426513671875,
+          "mean_signed_error_ohm": -2.130162811279297,
+          "rmse_ohm": 20.90685271803964
+        },
+        {
+          "x_min": 1.47479424,
+          "x_max": 1.843760128,
+          "x_median": 1.689811072,
+          "samples": 20,
+          "mae_ohm": 14.203452134132386,
+          "mean_signed_error_ohm": -6.449209761619568,
+          "rmse_ohm": 27.604093263628492
+        },
+        {
+          "x_min": 1.85380096,
+          "x_max": 2.260511488,
+          "x_median": 2.02853856,
+          "samples": 20,
+          "mae_ohm": 12.874064445495605,
+          "mean_signed_error_ohm": -6.342204856872558,
+          "rmse_ohm": 20.32656800037341
+        },
+        {
+          "x_min": 2.26753664,
+          "x_max": 2.733673728,
+          "x_median": 2.52076224,
+          "samples": 20,
+          "mae_ohm": 12.399979972839356,
+          "mean_signed_error_ohm": -2.3486154556274412,
+          "rmse_ohm": 17.915548489513828
+        },
+        {
+          "x_min": 2.75066752,
+          "x_max": 2.98891264,
+          "x_median": 2.880807424,
+          "samples": 20,
+          "mae_ohm": 16.90471296310425,
+          "mean_signed_error_ohm": 7.42589750289917,
+          "rmse_ohm": 22.017767486141747
+        }
+      ]
+    }
+  },
+  "worst_resistance_samples": [
+    {
+      "dataset_index": 27,
+      "V_mm": 109.30384063720703,
+      "H_mm": 36.333030700683594,
+      "frequency_hz": 2029616896.0,
+      "frequency_GHz": 2.029616896,
+      "reference_R_ohm": 618.9188842773438,
+      "predicted_R_ohm": 537.708984375,
+      "residual_R_CNO_minus_MoM_ohm": -81.20989990234375,
+      "absolute_error_R_ohm": 81.20989990234375,
+      "reference_X_ohm": -207.74884033203125,
+      "predicted_X_ohm": -214.4874725341797,
+      "residual_X_CNO_minus_MoM_ohm": -6.7386322021484375,
+      "absolute_error_X_ohm": 6.7386322021484375,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 2,
+      "V_mm": 83.22248077392578,
+      "H_mm": 14.723488807678223,
+      "frequency_hz": 2944771840.0,
+      "frequency_GHz": 2.94477184,
+      "reference_R_ohm": 508.2757263183594,
+      "predicted_R_ohm": 433.6654357910156,
+      "residual_R_CNO_minus_MoM_ohm": -74.61029052734375,
+      "absolute_error_R_ohm": 74.61029052734375,
+      "reference_X_ohm": -142.257568359375,
+      "predicted_X_ohm": -139.0133819580078,
+      "residual_X_CNO_minus_MoM_ohm": 3.2441864013671875,
+      "absolute_error_X_ohm": 3.2441864013671875,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 23,
+      "V_mm": 97.9402084350586,
+      "H_mm": 35.871917724609375,
+      "frequency_hz": 2122129152.0,
+      "frequency_GHz": 2.122129152,
+      "reference_R_ohm": 465.9629211425781,
+      "predicted_R_ohm": 394.2025146484375,
+      "residual_R_CNO_minus_MoM_ohm": -71.76040649414062,
+      "absolute_error_R_ohm": 71.76040649414062,
+      "reference_X_ohm": 158.59283447265625,
+      "predicted_X_ohm": 95.3644027709961,
+      "residual_X_CNO_minus_MoM_ohm": -63.228431701660156,
+      "absolute_error_X_ohm": 63.228431701660156,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 417,
+      "V_mm": 78.75654602050781,
+      "H_mm": 31.58547019958496,
+      "frequency_hz": 2756639232.0,
+      "frequency_GHz": 2.756639232,
+      "reference_R_ohm": 349.5993347167969,
+      "predicted_R_ohm": 288.6727294921875,
+      "residual_R_CNO_minus_MoM_ohm": -60.926605224609375,
+      "absolute_error_R_ohm": 60.926605224609375,
+      "reference_X_ohm": -295.86480712890625,
+      "predicted_X_ohm": -235.893310546875,
+      "residual_X_CNO_minus_MoM_ohm": 59.97149658203125,
+      "absolute_error_X_ohm": 59.97149658203125,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 412,
+      "V_mm": 52.259002685546875,
+      "H_mm": 20.617021560668945,
+      "frequency_hz": 1992362368.0,
+      "frequency_GHz": 1.992362368,
+      "reference_R_ohm": 624.9942626953125,
+      "predicted_R_ohm": 681.5145874023438,
+      "residual_R_CNO_minus_MoM_ohm": 56.52032470703125,
+      "absolute_error_R_ohm": 56.52032470703125,
+      "reference_X_ohm": -447.5044860839844,
+      "predicted_X_ohm": -426.26171875,
+      "residual_X_CNO_minus_MoM_ohm": 21.242767333984375,
+      "absolute_error_X_ohm": 21.242767333984375,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 356,
+      "V_mm": 95.9651870727539,
+      "H_mm": 43.08462142944336,
+      "frequency_hz": 2027460224.0,
+      "frequency_GHz": 2.027460224,
+      "reference_R_ohm": 377.1170959472656,
+      "predicted_R_ohm": 321.166748046875,
+      "residual_R_CNO_minus_MoM_ohm": -55.950347900390625,
+      "absolute_error_R_ohm": 55.950347900390625,
+      "reference_X_ohm": 161.1592559814453,
+      "predicted_X_ohm": 111.88494110107422,
+      "residual_X_CNO_minus_MoM_ohm": -49.274314880371094,
+      "absolute_error_X_ohm": 49.274314880371094,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 117,
+      "V_mm": 53.01198959350586,
+      "H_mm": 24.02555274963379,
+      "frequency_hz": 1927746304.0,
+      "frequency_GHz": 1.927746304,
+      "reference_R_ohm": 525.1404418945312,
+      "predicted_R_ohm": 580.9780883789062,
+      "residual_R_CNO_minus_MoM_ohm": 55.837646484375,
+      "absolute_error_R_ohm": 55.837646484375,
+      "reference_X_ohm": -535.5055541992188,
+      "predicted_X_ohm": -530.4514770507812,
+      "residual_X_CNO_minus_MoM_ohm": 5.0540771484375,
+      "absolute_error_X_ohm": 5.0540771484375,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 447,
+      "V_mm": 112.57051849365234,
+      "H_mm": 44.854393005371094,
+      "frequency_hz": 2855349504.0,
+      "frequency_GHz": 2.855349504,
+      "reference_R_ohm": 235.44308471679688,
+      "predicted_R_ohm": 282.16485595703125,
+      "residual_R_CNO_minus_MoM_ohm": 46.721771240234375,
+      "absolute_error_R_ohm": 46.721771240234375,
+      "reference_X_ohm": -106.41323852539062,
+      "predicted_X_ohm": -118.27460479736328,
+      "residual_X_CNO_minus_MoM_ohm": -11.861366271972656,
+      "absolute_error_X_ohm": 11.861366271972656,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 8,
+      "V_mm": 44.950077056884766,
+      "H_mm": 2.4750096797943115,
+      "frequency_hz": 2967304704.0,
+      "frequency_GHz": 2.967304704,
+      "reference_R_ohm": 352.3441467285156,
+      "predicted_R_ohm": 308.0892333984375,
+      "residual_R_CNO_minus_MoM_ohm": -44.254913330078125,
+      "absolute_error_R_ohm": 44.254913330078125,
+      "reference_X_ohm": -339.5019226074219,
+      "predicted_X_ohm": -348.5300598144531,
+      "residual_X_CNO_minus_MoM_ohm": -9.02813720703125,
+      "absolute_error_X_ohm": 9.02813720703125,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 29,
+      "V_mm": 76.9891128540039,
+      "H_mm": 22.701873779296875,
+      "frequency_hz": 2733673728.0,
+      "frequency_GHz": 2.733673728,
+      "reference_R_ohm": 247.35887145996094,
+      "predicted_R_ohm": 206.6619873046875,
+      "residual_R_CNO_minus_MoM_ohm": -40.69688415527344,
+      "absolute_error_R_ohm": 40.69688415527344,
+      "reference_X_ohm": 187.2810821533203,
+      "predicted_X_ohm": 123.42984771728516,
+      "residual_X_CNO_minus_MoM_ohm": -63.851234436035156,
+      "absolute_error_X_ohm": 63.851234436035156,
+      "out_of_training_envelope": false
+    }
+  ],
+  "worst_reactance_samples": [
+    {
+      "dataset_index": 345,
+      "V_mm": 40.58298873901367,
+      "H_mm": 46.63106155395508,
+      "frequency_hz": 1584571776.0,
+      "frequency_GHz": 1.584571776,
+      "reference_R_ohm": 886.7857055664062,
+      "predicted_R_ohm": 920.3218994140625,
+      "residual_R_CNO_minus_MoM_ohm": 33.53619384765625,
+      "absolute_error_R_ohm": 33.53619384765625,
+      "reference_X_ohm": 260.8498229980469,
+      "predicted_X_ohm": 153.0755615234375,
+      "residual_X_CNO_minus_MoM_ohm": -107.77426147460938,
+      "absolute_error_X_ohm": 107.77426147460938,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 29,
+      "V_mm": 76.9891128540039,
+      "H_mm": 22.701873779296875,
+      "frequency_hz": 2733673728.0,
+      "frequency_GHz": 2.733673728,
+      "reference_R_ohm": 247.35887145996094,
+      "predicted_R_ohm": 206.6619873046875,
+      "residual_R_CNO_minus_MoM_ohm": -40.69688415527344,
+      "absolute_error_R_ohm": 40.69688415527344,
+      "reference_X_ohm": 187.2810821533203,
+      "predicted_X_ohm": 123.42984771728516,
+      "residual_X_CNO_minus_MoM_ohm": -63.851234436035156,
+      "absolute_error_X_ohm": 63.851234436035156,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 183,
+      "V_mm": 47.82591247558594,
+      "H_mm": 45.95354461669922,
+      "frequency_hz": 1444958080.0,
+      "frequency_GHz": 1.44495808,
+      "reference_R_ohm": 741.2516479492188,
+      "predicted_R_ohm": 772.8904418945312,
+      "residual_R_CNO_minus_MoM_ohm": 31.6387939453125,
+      "absolute_error_R_ohm": 31.6387939453125,
+      "reference_X_ohm": 415.7264099121094,
+      "predicted_X_ohm": 352.1792907714844,
+      "residual_X_CNO_minus_MoM_ohm": -63.547119140625,
+      "absolute_error_X_ohm": 63.547119140625,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 23,
+      "V_mm": 97.9402084350586,
+      "H_mm": 35.871917724609375,
+      "frequency_hz": 2122129152.0,
+      "frequency_GHz": 2.122129152,
+      "reference_R_ohm": 465.9629211425781,
+      "predicted_R_ohm": 394.2025146484375,
+      "residual_R_CNO_minus_MoM_ohm": -71.76040649414062,
+      "absolute_error_R_ohm": 71.76040649414062,
+      "reference_X_ohm": 158.59283447265625,
+      "predicted_X_ohm": 95.3644027709961,
+      "residual_X_CNO_minus_MoM_ohm": -63.228431701660156,
+      "absolute_error_X_ohm": 63.228431701660156,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 417,
+      "V_mm": 78.75654602050781,
+      "H_mm": 31.58547019958496,
+      "frequency_hz": 2756639232.0,
+      "frequency_GHz": 2.756639232,
+      "reference_R_ohm": 349.5993347167969,
+      "predicted_R_ohm": 288.6727294921875,
+      "residual_R_CNO_minus_MoM_ohm": -60.926605224609375,
+      "absolute_error_R_ohm": 60.926605224609375,
+      "reference_X_ohm": -295.86480712890625,
+      "predicted_X_ohm": -235.893310546875,
+      "residual_X_CNO_minus_MoM_ohm": 59.97149658203125,
+      "absolute_error_X_ohm": 59.97149658203125,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 24,
+      "V_mm": 57.39986038208008,
+      "H_mm": 46.972660064697266,
+      "frequency_hz": 1348738048.0,
+      "frequency_GHz": 1.348738048,
+      "reference_R_ohm": 1114.1939697265625,
+      "predicted_R_ohm": 1130.4462890625,
+      "residual_R_CNO_minus_MoM_ohm": 16.2523193359375,
+      "absolute_error_R_ohm": 16.2523193359375,
+      "reference_X_ohm": 87.42635345458984,
+      "predicted_X_ohm": 32.968849182128906,
+      "residual_X_CNO_minus_MoM_ohm": -54.45750427246094,
+      "absolute_error_X_ohm": 54.45750427246094,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 356,
+      "V_mm": 95.9651870727539,
+      "H_mm": 43.08462142944336,
+      "frequency_hz": 2027460224.0,
+      "frequency_GHz": 2.027460224,
+      "reference_R_ohm": 377.1170959472656,
+      "predicted_R_ohm": 321.166748046875,
+      "residual_R_CNO_minus_MoM_ohm": -55.950347900390625,
+      "absolute_error_R_ohm": 55.950347900390625,
+      "reference_X_ohm": 161.1592559814453,
+      "predicted_X_ohm": 111.88494110107422,
+      "residual_X_CNO_minus_MoM_ohm": -49.274314880371094,
+      "absolute_error_X_ohm": 49.274314880371094,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 153,
+      "V_mm": 50.91416931152344,
+      "H_mm": 44.94624328613281,
+      "frequency_hz": 2954862336.0,
+      "frequency_GHz": 2.954862336,
+      "reference_R_ohm": 233.19422912597656,
+      "predicted_R_ohm": 267.12237548828125,
+      "residual_R_CNO_minus_MoM_ohm": 33.92814636230469,
+      "absolute_error_R_ohm": 33.92814636230469,
+      "reference_X_ohm": -29.652685165405273,
+      "predicted_X_ohm": 12.430931091308594,
+      "residual_X_CNO_minus_MoM_ohm": 42.08361625671387,
+      "absolute_error_X_ohm": 42.08361625671387,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 395,
+      "V_mm": 117.56993865966797,
+      "H_mm": 33.67454528808594,
+      "frequency_hz": 1843760128.0,
+      "frequency_GHz": 1.843760128,
+      "reference_R_ohm": 400.07159423828125,
+      "predicted_R_ohm": 403.39044189453125,
+      "residual_R_CNO_minus_MoM_ohm": 3.31884765625,
+      "absolute_error_R_ohm": 3.31884765625,
+      "reference_X_ohm": 251.5426788330078,
+      "predicted_X_ohm": 210.10934448242188,
+      "residual_X_CNO_minus_MoM_ohm": -41.43333435058594,
+      "absolute_error_X_ohm": 41.43333435058594,
+      "out_of_training_envelope": false
+    },
+    {
+      "dataset_index": 259,
+      "V_mm": 50.77018356323242,
+      "H_mm": 33.194786071777344,
+      "frequency_hz": 1698057472.0,
+      "frequency_GHz": 1.698057472,
+      "reference_R_ohm": 968.3355102539062,
+      "predicted_R_ohm": 986.0423583984375,
+      "residual_R_CNO_minus_MoM_ohm": 17.70684814453125,
+      "absolute_error_R_ohm": 17.70684814453125,
+      "reference_X_ohm": -239.90689086914062,
+      "predicted_X_ohm": -210.89584350585938,
+      "residual_X_CNO_minus_MoM_ohm": 29.01104736328125,
+      "absolute_error_X_ohm": 29.01104736328125,
+      "out_of_training_envelope": false
+    }
+  ],
+  "out_of_training_envelope_samples": 2
+}

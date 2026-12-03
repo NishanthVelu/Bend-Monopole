@@ -1,0 +1,156 @@
+{
+  "status": "EXPERIMENTAL_FROZEN_CNO_SPATIAL_RESOLUTION_ABLATION",
+  "physical_validation": "NOT_ESTABLISHED",
+  "interpretation_warning": "The historical test split was previously inspected and must not be treated as an untouched independent test set. Use validation metrics for this controlled ablation; historical test metrics are diagnostic only.",
+  "device": "cpu",
+  "seed": 20261116,
+  "dataset_sha256": "33bba07482e37b28f5be3c1e0f3500ebb1a3cd9152174878b1f476a3791ce21a",
+  "metadata_sha256": "43f2192c3a79825f4808d7434daf1d6ea220cc7be4dd2e45948b9584c5766421",
+  "cno_checkpoint_sha256": "5e2e651d8c419ee08ffd65961ec8ba3e3cabb0f9495305e2487fddc087d51b36",
+  "cno_checkpoint": "experiments\\frequency_cno_training\\run_horizontal_resonance_aware_001\\frequency_cno_best.pt",
+  "split_sizes": {
+    "train": 1681,
+    "validation": 205,
+    "historical_test_exposed": 205
+  },
+  "bins_compared": [
+    4,
+    8,
+    16
+  ],
+  "fixed_conditions": {
+    "same_frozen_cno": true,
+    "same_head_architecture": true,
+    "same_optimizer_and_loss": true,
+    "same_train_validation_test_indices": true,
+    "training_only_normalization_and_resonance_weights": true
+  },
+  "results": {
+    "4": {
+      "spatial_bins": [
+        4,
+        4
+      ],
+      "feature_width": 579,
+      "best_epoch": 48,
+      "best_validation_objective": 0.014516593888401985,
+      "validation_metrics_ohm": {
+        "resistance": {
+          "mae_ohm": 5.877394199371338,
+          "rmse_ohm": 11.23563003540039,
+          "max_abs_error_ohm": 71.82196044921875,
+          "bias_ohm": -0.2046661376953125
+        },
+        "reactance": {
+          "mae_ohm": 10.021100044250488,
+          "rmse_ohm": 15.182140350341797,
+          "max_abs_error_ohm": 89.419189453125,
+          "bias_ohm": -4.825496196746826
+        },
+        "reactance_sign_mismatches": 1,
+        "sample_count": 205
+      },
+      "historical_test_metrics_ohm": {
+        "resistance": {
+          "mae_ohm": 15.794599533081055,
+          "rmse_ohm": 31.845792770385742,
+          "max_abs_error_ohm": 133.62747192382812,
+          "bias_ohm": -4.266442775726318
+        },
+        "reactance": {
+          "mae_ohm": 15.531445503234863,
+          "rmse_ohm": 35.08073425292969,
+          "max_abs_error_ohm": 270.6131591796875,
+          "bias_ohm": -6.571303367614746
+        },
+        "reactance_sign_mismatches": 0,
+        "sample_count": 205
+      },
+      "checkpoint": "experiments\\frequency_cno_training\\run_spatial_resolution_ablation_001\\pool_4x4\\impedance_head.pt"
+    },
+    "8": {
+      "spatial_bins": [
+        8,
+        8
+      ],
+      "feature_width": 2115,
+      "best_epoch": 62,
+      "best_validation_objective": 0.013392545282840729,
+      "validation_metrics_ohm": {
+        "resistance": {
+          "mae_ohm": 5.849839210510254,
+          "rmse_ohm": 14.15679931640625,
+          "max_abs_error_ohm": 99.26165771484375,
+          "bias_ohm": 1.4999299049377441
+        },
+        "reactance": {
+          "mae_ohm": 5.425259590148926,
+          "rmse_ohm": 11.57766342163086,
+          "max_abs_error_ohm": 64.5384521484375,
+          "bias_ohm": -1.1054998636245728
+        },
+        "reactance_sign_mismatches": 0,
+        "sample_count": 205
+      },
+      "historical_test_metrics_ohm": {
+        "resistance": {
+          "mae_ohm": 15.50704288482666,
+          "rmse_ohm": 29.947553634643555,
+          "max_abs_error_ohm": 119.05404663085938,
+          "bias_ohm": 3.6243109703063965
+        },
+        "reactance": {
+          "mae_ohm": 12.91434097290039,
+          "rmse_ohm": 29.411035537719727,
+          "max_abs_error_ohm": 243.14913940429688,
+          "bias_ohm": -1.2355462312698364
+        },
+        "reactance_sign_mismatches": 0,
+        "sample_count": 205
+      },
+      "checkpoint": "experiments\\frequency_cno_training\\run_spatial_resolution_ablation_001\\pool_8x8\\impedance_head.pt"
+    },
+    "16": {
+      "spatial_bins": [
+        16,
+        16
+      ],
+      "feature_width": 8259,
+      "best_epoch": 111,
+      "best_validation_objective": 0.01181932631880045,
+      "validation_metrics_ohm": {
+        "resistance": {
+          "mae_ohm": 6.292844295501709,
+          "rmse_ohm": 12.824478149414062,
+          "max_abs_error_ohm": 74.95440673828125,
+          "bias_ohm": -0.35337287187576294
+        },
+        "reactance": {
+          "mae_ohm": 6.564537525177002,
+          "rmse_ohm": 11.551518440246582,
+          "max_abs_error_ohm": 69.64657592773438,
+          "bias_ohm": -1.800819993019104
+        },
+        "reactance_sign_mismatches": 0,
+        "sample_count": 205
+      },
+      "historical_test_metrics_ohm": {
+        "resistance": {
+          "mae_ohm": 11.714037895202637,
+          "rmse_ohm": 20.945274353027344,
+          "max_abs_error_ohm": 98.99334716796875,
+          "bias_ohm": 4.882287502288818
+        },
+        "reactance": {
+          "mae_ohm": 9.407797813415527,
+          "rmse_ohm": 21.904502868652344,
+          "max_abs_error_ohm": 187.98007202148438,
+          "bias_ohm": -1.7394671440124512
+        },
+        "reactance_sign_mismatches": 0,
+        "sample_count": 205
+      },
+      "checkpoint": "experiments\\frequency_cno_training\\run_spatial_resolution_ablation_001\\pool_16x16\\impedance_head.pt"
+    }
+  }
+}

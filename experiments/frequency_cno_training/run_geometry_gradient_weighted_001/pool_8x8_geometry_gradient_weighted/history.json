@@ -1,0 +1,653 @@
+[
+  {
+    "epoch": 1,
+    "train_objective": 1.6573845884007103,
+    "validation_objective": 0.9676427245140076,
+    "validation_resistance_normalized_mse": 0.5042293071746826,
+    "validation_reactance_normalized_mse": 0.46341341733932495
+  },
+  {
+    "epoch": 2,
+    "train_objective": 0.721804964004682,
+    "validation_objective": 0.8628828525543213,
+    "validation_resistance_normalized_mse": 0.2599625289440155,
+    "validation_reactance_normalized_mse": 0.6029203534126282
+  },
+  {
+    "epoch": 3,
+    "train_objective": 0.6411299245467164,
+    "validation_objective": 0.5280300378799438,
+    "validation_resistance_normalized_mse": 0.11598752439022064,
+    "validation_reactance_normalized_mse": 0.412042498588562
+  },
+  {
+    "epoch": 4,
+    "train_objective": 0.3842948053190309,
+    "validation_objective": 0.6413136124610901,
+    "validation_resistance_normalized_mse": 0.19842232763767242,
+    "validation_reactance_normalized_mse": 0.44289129972457886
+  },
+  {
+    "epoch": 5,
+    "train_objective": 0.22304698672005027,
+    "validation_objective": 1.0682957172393799,
+    "validation_resistance_normalized_mse": 0.1582142412662506,
+    "validation_reactance_normalized_mse": 0.9100815057754517
+  },
+  {
+    "epoch": 6,
+    "train_objective": 0.16364627998357392,
+    "validation_objective": 0.658473551273346,
+    "validation_resistance_normalized_mse": 0.07653103768825531,
+    "validation_reactance_normalized_mse": 0.5819424986839294
+  },
+  {
+    "epoch": 7,
+    "train_objective": 0.15907518149195415,
+    "validation_objective": 0.783592700958252,
+    "validation_resistance_normalized_mse": 0.19315047562122345,
+    "validation_reactance_normalized_mse": 0.5904422402381897
+  },
+  {
+    "epoch": 8,
+    "train_objective": 0.36533616064994967,
+    "validation_objective": 0.40033668279647827,
+    "validation_resistance_normalized_mse": 0.0788252204656601,
+    "validation_reactance_normalized_mse": 0.32151147723197937
+  },
+  {
+    "epoch": 9,
+    "train_objective": 0.124702026065931,
+    "validation_objective": 0.6472160816192627,
+    "validation_resistance_normalized_mse": 0.08196160197257996,
+    "validation_reactance_normalized_mse": 0.5652544498443604
+  },
+  {
+    "epoch": 10,
+    "train_objective": 0.12523225995378112,
+    "validation_objective": 0.42120179533958435,
+    "validation_resistance_normalized_mse": 0.048474498093128204,
+    "validation_reactance_normalized_mse": 0.37272730469703674
+  },
+  {
+    "epoch": 11,
+    "train_objective": 0.12513825531943507,
+    "validation_objective": 0.5235331058502197,
+    "validation_resistance_normalized_mse": 0.06342308968305588,
+    "validation_reactance_normalized_mse": 0.46011003851890564
+  },
+  {
+    "epoch": 12,
+    "train_objective": 0.14317916847660012,
+    "validation_objective": 0.28021419048309326,
+    "validation_resistance_normalized_mse": 0.034830935299396515,
+    "validation_reactance_normalized_mse": 0.24538326263427734
+  },
+  {
+    "epoch": 13,
+    "train_objective": 0.16153756717993123,
+    "validation_objective": 0.07562700659036636,
+    "validation_resistance_normalized_mse": 0.026801949366927147,
+    "validation_reactance_normalized_mse": 0.048825059086084366
+  },
+  {
+    "epoch": 14,
+    "train_objective": 0.08838945055239887,
+    "validation_objective": 0.07600319385528564,
+    "validation_resistance_normalized_mse": 0.018517453223466873,
+    "validation_reactance_normalized_mse": 0.05748573690652847
+  },
+  {
+    "epoch": 15,
+    "train_objective": 0.1076331425475765,
+    "validation_objective": 0.12961788475513458,
+    "validation_resistance_normalized_mse": 0.05479881539940834,
+    "validation_reactance_normalized_mse": 0.07481906563043594
+  },
+  {
+    "epoch": 16,
+    "train_objective": 0.09179968099584276,
+    "validation_objective": 0.5391802787780762,
+    "validation_resistance_normalized_mse": 0.10328483581542969,
+    "validation_reactance_normalized_mse": 0.4358954131603241
+  },
+  {
+    "epoch": 17,
+    "train_objective": 0.06575774110607663,
+    "validation_objective": 0.06721343845129013,
+    "validation_resistance_normalized_mse": 0.016596844419836998,
+    "validation_reactance_normalized_mse": 0.05061659589409828
+  },
+  {
+    "epoch": 18,
+    "train_objective": 0.07185276015661657,
+    "validation_objective": 0.2781140208244324,
+    "validation_resistance_normalized_mse": 0.055897653102874756,
+    "validation_reactance_normalized_mse": 0.22221636772155762
+  },
+  {
+    "epoch": 19,
+    "train_objective": 0.10974323074113718,
+    "validation_objective": 0.046978145837783813,
+    "validation_resistance_normalized_mse": 0.020668908953666687,
+    "validation_reactance_normalized_mse": 0.026309235021471977
+  },
+  {
+    "epoch": 20,
+    "train_objective": 0.06885271967072391,
+    "validation_objective": 0.043832726776599884,
+    "validation_resistance_normalized_mse": 0.023644138127565384,
+    "validation_reactance_normalized_mse": 0.02018858678638935
+  },
+  {
+    "epoch": 21,
+    "train_objective": 0.12633135113074392,
+    "validation_objective": 0.20012590289115906,
+    "validation_resistance_normalized_mse": 0.07847771793603897,
+    "validation_reactance_normalized_mse": 0.12164817750453949
+  },
+  {
+    "epoch": 22,
+    "train_objective": 0.05846578680980458,
+    "validation_objective": 0.3075299859046936,
+    "validation_resistance_normalized_mse": 0.037923697382211685,
+    "validation_reactance_normalized_mse": 0.2696062922477722
+  },
+  {
+    "epoch": 23,
+    "train_objective": 0.19395084883841984,
+    "validation_objective": 0.03437895327806473,
+    "validation_resistance_normalized_mse": 0.014248792082071304,
+    "validation_reactance_normalized_mse": 0.020130161195993423
+  },
+  {
+    "epoch": 24,
+    "train_objective": 0.089718071185931,
+    "validation_objective": 0.7087954878807068,
+    "validation_resistance_normalized_mse": 0.12370086461305618,
+    "validation_reactance_normalized_mse": 0.5850946307182312
+  },
+  {
+    "epoch": 25,
+    "train_objective": 0.10960879036278096,
+    "validation_objective": 0.055783890187740326,
+    "validation_resistance_normalized_mse": 0.021747656166553497,
+    "validation_reactance_normalized_mse": 0.03403623402118683
+  },
+  {
+    "epoch": 26,
+    "train_objective": 0.16096267344886964,
+    "validation_objective": 0.15082275867462158,
+    "validation_resistance_normalized_mse": 0.03960048034787178,
+    "validation_reactance_normalized_mse": 0.1112222746014595
+  },
+  {
+    "epoch": 27,
+    "train_objective": 0.08402469129749697,
+    "validation_objective": 0.048197001218795776,
+    "validation_resistance_normalized_mse": 0.026800649240612984,
+    "validation_reactance_normalized_mse": 0.021396353840827942
+  },
+  {
+    "epoch": 28,
+    "train_objective": 0.08538395838311189,
+    "validation_objective": 0.07919449359178543,
+    "validation_resistance_normalized_mse": 0.049252573400735855,
+    "validation_reactance_normalized_mse": 0.029941922053694725
+  },
+  {
+    "epoch": 29,
+    "train_objective": 0.1045940811262589,
+    "validation_objective": 0.1484532654285431,
+    "validation_resistance_normalized_mse": 0.07212811708450317,
+    "validation_reactance_normalized_mse": 0.07632515579462051
+  },
+  {
+    "epoch": 30,
+    "train_objective": 0.10247891695449515,
+    "validation_objective": 0.09121434390544891,
+    "validation_resistance_normalized_mse": 0.054356757551431656,
+    "validation_reactance_normalized_mse": 0.036857590079307556
+  },
+  {
+    "epoch": 31,
+    "train_objective": 0.05009087129004018,
+    "validation_objective": 0.0320918969810009,
+    "validation_resistance_normalized_mse": 0.019311701878905296,
+    "validation_reactance_normalized_mse": 0.012780195102095604
+  },
+  {
+    "epoch": 32,
+    "train_objective": 0.057150986880274875,
+    "validation_objective": 0.36895859241485596,
+    "validation_resistance_normalized_mse": 0.059148937463760376,
+    "validation_reactance_normalized_mse": 0.3098096549510956
+  },
+  {
+    "epoch": 33,
+    "train_objective": 0.07902190375212088,
+    "validation_objective": 0.13218514621257782,
+    "validation_resistance_normalized_mse": 0.04805010184645653,
+    "validation_reactance_normalized_mse": 0.084135040640831
+  },
+  {
+    "epoch": 34,
+    "train_objective": 0.07487544200365555,
+    "validation_objective": 0.5201144218444824,
+    "validation_resistance_normalized_mse": 0.08077846467494965,
+    "validation_reactance_normalized_mse": 0.4393359422683716
+  },
+  {
+    "epoch": 35,
+    "train_objective": 0.052011852785242056,
+    "validation_objective": 0.3980558514595032,
+    "validation_resistance_normalized_mse": 0.06691528856754303,
+    "validation_reactance_normalized_mse": 0.33114057779312134
+  },
+  {
+    "epoch": 36,
+    "train_objective": 0.04186762610608536,
+    "validation_objective": 0.05225612223148346,
+    "validation_resistance_normalized_mse": 0.015907125547528267,
+    "validation_reactance_normalized_mse": 0.03634899482131004
+  },
+  {
+    "epoch": 37,
+    "train_objective": 0.08808920741573258,
+    "validation_objective": 0.3315254747867584,
+    "validation_resistance_normalized_mse": 0.06917515397071838,
+    "validation_reactance_normalized_mse": 0.26235032081604004
+  },
+  {
+    "epoch": 38,
+    "train_objective": 0.044648897210311775,
+    "validation_objective": 0.2264227569103241,
+    "validation_resistance_normalized_mse": 0.05779717117547989,
+    "validation_reactance_normalized_mse": 0.1686255782842636
+  },
+  {
+    "epoch": 39,
+    "train_objective": 0.05605307746819168,
+    "validation_objective": 0.17488938570022583,
+    "validation_resistance_normalized_mse": 0.10384418815374374,
+    "validation_reactance_normalized_mse": 0.07104519009590149
+  },
+  {
+    "epoch": 40,
+    "train_objective": 0.04876700292323839,
+    "validation_objective": 0.23145990073680878,
+    "validation_resistance_normalized_mse": 0.05530961975455284,
+    "validation_reactance_normalized_mse": 0.17615027725696564
+  },
+  {
+    "epoch": 41,
+    "train_objective": 0.0433168389465449,
+    "validation_objective": 0.07608607411384583,
+    "validation_resistance_normalized_mse": 0.027090147137641907,
+    "validation_reactance_normalized_mse": 0.04899592697620392
+  },
+  {
+    "epoch": 42,
+    "train_objective": 0.02190296109194674,
+    "validation_objective": 0.1433720588684082,
+    "validation_resistance_normalized_mse": 0.06560231000185013,
+    "validation_reactance_normalized_mse": 0.07776974141597748
+  },
+  {
+    "epoch": 43,
+    "train_objective": 0.0316814775908155,
+    "validation_objective": 0.050938934087753296,
+    "validation_resistance_normalized_mse": 0.027160819619894028,
+    "validation_reactance_normalized_mse": 0.02377811260521412
+  },
+  {
+    "epoch": 44,
+    "train_objective": 0.031574271021867696,
+    "validation_objective": 0.028545772656798363,
+    "validation_resistance_normalized_mse": 0.008532602339982986,
+    "validation_reactance_normalized_mse": 0.020013170316815376
+  },
+  {
+    "epoch": 45,
+    "train_objective": 0.01921279593711315,
+    "validation_objective": 0.03654810041189194,
+    "validation_resistance_normalized_mse": 0.016400465741753578,
+    "validation_reactance_normalized_mse": 0.02014763467013836
+  },
+  {
+    "epoch": 46,
+    "train_objective": 0.01494817290771401,
+    "validation_objective": 0.018608665093779564,
+    "validation_resistance_normalized_mse": 0.008622600696980953,
+    "validation_reactance_normalized_mse": 0.00998606439679861
+  },
+  {
+    "epoch": 47,
+    "train_objective": 0.021647090984086664,
+    "validation_objective": 0.024368248879909515,
+    "validation_resistance_normalized_mse": 0.013082082383334637,
+    "validation_reactance_normalized_mse": 0.011286166496574879
+  },
+  {
+    "epoch": 48,
+    "train_objective": 0.013237673837586113,
+    "validation_objective": 0.07418607175350189,
+    "validation_resistance_normalized_mse": 0.025931932032108307,
+    "validation_reactance_normalized_mse": 0.048254139721393585
+  },
+  {
+    "epoch": 49,
+    "train_objective": 0.014887491222427069,
+    "validation_objective": 0.023793311789631844,
+    "validation_resistance_normalized_mse": 0.012140301056206226,
+    "validation_reactance_normalized_mse": 0.011653010733425617
+  },
+  {
+    "epoch": 50,
+    "train_objective": 0.023975154057689855,
+    "validation_objective": 0.023502163589000702,
+    "validation_resistance_normalized_mse": 0.008075348101556301,
+    "validation_reactance_normalized_mse": 0.015426814556121826
+  },
+  {
+    "epoch": 51,
+    "train_objective": 0.01629605507346327,
+    "validation_objective": 0.029421325773000717,
+    "validation_resistance_normalized_mse": 0.012524965219199657,
+    "validation_reactance_normalized_mse": 0.016896361485123634
+  },
+  {
+    "epoch": 52,
+    "train_objective": 0.02760132258090208,
+    "validation_objective": 0.026209909468889236,
+    "validation_resistance_normalized_mse": 0.012511310167610645,
+    "validation_reactance_normalized_mse": 0.013698598369956017
+  },
+  {
+    "epoch": 53,
+    "train_objective": 0.04200518859620645,
+    "validation_objective": 0.023766478523612022,
+    "validation_resistance_normalized_mse": 0.012901480309665203,
+    "validation_reactance_normalized_mse": 0.01086499821394682
+  },
+  {
+    "epoch": 54,
+    "train_objective": 0.04435500119733712,
+    "validation_objective": 0.06426316499710083,
+    "validation_resistance_normalized_mse": 0.02095634676516056,
+    "validation_reactance_normalized_mse": 0.04330682009458542
+  },
+  {
+    "epoch": 55,
+    "train_objective": 0.03146798692134051,
+    "validation_objective": 0.033388711512088776,
+    "validation_resistance_normalized_mse": 0.011333816684782505,
+    "validation_reactance_normalized_mse": 0.022054895758628845
+  },
+  {
+    "epoch": 56,
+    "train_objective": 0.019003736971051625,
+    "validation_objective": 0.06577450782060623,
+    "validation_resistance_normalized_mse": 0.024451034143567085,
+    "validation_reactance_normalized_mse": 0.041323475539684296
+  },
+  {
+    "epoch": 57,
+    "train_objective": 0.01608909486314141,
+    "validation_objective": 0.016197174787521362,
+    "validation_resistance_normalized_mse": 0.008961697109043598,
+    "validation_reactance_normalized_mse": 0.0072354781441390514
+  },
+  {
+    "epoch": 58,
+    "train_objective": 0.01702711213366919,
+    "validation_objective": 0.012501979246735573,
+    "validation_resistance_normalized_mse": 0.006457770708948374,
+    "validation_reactance_normalized_mse": 0.006044208537787199
+  },
+  {
+    "epoch": 59,
+    "train_objective": 0.014551490343193401,
+    "validation_objective": 0.014042503200471401,
+    "validation_resistance_normalized_mse": 0.007486623711884022,
+    "validation_reactance_normalized_mse": 0.0065558794885873795
+  },
+  {
+    "epoch": 60,
+    "train_objective": 0.01831032143233625,
+    "validation_objective": 0.01662837527692318,
+    "validation_resistance_normalized_mse": 0.0090953279286623,
+    "validation_reactance_normalized_mse": 0.007533046882599592
+  },
+  {
+    "epoch": 61,
+    "train_objective": 0.015406632344545972,
+    "validation_objective": 0.05363351106643677,
+    "validation_resistance_normalized_mse": 0.031537942588329315,
+    "validation_reactance_normalized_mse": 0.022095566615462303
+  },
+  {
+    "epoch": 62,
+    "train_objective": 0.010738602951432596,
+    "validation_objective": 0.01254701241850853,
+    "validation_resistance_normalized_mse": 0.007300925441086292,
+    "validation_reactance_normalized_mse": 0.005246087443083525
+  },
+  {
+    "epoch": 63,
+    "train_objective": 0.0144133858826398,
+    "validation_objective": 0.026804085820913315,
+    "validation_resistance_normalized_mse": 0.013053743168711662,
+    "validation_reactance_normalized_mse": 0.013750342652201653
+  },
+  {
+    "epoch": 64,
+    "train_objective": 0.011442571852075041,
+    "validation_objective": 0.03874876722693443,
+    "validation_resistance_normalized_mse": 0.018097350373864174,
+    "validation_reactance_normalized_mse": 0.02065141685307026
+  },
+  {
+    "epoch": 65,
+    "train_objective": 0.012077384417490015,
+    "validation_objective": 0.039092205464839935,
+    "validation_resistance_normalized_mse": 0.019470244646072388,
+    "validation_reactance_normalized_mse": 0.019621962681412697
+  },
+  {
+    "epoch": 66,
+    "train_objective": 0.012765868899702394,
+    "validation_objective": 0.03751794248819351,
+    "validation_resistance_normalized_mse": 0.017798908054828644,
+    "validation_reactance_normalized_mse": 0.019719036296010017
+  },
+  {
+    "epoch": 67,
+    "train_objective": 0.011601977163424962,
+    "validation_objective": 0.04611826315522194,
+    "validation_resistance_normalized_mse": 0.019429735839366913,
+    "validation_reactance_normalized_mse": 0.026688527315855026
+  },
+  {
+    "epoch": 68,
+    "train_objective": 0.00831808184409725,
+    "validation_objective": 0.028989452868700027,
+    "validation_resistance_normalized_mse": 0.015416370704770088,
+    "validation_reactance_normalized_mse": 0.01357308216392994
+  },
+  {
+    "epoch": 69,
+    "train_objective": 0.013312538648639226,
+    "validation_objective": 0.0237133651971817,
+    "validation_resistance_normalized_mse": 0.012363934889435768,
+    "validation_reactance_normalized_mse": 0.011349429376423359
+  },
+  {
+    "epoch": 70,
+    "train_objective": 0.008927291191077599,
+    "validation_objective": 0.020008791238069534,
+    "validation_resistance_normalized_mse": 0.010858959518373013,
+    "validation_reactance_normalized_mse": 0.009149830788373947
+  },
+  {
+    "epoch": 71,
+    "train_objective": 0.01230945734456533,
+    "validation_objective": 0.024428553879261017,
+    "validation_resistance_normalized_mse": 0.012181025929749012,
+    "validation_reactance_normalized_mse": 0.01224752888083458
+  },
+  {
+    "epoch": 72,
+    "train_objective": 0.008499852372860571,
+    "validation_objective": 0.028004417195916176,
+    "validation_resistance_normalized_mse": 0.015917891636490822,
+    "validation_reactance_normalized_mse": 0.012086525559425354
+  },
+  {
+    "epoch": 73,
+    "train_objective": 0.008195819271693253,
+    "validation_objective": 0.025921743363142014,
+    "validation_resistance_normalized_mse": 0.0114029161632061,
+    "validation_reactance_normalized_mse": 0.014518826268613338
+  },
+  {
+    "epoch": 74,
+    "train_objective": 0.008375833503449476,
+    "validation_objective": 0.021853690966963768,
+    "validation_resistance_normalized_mse": 0.011503221467137337,
+    "validation_reactance_normalized_mse": 0.010350469499826431
+  },
+  {
+    "epoch": 75,
+    "train_objective": 0.009594933576837956,
+    "validation_objective": 0.02562814950942993,
+    "validation_resistance_normalized_mse": 0.011736653745174408,
+    "validation_reactance_normalized_mse": 0.013891494832932949
+  },
+  {
+    "epoch": 76,
+    "train_objective": 0.008751230398939817,
+    "validation_objective": 0.013967453502118587,
+    "validation_resistance_normalized_mse": 0.00619532261043787,
+    "validation_reactance_normalized_mse": 0.0077721308916807175
+  },
+  {
+    "epoch": 77,
+    "train_objective": 0.009800825396526323,
+    "validation_objective": 0.02566475048661232,
+    "validation_resistance_normalized_mse": 0.012618238106369972,
+    "validation_reactance_normalized_mse": 0.013046511448919773
+  },
+  {
+    "epoch": 78,
+    "train_objective": 0.0073362383442351,
+    "validation_objective": 0.019904732704162598,
+    "validation_resistance_normalized_mse": 0.010370318777859211,
+    "validation_reactance_normalized_mse": 0.009534413926303387
+  },
+  {
+    "epoch": 79,
+    "train_objective": 0.007844953154178583,
+    "validation_objective": 0.020503465086221695,
+    "validation_resistance_normalized_mse": 0.011323347687721252,
+    "validation_reactance_normalized_mse": 0.009180117398500443
+  },
+  {
+    "epoch": 80,
+    "train_objective": 0.007324744432171772,
+    "validation_objective": 0.027824219316244125,
+    "validation_resistance_normalized_mse": 0.013448490761220455,
+    "validation_reactance_normalized_mse": 0.014375729486346245
+  },
+  {
+    "epoch": 81,
+    "train_objective": 0.008912610925760402,
+    "validation_objective": 0.030671291053295135,
+    "validation_resistance_normalized_mse": 0.013541440479457378,
+    "validation_reactance_normalized_mse": 0.017129849642515182
+  },
+  {
+    "epoch": 82,
+    "train_objective": 0.007469881051395721,
+    "validation_objective": 0.024727489799261093,
+    "validation_resistance_normalized_mse": 0.013235794380307198,
+    "validation_reactance_normalized_mse": 0.011491694487631321
+  },
+  {
+    "epoch": 83,
+    "train_objective": 0.006985359623114455,
+    "validation_objective": 0.028526509180665016,
+    "validation_resistance_normalized_mse": 0.013026991859078407,
+    "validation_reactance_normalized_mse": 0.015499517321586609
+  },
+  {
+    "epoch": 84,
+    "train_objective": 0.006976228168910756,
+    "validation_objective": 0.03776928782463074,
+    "validation_resistance_normalized_mse": 0.019511468708515167,
+    "validation_reactance_normalized_mse": 0.01825781911611557
+  },
+  {
+    "epoch": 85,
+    "train_objective": 0.01112320232929943,
+    "validation_objective": 0.03116471692919731,
+    "validation_resistance_normalized_mse": 0.016707774251699448,
+    "validation_reactance_normalized_mse": 0.01445694174617529
+  },
+  {
+    "epoch": 86,
+    "train_objective": 0.0069671897338439695,
+    "validation_objective": 0.016873059794306755,
+    "validation_resistance_normalized_mse": 0.0088393185287714,
+    "validation_reactance_normalized_mse": 0.008033741265535355
+  },
+  {
+    "epoch": 87,
+    "train_objective": 0.006510350385346924,
+    "validation_objective": 0.026070863008499146,
+    "validation_resistance_normalized_mse": 0.013159988448023796,
+    "validation_reactance_normalized_mse": 0.01291087456047535
+  },
+  {
+    "epoch": 88,
+    "train_objective": 0.006831339928914599,
+    "validation_objective": 0.02641274780035019,
+    "validation_resistance_normalized_mse": 0.012809226289391518,
+    "validation_reactance_normalized_mse": 0.013603522442281246
+  },
+  {
+    "epoch": 89,
+    "train_objective": 0.007097906765817963,
+    "validation_objective": 0.02397741749882698,
+    "validation_resistance_normalized_mse": 0.012601135298609734,
+    "validation_reactance_normalized_mse": 0.011376283131539822
+  },
+  {
+    "epoch": 90,
+    "train_objective": 0.00703093222834451,
+    "validation_objective": 0.02390901930630207,
+    "validation_resistance_normalized_mse": 0.012506233528256416,
+    "validation_reactance_normalized_mse": 0.011402785778045654
+  },
+  {
+    "epoch": 91,
+    "train_objective": 0.0067762256235341135,
+    "validation_objective": 0.0315813347697258,
+    "validation_resistance_normalized_mse": 0.016414696350693703,
+    "validation_reactance_normalized_mse": 0.015166636556386948
+  },
+  {
+    "epoch": 92,
+    "train_objective": 0.007428010539063868,
+    "validation_objective": 0.03117329441010952,
+    "validation_resistance_normalized_mse": 0.015971554443240166,
+    "validation_reactance_normalized_mse": 0.015201739966869354
+  },
+  {
+    "epoch": 93,
+    "train_objective": 0.006838525879363758,
+    "validation_objective": 0.028485234826803207,
+    "validation_resistance_normalized_mse": 0.014392576180398464,
+    "validation_reactance_normalized_mse": 0.014092658646404743
+  }
+]

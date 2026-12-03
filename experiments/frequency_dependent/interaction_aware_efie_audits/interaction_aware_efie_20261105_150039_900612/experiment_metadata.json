@@ -1,0 +1,43 @@
+{
+  "experiment": "interaction_aware_efie_refinement_audit",
+  "timestamp": "20261105_150039_900612",
+  "solver_version": "adjacent-near-singular-pec-vector-v2",
+  "solver_sha256_before": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_sha256_after": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_unchanged": true,
+  "frequency_hz": 1000000000.0,
+  "vertical_length_mm": 60.0,
+  "horizontal_length_mm": 25.0,
+  "bend_angle_deg": 90.0,
+  "wire_radius_mm": 1.0,
+  "quadrature_order": 32,
+  "include_pec_image": true,
+  "image_scalar_sign": -1.0,
+  "mesh_cases": [
+    [
+      "uniform_1p25mm",
+      1.25
+    ],
+    [
+      "uniform_0p8333mm",
+      0.8333333333333334
+    ],
+    [
+      "uniform_0p625mm",
+      0.625
+    ],
+    [
+      "uniform_0p5mm",
+      0.5
+    ]
+  ],
+  "distance_method": "analytic finite-segment to finite-segment minimum distance in 3D",
+  "pair_counting": "unordered element pairs i<j; direct nonadjacent excludes topologically adjacent pairs; image distances use reflected source segments",
+  "limitations": [
+    "Distance bins are diagnostics, not proof of an incorrect kernel.",
+    "Frobenius norms do not identify causal physical error.",
+    "Matrix diagnostics use the solver's diagnostic assembly implementation.",
+    "No kernel correction is applied.",
+    "Thin-wire equivalent-radius model and PEC image formulation remain independently unvalidated."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "solver_sha256_before": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_sha256_after": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_unchanged": true,
+  "quadrature_order": 16,
+  "cases": 12,
+  "component_rows": 84,
+  "category_rows": 44,
+  "omission_rows": 48,
+  "near_far_boundary_multiplier_radius": 2.0,
+  "near_far_boundary_descriptive_only": true,
+  "warning": "Omission experiments are not physically valid alternative EFIE models."
+}

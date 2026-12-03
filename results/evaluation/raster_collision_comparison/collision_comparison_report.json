@@ -1,0 +1,59 @@
+[
+  {
+    "geometry_mm": {
+      "vertical": 50.0,
+      "horizontal": 27.5
+    },
+    "total_writes": 155,
+    "unique_pixels": 68,
+    "pixels_written_multiple_times": 49,
+    "extra_writes": 87,
+    "pixels_shared_by_different_elements": 30,
+    "changed_pixel_count": 42,
+    "mean_abs_change_A_per_channel": 0.0004895019810646772,
+    "max_abs_change_A_per_channel": 0.0032820552587509155,
+    "interpretation": "Averaging is a diagnostic alternative, not a validated physical target.",
+    "input_impedance_ohm": {
+      "real": -2.1179342920297244,
+      "imag": -3.673177640624996
+    }
+  },
+  {
+    "geometry_mm": {
+      "vertical": 65.0,
+      "horizontal": 10.0
+    },
+    "total_writes": 150,
+    "unique_pixels": 56,
+    "pixels_written_multiple_times": 49,
+    "extra_writes": 94,
+    "pixels_shared_by_different_elements": 29,
+    "changed_pixel_count": 46,
+    "mean_abs_change_A_per_channel": 0.0006391742499545217,
+    "max_abs_change_A_per_channel": 0.0030682235956192017,
+    "interpretation": "Averaging is a diagnostic alternative, not a validated physical target.",
+    "input_impedance_ohm": {
+      "real": 3.6735162362985245,
+      "imag": -3.6466182369640494
+    }
+  },
+  {
+    "geometry_mm": {
+      "vertical": 65.0,
+      "horizontal": 12.5
+    },
+    "total_writes": 155,
+    "unique_pixels": 59,
+    "pixels_written_multiple_times": 51,
+    "extra_writes": 96,
+    "pixels_shared_by_different_elements": 30,
+    "changed_pixel_count": 47,
+    "mean_abs_change_A_per_channel": 0.00030741305090487003,
+    "max_abs_change_A_per_channel": 0.0016562119126319885,
+    "interpretation": "Averaging is a diagnostic alternative, not a validated physical target.",
+    "input_impedance_ohm": {
+      "real": 6.406366964281859,
+      "imag": 7.680028597586283
+    }
+  }
+]

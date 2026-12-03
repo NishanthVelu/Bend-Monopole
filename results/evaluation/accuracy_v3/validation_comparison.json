@@ -1,0 +1,273 @@
+{
+  "status": "PRELIMINARY_MODEL_COMPARISON_NOT_PHYSICAL_VALIDATION",
+  "dataset": "data/processed/bend_monopole_experimental_63.npz",
+  "split": "saved 50 train / 13 validation samples",
+  "masking": "metrics computed only on conductor pixels; predictions multiplied by conductor mask",
+  "channel_scaling": "v3 target channels scaled by train-split RMS and restored to amperes at inference",
+  "comparison": {
+    "conductor_v2": {
+      "checkpoint_best_epoch": 35,
+      "validation_indices": [
+        28,
+        37,
+        18,
+        24,
+        7,
+        17,
+        27,
+        52,
+        62,
+        40,
+        51,
+        5,
+        60
+      ],
+      "sample_count": 13,
+      "mean_rmse_A": 0.031303099141671106,
+      "mean_mae_A": 0.025110734447550315,
+      "mean_relative_l2": 1.565351197352776,
+      "samples": [
+        {
+          "index": 28,
+          "vertical_mm": 65.0,
+          "horizontal_mm": 12.5,
+          "rmse_A": 0.05884639546275139,
+          "mae_A": 0.041122402995824814,
+          "relative_l2": 1.1312658786773682
+        },
+        {
+          "index": 37,
+          "vertical_mm": 70.0,
+          "horizontal_mm": 12.5,
+          "rmse_A": 0.012114265002310276,
+          "mae_A": 0.008974133990705013,
+          "relative_l2": 0.8597932457923889
+        },
+        {
+          "index": 18,
+          "vertical_mm": 60.0,
+          "horizontal_mm": 10.0,
+          "rmse_A": 0.03281373530626297,
+          "mae_A": 0.027179699391126633,
+          "relative_l2": 2.0157864093780518
+        },
+        {
+          "index": 24,
+          "vertical_mm": 60.0,
+          "horizontal_mm": 25.0,
+          "rmse_A": 0.024782177060842514,
+          "mae_A": 0.02070881612598896,
+          "relative_l2": 1.9260921478271484
+        },
+        {
+          "index": 7,
+          "vertical_mm": 50.0,
+          "horizontal_mm": 27.5,
+          "rmse_A": 0.1132252886891365,
+          "mae_A": 0.09523938596248627,
+          "relative_l2": 0.9740378260612488
+        },
+        {
+          "index": 17,
+          "vertical_mm": 55.0,
+          "horizontal_mm": 30.0,
+          "rmse_A": 0.024730049073696136,
+          "mae_A": 0.01953321136534214,
+          "relative_l2": 1.7279855012893677
+        },
+        {
+          "index": 27,
+          "vertical_mm": 65.0,
+          "horizontal_mm": 10.0,
+          "rmse_A": 0.06422024220228195,
+          "mae_A": 0.0564623698592186,
+          "relative_l2": 0.6471280455589294
+        },
+        {
+          "index": 52,
+          "vertical_mm": 75.0,
+          "horizontal_mm": 27.5,
+          "rmse_A": 0.00837792083621025,
+          "mae_A": 0.0063504911959171295,
+          "relative_l2": 2.0618042945861816
+        },
+        {
+          "index": 62,
+          "vertical_mm": 80.0,
+          "horizontal_mm": 30.0,
+          "rmse_A": 0.006182474084198475,
+          "mae_A": 0.004989215172827244,
+          "relative_l2": 1.9072870016098022
+        },
+        {
+          "index": 40,
+          "vertical_mm": 70.0,
+          "horizontal_mm": 20.0,
+          "rmse_A": 0.006857955362647772,
+          "mae_A": 0.0057627055794000626,
+          "relative_l2": 0.9393091201782227
+        },
+        {
+          "index": 51,
+          "vertical_mm": 75.0,
+          "horizontal_mm": 25.0,
+          "rmse_A": 0.008315919898450375,
+          "mae_A": 0.006300417240709066,
+          "relative_l2": 1.8833492994308472
+        },
+        {
+          "index": 5,
+          "vertical_mm": 50.0,
+          "horizontal_mm": 22.5,
+          "rmse_A": 0.03896203264594078,
+          "mae_A": 0.027555841952562332,
+          "relative_l2": 2.2356553077697754
+        },
+        {
+          "index": 60,
+          "vertical_mm": 80.0,
+          "horizontal_mm": 25.0,
+          "rmse_A": 0.007511833216995001,
+          "mae_A": 0.006260856986045837,
+          "relative_l2": 2.040071487426758
+        }
+      ]
+    },
+    "accuracy_v3": {
+      "checkpoint_best_epoch": 14,
+      "validation_indices": [
+        28,
+        37,
+        18,
+        24,
+        7,
+        17,
+        27,
+        52,
+        62,
+        40,
+        51,
+        5,
+        60
+      ],
+      "sample_count": 13,
+      "mean_rmse_A": 0.022729999475324385,
+      "mean_mae_A": 0.019167995349002574,
+      "mean_relative_l2": 0.6058249737207706,
+      "samples": [
+        {
+          "index": 28,
+          "vertical_mm": 65.0,
+          "horizontal_mm": 12.5,
+          "rmse_A": 0.03756902366876602,
+          "mae_A": 0.025097070261836052,
+          "relative_l2": 0.7222286462783813
+        },
+        {
+          "index": 37,
+          "vertical_mm": 70.0,
+          "horizontal_mm": 12.5,
+          "rmse_A": 0.0032286180648952723,
+          "mae_A": 0.002433733083307743,
+          "relative_l2": 0.22914673388004303
+        },
+        {
+          "index": 18,
+          "vertical_mm": 60.0,
+          "horizontal_mm": 10.0,
+          "rmse_A": 0.005705892574042082,
+          "mae_A": 0.00509102176874876,
+          "relative_l2": 0.35051971673965454
+        },
+        {
+          "index": 24,
+          "vertical_mm": 60.0,
+          "horizontal_mm": 25.0,
+          "rmse_A": 0.006449935492128134,
+          "mae_A": 0.005354513879865408,
+          "relative_l2": 0.5012944936752319
+        },
+        {
+          "index": 7,
+          "vertical_mm": 50.0,
+          "horizontal_mm": 27.5,
+          "rmse_A": 0.1381770670413971,
+          "mae_A": 0.12203289568424225,
+          "relative_l2": 1.1886893510818481
+        },
+        {
+          "index": 17,
+          "vertical_mm": 55.0,
+          "horizontal_mm": 30.0,
+          "rmse_A": 0.0037395295221358538,
+          "mae_A": 0.0026358142495155334,
+          "relative_l2": 0.2612956166267395
+        },
+        {
+          "index": 27,
+          "vertical_mm": 65.0,
+          "horizontal_mm": 10.0,
+          "rmse_A": 0.07846621423959732,
+          "mae_A": 0.06953180581331253,
+          "relative_l2": 0.7906804084777832
+        },
+        {
+          "index": 52,
+          "vertical_mm": 75.0,
+          "horizontal_mm": 27.5,
+          "rmse_A": 0.0020924878772348166,
+          "mae_A": 0.0012450988870114088,
+          "relative_l2": 0.514960765838623
+        },
+        {
+          "index": 62,
+          "vertical_mm": 80.0,
+          "horizontal_mm": 30.0,
+          "rmse_A": 0.0035734863486140966,
+          "mae_A": 0.00249080709181726,
+          "relative_l2": 1.1024171113967896
+        },
+        {
+          "index": 40,
+          "vertical_mm": 70.0,
+          "horizontal_mm": 20.0,
+          "rmse_A": 0.004638414829969406,
+          "mae_A": 0.003814596449956298,
+          "relative_l2": 0.6353067755699158
+        },
+        {
+          "index": 51,
+          "vertical_mm": 75.0,
+          "horizontal_mm": 25.0,
+          "rmse_A": 0.002425207057967782,
+          "mae_A": 0.001857380149886012,
+          "relative_l2": 0.5492491722106934
+        },
+        {
+          "index": 5,
+          "vertical_mm": 50.0,
+          "horizontal_mm": 22.5,
+          "rmse_A": 0.007140385452657938,
+          "mae_A": 0.0060608843341469765,
+          "relative_l2": 0.4097178876399994
+        },
+        {
+          "index": 60,
+          "vertical_mm": 80.0,
+          "horizontal_mm": 25.0,
+          "rmse_A": 0.002283731009811163,
+          "mae_A": 0.001538317883387208,
+          "relative_l2": 0.6202179789543152
+        }
+      ]
+    },
+    "rmse_reduction_percent": 27.3873830432786,
+    "relative_l2_reduction_percent": 61.297824108397926
+  },
+  "limitations": [
+    "v3 checkpoint is preliminary; tool runtime limit interrupted the planned 100-epoch training after epoch 14, which was the best checkpoint saved so far.",
+    "Only 13 validation geometries are available.",
+    "Dataset labels come from an unvalidated experimental MoM solver.",
+    "Resistance/reactance are still derived from a predicted feed pixel and are not direct model outputs; they require separate impedance supervision for a defensible CNO impedance prediction."
+  ]
+}

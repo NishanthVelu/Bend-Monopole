@@ -1,0 +1,38 @@
+{
+  "solver_sha256_before": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_sha256_after": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_unchanged": true,
+  "geometries": 2,
+  "mesh_sizes_mm": [
+    2.5,
+    1.25,
+    0.625
+  ],
+  "element_pairs": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "quadrature_orders": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "independent_method": "1-D convolution integral over s=y+y' with overlap-length weighting",
+  "kernel": "exp(-j*k*(y+y'))/(4*pi*(y+y')); no wire-radius regularization on image path",
+  "scope": "Vertical-arm PEC image scalar blocks only; not full EFIE physical validation."
+}

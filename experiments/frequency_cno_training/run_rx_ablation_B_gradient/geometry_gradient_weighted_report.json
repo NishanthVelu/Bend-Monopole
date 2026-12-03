@@ -1,0 +1,93 @@
+{
+  "status": "EXPERIMENTAL_FROZEN_CNO_GEOMETRY_GRADIENT_WEIGHTED_HEAD",
+  "physical_validation": "NOT_ESTABLISHED",
+  "interpretation_warning": "All sample-weight construction uses training labels only. Validation objective is unweighted. The historical test split was previously inspected and is diagnostic only, not an untouched independent test set.",
+  "device": "cpu",
+  "seed": 20261116,
+  "dataset_sha256": "33bba07482e37b28f5be3c1e0f3500ebb1a3cd9152174878b1f476a3791ce21a",
+  "metadata_sha256": "43f2192c3a79825f4808d7434daf1d6ea220cc7be4dd2e45948b9584c5766421",
+  "cno_checkpoint_sha256": "5e2e651d8c419ee08ffd65961ec8ba3e3cabb0f9495305e2487fddc087d51b36",
+  "cno_checkpoint": "experiments\\frequency_cno_training\\run_horizontal_resonance_aware_001\\frequency_cno_best.pt",
+  "split_sizes": {
+    "train": 1681,
+    "validation": 205,
+    "historical_test_exposed": 205
+  },
+  "spatial_bins": [
+    8,
+    8
+  ],
+  "training_only_weighting": {
+    "gradient_weight_alpha": 0.75,
+    "resistance_peak_alpha": 0.0,
+    "reactance_resonance_alpha": 0.0,
+    "reactance_resonance_quantile": 0.2,
+    "max_gradient_multiplier": 3.0,
+    "resistance_gradient_scale_ohm_per_mm": 19.243682861328125,
+    "reactance_gradient_scale_ohm_per_mm": 15.564544677734375,
+    "resistance_peak_scale_ohm": 363.14752197265625,
+    "reactance_resonance_scale_ohm": 39.02231979370117,
+    "validation_weights_used": false,
+    "training_gradient_R_p50": 2.3943824768066406,
+    "training_gradient_R_p90": 19.243682861328125,
+    "training_gradient_X_p50": 5.8631744384765625,
+    "training_gradient_X_p90": 15.564544677734375,
+    "train_R_weight_min": 0.7830316252233573,
+    "train_R_weight_max": 2.5177052753561533,
+    "train_X_weight_min": 0.7501006299519006,
+    "train_X_weight_max": 2.323807954453867
+  },
+  "fixed_conditions": {
+    "same_frozen_cno": true,
+    "same_head_architecture": true,
+    "same_optimizer_and_validation_loss": true,
+    "training_only_gradient_and_peak_weighting": true,
+    "same_train_validation_test_indices": true,
+    "training_only_normalization_and_weight_construction": true,
+    "validation_objective_unweighted": true
+  },
+  "results": {
+    "8x8_geometry_gradient_weighted": {
+      "spatial_bins": [
+        8,
+        8
+      ],
+      "feature_width": 2115,
+      "best_epoch": 43,
+      "best_validation_objective": 0.021083012223243713,
+      "validation_metrics_ohm": {
+        "resistance": {
+          "mae_ohm": 9.555463790893555,
+          "rmse_ohm": 18.55855369567871,
+          "max_abs_error_ohm": 112.89508056640625,
+          "bias_ohm": -4.311739921569824
+        },
+        "reactance": {
+          "mae_ohm": 9.72025203704834,
+          "rmse_ohm": 11.910923957824707,
+          "max_abs_error_ohm": 47.79112243652344,
+          "bias_ohm": -5.96621561050415
+        },
+        "reactance_sign_mismatches": 0,
+        "sample_count": 205
+      },
+      "historical_test_metrics_ohm": {
+        "resistance": {
+          "mae_ohm": 21.00196075439453,
+          "rmse_ohm": 37.38743209838867,
+          "max_abs_error_ohm": 148.10772705078125,
+          "bias_ohm": -2.922182321548462
+        },
+        "reactance": {
+          "mae_ohm": 17.938899993896484,
+          "rmse_ohm": 41.497249603271484,
+          "max_abs_error_ohm": 334.4994812011719,
+          "bias_ohm": -10.542304039001465
+        },
+        "reactance_sign_mismatches": 1,
+        "sample_count": 205
+      },
+      "checkpoint": "experiments\\frequency_cno_training\\run_rx_ablation_B_gradient\\pool_8x8_geometry_gradient_weighted\\impedance_head.pt"
+    }
+  }
+}

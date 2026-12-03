@@ -1,0 +1,129 @@
+{
+  "status": "EXPERIMENTAL_UNVALIDATED_SOLVER_LABELS",
+  "model": "thin-wire centreline EFIE/MoM; not finite-width strip MoM",
+  "frequency_rule": "f_hz = c / (4 * vertical_length_m)",
+  "c_m_per_s": 299792458.0,
+  "bend_angle_deg": 90.0,
+  "wire_radius_mm": 1.0,
+  "segment_length_mm": 0.625,
+  "quadrature_order": 32,
+  "include_pec_image": false,
+  "grid_size": 128,
+  "input_channels": [
+    "metal_mask",
+    "feed_mask",
+    "x_normalized",
+    "y_normalized",
+    "vertical_length_parameter",
+    "horizontal_length_parameter",
+    "frequency_parameter_log_normalized"
+  ],
+  "target_channels": [
+    "current_real_A",
+    "current_imag_A"
+  ],
+  "impedance_target_channels": [
+    "resistance_ohm",
+    "reactance_ohm"
+  ],
+  "vertical_lengths_mm": [
+    60.0,
+    61.0
+  ],
+  "horizontal_lengths_mm": [
+    15.0,
+    30.0
+  ],
+  "frequency_min_hz": 1228657614.7540984,
+  "frequency_max_hz": 1249135241.6666667,
+  "bounds_mm": [
+    -10.0,
+    40.0,
+    -5.0,
+    71.0
+  ],
+  "sample_count_generated": 4,
+  "sample_count_requested": 4,
+  "records": [
+    {
+      "sample_index": 0,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 15.0,
+      "frequency_hz": 1249135241.6666667,
+      "status": "NUMERICALLY_CHECKED_EXPERIMENTAL",
+      "zin_real_ohm": 22.989987055153446,
+      "zin_imag_ohm": 74.98365408109844,
+      "condition_number": 4005.3209694446728,
+      "relative_linear_residual": 4.047073449763295e-14,
+      "quality": {
+        "finite": true,
+        "condition_number_acceptable": true,
+        "residual_acceptable": true,
+        "positive_input_resistance": true
+      },
+      "n_nodes": 121,
+      "n_elements": 120
+    },
+    {
+      "sample_index": 1,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 30.0,
+      "frequency_hz": 1249135241.6666667,
+      "status": "NUMERICALLY_CHECKED_EXPERIMENTAL",
+      "zin_real_ohm": 151.2923251349984,
+      "zin_imag_ohm": 279.48182083483687,
+      "condition_number": 805.695861519571,
+      "relative_linear_residual": 2.5204118260687463e-14,
+      "quality": {
+        "finite": true,
+        "condition_number_acceptable": true,
+        "residual_acceptable": true,
+        "positive_input_resistance": true
+      },
+      "n_nodes": 145,
+      "n_elements": 144
+    },
+    {
+      "sample_index": 2,
+      "vertical_length_mm": 61.0,
+      "horizontal_length_mm": 15.0,
+      "frequency_hz": 1228657614.7540984,
+      "status": "NUMERICALLY_CHECKED_EXPERIMENTAL",
+      "zin_real_ohm": 39.72677832396805,
+      "zin_imag_ohm": 98.04421957216204,
+      "condition_number": 1339.2442106507715,
+      "relative_linear_residual": 3.5211423842521576e-14,
+      "quality": {
+        "finite": true,
+        "condition_number_acceptable": true,
+        "residual_acceptable": true,
+        "positive_input_resistance": true
+      },
+      "n_nodes": 123,
+      "n_elements": 122
+    },
+    {
+      "sample_index": 3,
+      "vertical_length_mm": 61.0,
+      "horizontal_length_mm": 30.0,
+      "frequency_hz": 1228657614.7540984,
+      "status": "NUMERICALLY_CHECKED_EXPERIMENTAL",
+      "zin_real_ohm": 124.93553121848078,
+      "zin_imag_ohm": 246.96646543149845,
+      "condition_number": 905.4134693741852,
+      "relative_linear_residual": 2.4897184514961607e-14,
+      "quality": {
+        "finite": true,
+        "condition_number_acceptable": true,
+        "residual_acceptable": true,
+        "positive_input_resistance": true
+      },
+      "n_nodes": 147,
+      "n_elements": 146
+    }
+  ],
+  "dataset_sha256": "a997442d7faef1bea8157f4bce4c283a6e8935d133f5112fe78f2a0108cc1c45",
+  "runtime_seconds": 13.315893650054932,
+  "physical_validation": "NOT_ESTABLISHED",
+  "warning": "Residual and conditioning checks establish numerical diagnostics only, not physical accuracy or mesh convergence."
+}

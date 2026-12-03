@@ -1,0 +1,51 @@
+{
+  "experiment": "independent_near_radius_kernel_verification",
+  "timestamp": "verification_20261105_151903",
+  "frequency_hz": 1000000000.0,
+  "geometry_mm": {
+    "vertical": 60.0,
+    "horizontal": 25.0,
+    "bend_angle_deg": 90.0
+  },
+  "wire_radius_mm": 1.0,
+  "meshes_mm": [
+    0.8333333333333334,
+    0.625,
+    0.5
+  ],
+  "quadrature_orders": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "pec_image": true,
+  "image_scalar_sign": -1.0,
+  "excitation": "production point-node delta-gap, 1 V",
+  "pair_selection": "all unordered nonadjacent direct pairs with finite-segment centerline distance < 1.0 radius",
+  "independent_method": "locally implemented product Gauss-Legendre tensor integration; no production quadrature helpers",
+  "kernel_models": {
+    "centerline": "G(R)=exp(-j k R)/(4 pi R)",
+    "radius_candidate": "R_eff=sqrt(R_centerline^2+a^2)"
+  },
+  "limitations": [
+    "The radius_candidate is a diagnostic alternative, not a validated physical correction.",
+    "Independent quadrature verifies numerical integration of each stated kernel, not the physical validity of either kernel.",
+    "Only selected direct nonadjacent pairs are changed in copied full matrices; PEC image and all other blocks remain unchanged.",
+    "Equivalent-radius wire model is not a finite-width strip solver.",
+    "No independent full-wave or measured reference is included."
+  ],
+  "source_sha256_before": {
+    "physics/thin_wire_mpiemom.py": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+    "geometry/bend_monopole.py": "13b1d021c6edc7895568ca8df661af7dbb11103e9a1d54f81c1874cbf8081afe"
+  },
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "source_sha256_after": {
+    "physics/thin_wire_mpiemom.py": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+    "geometry/bend_monopole.py": "13b1d021c6edc7895568ca8df661af7dbb11103e9a1d54f81c1874cbf8081afe"
+  },
+  "solver_unchanged": true,
+  "pair_count_total": 443,
+  "all_results_finite": true
+}

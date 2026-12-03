@@ -1,0 +1,5 @@
+mesh_case,target_step_mm,n_elements,n_nodes,radius_mm,direct_nonadj_count_lt_0.25mm,direct_nonadj_count_lt_0.5mm,direct_nonadj_count_lt_1mm,direct_nonadj_count_lt_2mm,direct_nonadj_minimum_distance_mm,direct_nonadj_median_distance_mm,direct_nonadj_pair_count,image_nonadj_count_lt_0.25mm,image_nonadj_count_lt_0.5mm,image_nonadj_count_lt_1mm,image_nonadj_count_lt_2mm,image_nonadj_minimum_distance_mm,image_nonadj_median_distance_mm,image_nonadj_pair_count
+uniform_1p25mm,1.25,68,69,1.0,0,0,0,67,1.2499999999999942,22.5,2211,0,0,0,0,2.5,77.5,2211
+uniform_0p8333mm,0.8333333333333334,102,103,1.0,0,0,100,201,0.8333333333333248,22.500000000000004,5050,0,0,0,1,1.6666666666666667,77.9845934834604,5050
+uniform_0p625mm,0.625,136,137,1.0,0,0,135,402,0.6249999999999936,22.5,9045,0,0,0,2,1.25,78.125,9045
+uniform_0p5mm,0.5,170,171,1.0,0,26,208,549,0.4999999999999935,22.5,14196,0,0,0,2,1.0,78.22483600954365,14196

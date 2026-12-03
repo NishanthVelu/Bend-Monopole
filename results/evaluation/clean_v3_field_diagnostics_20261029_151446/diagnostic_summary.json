@@ -1,0 +1,99 @@
+{
+  "status": "EXPERIMENTAL_CHECKPOINT_SPECIFIC_FIELD_DIAGNOSTICS",
+  "physical_validation": "NOT_ESTABLISHED",
+  "checkpoint": "checkpoints\\cno\\bend_monopole_multitask_clean_v3.pt",
+  "checkpoint_sha256": "88817e7f35f8c5ba1e1e7d0e54cbf3af9457e025eefc000c687bd319a54600cb",
+  "checkpoint_experiment": "clean-label fine-tune; excluded flagged ill-conditioned V55 H22.5 sample from training loss",
+  "best_epoch": 60,
+  "dataset": "data\\processed\\bend_monopole_experimental_63.npz",
+  "dataset_sha256": "fe3368ab71aaae2a23d96c0b24658954082548990f457f0652a56032bfbcea27",
+  "validation_indices": [
+    28,
+    37,
+    18,
+    24,
+    7,
+    17,
+    27,
+    52,
+    62,
+    40,
+    51,
+    5,
+    60
+  ],
+  "samples_plotted": [
+    7,
+    27,
+    28,
+    62
+  ],
+  "target_channel_rms_A": [
+    0.13117577135562897,
+    0.03318527340888977
+  ],
+  "channel_interpretation": [
+    "Channel 0: dataset target real-current component",
+    "Channel 1: dataset target imaginary-current component"
+  ],
+  "mask_applied_to_predictions_and_metrics": true,
+  "metric_note": "Metrics are computed on mask-selected target and prediction pixels. Relative L2 is the norm of the masked error divided by the norm of the masked target. Peak absolute error compares peak magnitudes.",
+  "samples": [
+    {
+      "dataset_index": 7,
+      "parameters_as_stored": [
+        50.0,
+        27.5
+      ],
+      "mask_coverage_fraction": 0.0166015625,
+      "masked_rmse_A_per_pixel": 0.13003085553646088,
+      "masked_mae_A_per_pixel": 0.11410412192344666,
+      "relative_l2_pct": 111.86101531982422,
+      "target_peak_abs_A": 0.21060900390148163,
+      "predicted_peak_abs_A": 0.03916660696268082,
+      "peak_abs_error_A": 0.17144238948822021
+    },
+    {
+      "dataset_index": 27,
+      "parameters_as_stored": [
+        65.0,
+        10.0
+      ],
+      "mask_coverage_fraction": 0.013671875,
+      "masked_rmse_A_per_pixel": 0.07064831256866455,
+      "masked_mae_A_per_pixel": 0.06111809238791466,
+      "relative_l2_pct": 71.19017028808594,
+      "target_peak_abs_A": 0.143385648727417,
+      "predicted_peak_abs_A": 0.09094254672527313,
+      "peak_abs_error_A": 0.05244310200214386
+    },
+    {
+      "dataset_index": 28,
+      "parameters_as_stored": [
+        65.0,
+        12.5
+      ],
+      "mask_coverage_fraction": 0.014404296875,
+      "masked_rmse_A_per_pixel": 0.027630750089883804,
+      "masked_mae_A_per_pixel": 0.021779999136924744,
+      "relative_l2_pct": 53.11748504638672,
+      "target_peak_abs_A": 0.08124618232250214,
+      "predicted_peak_abs_A": 0.10245265066623688,
+      "peak_abs_error_A": 0.02120646834373474
+    },
+    {
+      "dataset_index": 62,
+      "parameters_as_stored": [
+        80.0,
+        30.0
+      ],
+      "mask_coverage_fraction": 0.022216796875,
+      "masked_rmse_A_per_pixel": 0.0006646118126809597,
+      "masked_mae_A_per_pixel": 0.000491898856125772,
+      "relative_l2_pct": 20.50320816040039,
+      "target_peak_abs_A": 0.0061074248515069485,
+      "predicted_peak_abs_A": 0.007510791532695293,
+      "peak_abs_error_A": 0.001403366681188345
+    }
+  ]
+}

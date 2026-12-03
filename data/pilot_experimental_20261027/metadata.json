@@ -1,0 +1,17 @@
+{
+  "dataset_status": "EXPERIMENTAL_UNVALIDATED_SOLVER_LABELS",
+  "solver_module": "physics.thin_wire_mpiemom",
+  "solver_version": "adjacent-near-singular-v1",
+  "model": "thin-wire centerline approximation",
+  "not_a_finite_width_strip_solver": true,
+  "frequency_hz": 1000000000.0,
+  "segment_length_mm": 2.5,
+  "equivalent_wire_radius_mm": 1.0,
+  "quadrature_order": 16,
+  "include_pec_image": true,
+  "pec_image_physics_validated": false,
+  "mesh_convergence_validated": false,
+  "geometry_split_required_for_model_evaluation": true,
+  "generated_utc": "2026-10-27T10:55:17.719720+00:00",
+  "geometry_count_requested": 12
+}

@@ -1,0 +1,15 @@
+{
+  "solver_sha256_before": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_sha256_after": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_unchanged": true,
+  "quadrature_order": 16,
+  "near_far_boundary_multiplier_a": 2.0,
+  "near_far_boundary_is_descriptive_only": true,
+  "pec_settings": [
+    false,
+    true
+  ],
+  "cases": 12,
+  "pair_rows": 92232,
+  "category_rows": 44
+}

@@ -1,0 +1,49 @@
+{
+  "created_local": "2026-11-05T14:26:37.900676+05:30",
+  "solver_version": "adjacent-near-singular-pec-vector-v2",
+  "solver_sha256_before": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_sha256_after": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_unchanged": true,
+  "frequency_hz": 1000000000.0,
+  "voltage_V": {
+    "real": 1.0,
+    "imag": 0.0
+  },
+  "geometry": {
+    "vertical_length_mm": 60.0,
+    "horizontal_length_mm": 25.0,
+    "bend_angle_deg": 90.0,
+    "wire_radius_mm": 1.0
+  },
+  "mesh_sizes_mm": [
+    5.0,
+    2.5,
+    1.25
+  ],
+  "quadrature_order": 64,
+  "pec_image_enabled": false,
+  "feed_models": [
+    "point_node",
+    {
+      "name": "distributed_uniform_5mm",
+      "support_start_m": 0.0,
+      "support_length_m": 0.005,
+      "profile": "uniform_fixed_5mm_support",
+      "integration_order": 64,
+      "phasor_convention": "peak",
+      "physical_model_status": "synthetic numerical diagnostic; not coaxial feed validation"
+    }
+  ],
+  "current_profile_common_grid_step_mm": 0.25,
+  "row_counts": {
+    "summary": 6,
+    "current_profiles": 2046
+  },
+  "interpretation_limitations": [
+    "This compares feed discretizations, not independent physical feed models.",
+    "The distributed port is a fixed-support impressed-field diagnostic.",
+    "A small linear residual verifies the assembled linear solve, not EFIE physical accuracy.",
+    "PEC image is disabled; conclusions do not validate the PEC boundary formulation.",
+    "Mesh convergence must be assessed separately for each feed model."
+  ]
+}

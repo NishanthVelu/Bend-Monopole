@@ -1,0 +1,305 @@
+{
+  "best_epoch": 19,
+  "best_validation_loss": 1.9372387131055195,
+  "epochs_completed": 34,
+  "train_samples": 48,
+  "validation_samples": 12,
+  "validation_vertical_lengths_mm": [
+    44.09597396850586,
+    47.61603546142578,
+    74.98927307128906,
+    75.72039794921875,
+    90.93242645263672,
+    99.0828857421875,
+    101.17473602294922,
+    128.85736083984375,
+    140.17234802246094,
+    156.12713623046875,
+    168.42630004882812,
+    179.1097412109375
+  ],
+  "training_vertical_range_mm": [
+    30.899227142333984,
+    177.15386962890625
+  ],
+  "training_horizontal_range_mm": [
+    0.7864412069320679,
+    98.76542663574219
+  ],
+  "training_frequency_range_hz": [
+    534338880.0,
+    2989607168.0
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.1637635131676993,
+      "val_loss": 2.0396469831466675,
+      "val_current_loss": 0.25931479533513385,
+      "val_impedance_loss": 1.7803322076797485
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.1043981313705444,
+      "val_loss": 2.0706655780474343,
+      "val_current_loss": 0.17300566285848618,
+      "val_impedance_loss": 1.8976598978042603
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.922618826230367,
+      "val_loss": 2.059538245201111,
+      "val_current_loss": 0.18994801243146262,
+      "val_impedance_loss": 1.869590202967326
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.9478021264076233,
+      "val_loss": 1.977774182955424,
+      "val_current_loss": 0.13824832439422607,
+      "val_impedance_loss": 1.839525838692983
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.9282139639059703,
+      "val_loss": 1.948565701643626,
+      "val_current_loss": 0.15530310571193695,
+      "val_impedance_loss": 1.793262521425883
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.8798848340908687,
+      "val_loss": 1.9650243918100994,
+      "val_current_loss": 0.19236393769582114,
+      "val_impedance_loss": 1.7726604143778484
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.7859166363875072,
+      "val_loss": 2.0643631418546042,
+      "val_current_loss": 0.17300912737846375,
+      "val_impedance_loss": 1.8913539449373882
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.7809940079847972,
+      "val_loss": 2.009210447470347,
+      "val_current_loss": 0.1809751441081365,
+      "val_impedance_loss": 1.8282352487246196
+    },
+    {
+      "epoch": 9,
+      "train_loss": 1.6557954549789429,
+      "val_loss": 2.023826837539673,
+      "val_current_loss": 0.20380057394504547,
+      "val_impedance_loss": 1.8200263182322185
+    },
+    {
+      "epoch": 10,
+      "train_loss": 1.6452632149060566,
+      "val_loss": 2.0168063243230185,
+      "val_current_loss": 0.22104357679684958,
+      "val_impedance_loss": 1.7957627773284912
+    },
+    {
+      "epoch": 11,
+      "train_loss": 1.5877122680346172,
+      "val_loss": 2.0535281896591187,
+      "val_current_loss": 0.2692566861708959,
+      "val_impedance_loss": 1.7842714190483093
+    },
+    {
+      "epoch": 12,
+      "train_loss": 1.5414240856965382,
+      "val_loss": 1.9688206911087036,
+      "val_current_loss": 0.17926830301682153,
+      "val_impedance_loss": 1.7895524303118389
+    },
+    {
+      "epoch": 13,
+      "train_loss": 1.5365541477998097,
+      "val_loss": 2.1004903316497803,
+      "val_current_loss": 0.167465570072333,
+      "val_impedance_loss": 1.9330248435338337
+    },
+    {
+      "epoch": 14,
+      "train_loss": 1.5424842834472656,
+      "val_loss": 2.161752184232076,
+      "val_current_loss": 0.22781245907147726,
+      "val_impedance_loss": 1.9339396556218464
+    },
+    {
+      "epoch": 15,
+      "train_loss": 1.4784770409266155,
+      "val_loss": 2.067726174990336,
+      "val_current_loss": 0.1949825088183085,
+      "val_impedance_loss": 1.8727437456448872
+    },
+    {
+      "epoch": 16,
+      "train_loss": 1.440945674975713,
+      "val_loss": 2.06366103887558,
+      "val_current_loss": 0.16702885429064432,
+      "val_impedance_loss": 1.896632234255473
+    },
+    {
+      "epoch": 17,
+      "train_loss": 1.3781277139981587,
+      "val_loss": 2.0107314785321555,
+      "val_current_loss": 0.22329081843296686,
+      "val_impedance_loss": 1.7874406178792317
+    },
+    {
+      "epoch": 18,
+      "train_loss": 1.3924340258042018,
+      "val_loss": 2.0516889095306396,
+      "val_current_loss": 0.28119006256262463,
+      "val_impedance_loss": 1.7704989115397136
+    },
+    {
+      "epoch": 19,
+      "train_loss": 1.3465144336223602,
+      "val_loss": 1.9372387131055195,
+      "val_current_loss": 0.1854801575342814,
+      "val_impedance_loss": 1.751758595307668
+    },
+    {
+      "epoch": 20,
+      "train_loss": 1.281329279144605,
+      "val_loss": 2.130534509817759,
+      "val_current_loss": 0.23533822347720465,
+      "val_impedance_loss": 1.8951962391535442
+    },
+    {
+      "epoch": 21,
+      "train_loss": 1.2563207745552063,
+      "val_loss": 2.160255193710327,
+      "val_current_loss": 0.24752872188886008,
+      "val_impedance_loss": 1.9127265214920044
+    },
+    {
+      "epoch": 22,
+      "train_loss": 1.2287251899639766,
+      "val_loss": 2.1341636975606284,
+      "val_current_loss": 0.22699095557133356,
+      "val_impedance_loss": 1.9071727792421977
+    },
+    {
+      "epoch": 23,
+      "train_loss": 1.2195322662591934,
+      "val_loss": 2.057679812113444,
+      "val_current_loss": 0.19590923190116882,
+      "val_impedance_loss": 1.8617706298828125
+    },
+    {
+      "epoch": 24,
+      "train_loss": 1.187348614136378,
+      "val_loss": 2.1354445020357766,
+      "val_current_loss": 0.23688904941082,
+      "val_impedance_loss": 1.8985555171966553
+    },
+    {
+      "epoch": 25,
+      "train_loss": 1.269267052412033,
+      "val_loss": 2.1955080032348633,
+      "val_current_loss": 0.2602228770653407,
+      "val_impedance_loss": 1.9352850914001465
+    },
+    {
+      "epoch": 26,
+      "train_loss": 1.1280254125595093,
+      "val_loss": 2.112903873125712,
+      "val_current_loss": 0.24660159150759378,
+      "val_impedance_loss": 1.8663023312886555
+    },
+    {
+      "epoch": 27,
+      "train_loss": 1.2101720372835796,
+      "val_loss": 2.254160006841024,
+      "val_current_loss": 0.22242133567730585,
+      "val_impedance_loss": 2.0317386786142984
+    },
+    {
+      "epoch": 28,
+      "train_loss": 1.119962473710378,
+      "val_loss": 2.2625184853871665,
+      "val_current_loss": 0.24107960363229117,
+      "val_impedance_loss": 2.0214388370513916
+    },
+    {
+      "epoch": 29,
+      "train_loss": 1.0761206895112991,
+      "val_loss": 2.176232894261678,
+      "val_current_loss": 0.2562815149625142,
+      "val_impedance_loss": 1.919951359430949
+    },
+    {
+      "epoch": 30,
+      "train_loss": 1.055481066306432,
+      "val_loss": 2.3531607389450073,
+      "val_current_loss": 0.2729908799131711,
+      "val_impedance_loss": 2.0801698764165244
+    },
+    {
+      "epoch": 31,
+      "train_loss": 0.9961555898189545,
+      "val_loss": 2.3464262088139853,
+      "val_current_loss": 0.29429707676172256,
+      "val_impedance_loss": 2.0521291494369507
+    },
+    {
+      "epoch": 32,
+      "train_loss": 0.9907114952802658,
+      "val_loss": 2.2709456284840903,
+      "val_current_loss": 0.29135508090257645,
+      "val_impedance_loss": 1.9795904954274495
+    },
+    {
+      "epoch": 33,
+      "train_loss": 0.9485522756973902,
+      "val_loss": 2.3267904917399087,
+      "val_current_loss": 0.294211079676946,
+      "val_impedance_loss": 2.0325794219970703
+    },
+    {
+      "epoch": 34,
+      "train_loss": 0.9470538248618444,
+      "val_loss": 2.3324689070383706,
+      "val_current_loss": 0.38232704252004623,
+      "val_impedance_loss": 1.9501418670018513
+    }
+  ],
+  "runtime_seconds": 252.3432068824768,
+  "representation_version": "xy_vertical_y_horizontal_x_v4",
+  "dataset_metadata": {
+    "dataset_type": "continuous_geometry_frequency_mom_labels",
+    "representation_version": "xy_vertical_y_horizontal_x_v4",
+    "samples_requested": 60,
+    "samples_written": 60,
+    "samples_skipped": 0,
+    "vertical_range_mm": [
+      30.0,
+      180.0
+    ],
+    "horizontal_range_mm": [
+      0.0,
+      100.0
+    ],
+    "frequency_range_hz": [
+      500000000.0,
+      3000000000.0
+    ],
+    "grid_size": 96,
+    "wire_radius_mm": 1.0,
+    "nominal_segment_length_mm": 2.5,
+    "quadrature_order": 8,
+    "include_pec_image": false,
+    "bend_angle_deg": 90,
+    "solver": "physics.thin_wire_mpiemom.build_mesh + solve_mom",
+    "target_representation": "real/imaginary nodal current rasterized to 2D centreline mask; input impedance Re/Im",
+    "warning": "Experimental solver-generated labels. Numerical execution is not physical validation. Extrapolation outside these generated parameter ranges is not validated.",
+    "skipped_samples": []
+  },
+  "warning": "Held-out validation measures surrogate fit to solver-generated labels only. It does not establish physical accuracy or extrapolation reliability."
+}

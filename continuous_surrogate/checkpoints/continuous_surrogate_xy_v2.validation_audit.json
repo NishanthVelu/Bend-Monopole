@@ -1,0 +1,36 @@
+{
+  "audit_type": "stored_checkpoint_heldout_validation",
+  "checkpoint": "continuous_surrogate/checkpoints/continuous_surrogate_xy_v2.pt",
+  "dataset": "data/continuous_mom_dataset_xy_v2_180.npz",
+  "dataset_samples": 180,
+  "training_samples_from_checkpoint": 144,
+  "validation_samples_from_checkpoint": 36,
+  "representation_version": "xy_planar_bent_monopole_v2",
+  "training_vertical_range_mm": [
+    30.64458656311035,
+    179.48291015625
+  ],
+  "training_horizontal_range_mm": [
+    0.1489741951227188,
+    99.50389862060547
+  ],
+  "training_frequency_range_hz": [
+    506345632.0,
+    2975855360.0
+  ],
+  "validation_current_complex_pixel_mae_mA": 11.038163676857948,
+  "validation_impedance_mae_ohm": 220.31405639648438,
+  "validation_impedance_median_relative_error_percent": 99.28540802001953,
+  "validation_impedance_mean_relative_error_percent": 211.07655334472656,
+  "validation_impedance_max_relative_error_percent": 1957.7286376953125,
+  "validation_target_impedance_std_ohm": [
+    221.63372802734375,
+    204.58094787597656
+  ],
+  "validation_predicted_impedance_std_ohm": [
+    23.741716384887695,
+    15.628174781799316
+  ],
+  "negative_resistance_samples_total": 28,
+  "warning": "Large held-out errors mean this checkpoint is not a reliable predictor yet. Numerical MoM labels are experimental and do not establish physical accuracy."
+}

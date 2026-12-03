@@ -1,0 +1,1712 @@
+{
+  "status": "IMPEDANCE_HEAD_FINE_TUNE",
+  "source_checkpoint": "C:\\Users\\NIB8KOR\\WorkSpace\\PDE\\3. Bend_Monopole_PDE_Manager\\continuous_surrogate\\checkpoints\\continuous_surrogate_xy_v4_focused_candidate.pt",
+  "dataset": "C:\\Users\\NIB8KOR\\WorkSpace\\PDE\\3. Bend_Monopole_PDE_Manager\\data\\continuous_mom_dataset_xy_v4_expanded.npz",
+  "train_samples": 480,
+  "validation_samples": 120,
+  "best_epoch": 117,
+  "baseline_validation": {
+    "normalized_component_mae": 0.053839754313230515,
+    "resistance_mae_ohm": 11.532391548156738,
+    "reactance_mae_ohm": 13.145956993103027,
+    "resistance_rmse_ohm": 20.265914916992188,
+    "reactance_rmse_ohm": 20.741302490234375,
+    "complex_impedance_mae_ohm": 19.46372413635254
+  },
+  "candidate_validation": {
+    "normalized_component_mae": 0.02896600402891636,
+    "resistance_mae_ohm": 5.937056064605713,
+    "reactance_mae_ohm": 7.325960636138916,
+    "resistance_rmse_ohm": 10.309189796447754,
+    "reactance_rmse_ohm": 11.085114479064941,
+    "complex_impedance_mae_ohm": 10.356961250305176
+  },
+  "validation_improved": true,
+  "current_head_changed": false,
+  "spatial_encoder_changed": false,
+  "history": [
+    {
+      "epoch": 1,
+      "train_huber_loss": 0.007822634623153135,
+      "validation": {
+        "normalized_component_mae": 0.05762610584497452,
+        "resistance_mae_ohm": 13.419132232666016,
+        "reactance_mae_ohm": 13.051198959350586,
+        "resistance_rmse_ohm": 18.540319442749023,
+        "reactance_rmse_ohm": 19.912302017211914,
+        "complex_impedance_mae_ohm": 21.187185287475586
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 27.240832567214966
+    },
+    {
+      "epoch": 2,
+      "train_huber_loss": 0.004807328281458467,
+      "validation": {
+        "normalized_component_mae": 0.05191997066140175,
+        "resistance_mae_ohm": 9.943802833557129,
+        "reactance_mae_ohm": 13.792802810668945,
+        "resistance_rmse_ohm": 16.362600326538086,
+        "reactance_rmse_ohm": 21.84870147705078,
+        "complex_impedance_mae_ohm": 19.222248077392578
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 56.031097412109375
+    },
+    {
+      "epoch": 3,
+      "train_huber_loss": 0.003673901897855103,
+      "validation": {
+        "normalized_component_mae": 0.05389061197638512,
+        "resistance_mae_ohm": 10.567549705505371,
+        "reactance_mae_ohm": 14.08290958404541,
+        "resistance_rmse_ohm": 15.231788635253906,
+        "reactance_rmse_ohm": 19.143320083618164,
+        "complex_impedance_mae_ohm": 19.395036697387695
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 83.9648084640503
+    },
+    {
+      "epoch": 4,
+      "train_huber_loss": 0.00313326800824143,
+      "validation": {
+        "normalized_component_mae": 0.045328982174396515,
+        "resistance_mae_ohm": 8.916570663452148,
+        "reactance_mae_ohm": 11.819124221801758,
+        "resistance_rmse_ohm": 14.572067260742188,
+        "reactance_rmse_ohm": 19.41079330444336,
+        "complex_impedance_mae_ohm": 16.246543884277344
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 112.38580298423767
+    },
+    {
+      "epoch": 5,
+      "train_huber_loss": 0.002589659357909113,
+      "validation": {
+        "normalized_component_mae": 0.04507441446185112,
+        "resistance_mae_ohm": 9.45251178741455,
+        "reactance_mae_ohm": 11.197477340698242,
+        "resistance_rmse_ohm": 15.04107666015625,
+        "reactance_rmse_ohm": 16.6207218170166,
+        "complex_impedance_mae_ohm": 16.362470626831055
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 143.9709174633026
+    },
+    {
+      "epoch": 6,
+      "train_huber_loss": 0.002675059105968103,
+      "validation": {
+        "normalized_component_mae": 0.0403551422059536,
+        "resistance_mae_ohm": 8.491023063659668,
+        "reactance_mae_ohm": 9.998400688171387,
+        "resistance_rmse_ohm": 14.01124095916748,
+        "reactance_rmse_ohm": 15.681161880493164,
+        "complex_impedance_mae_ohm": 14.598490715026855
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 174.9939877986908
+    },
+    {
+      "epoch": 7,
+      "train_huber_loss": 0.0024873653892427683,
+      "validation": {
+        "normalized_component_mae": 0.040114644914865494,
+        "resistance_mae_ohm": 8.355207443237305,
+        "reactance_mae_ohm": 10.019552230834961,
+        "resistance_rmse_ohm": 13.578365325927734,
+        "reactance_rmse_ohm": 15.677833557128906,
+        "complex_impedance_mae_ohm": 14.579665184020996
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 205.16726660728455
+    },
+    {
+      "epoch": 8,
+      "train_huber_loss": 0.002364138767006807,
+      "validation": {
+        "normalized_component_mae": 0.041919827461242676,
+        "resistance_mae_ohm": 7.886687755584717,
+        "reactance_mae_ohm": 11.27064037322998,
+        "resistance_rmse_ohm": 13.668428421020508,
+        "reactance_rmse_ohm": 17.565479278564453,
+        "complex_impedance_mae_ohm": 15.465545654296875
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 236.49680089950562
+    },
+    {
+      "epoch": 9,
+      "train_huber_loss": 0.002631994924740866,
+      "validation": {
+        "normalized_component_mae": 0.04015224799513817,
+        "resistance_mae_ohm": 8.659093856811523,
+        "reactance_mae_ohm": 9.748430252075195,
+        "resistance_rmse_ohm": 13.605901718139648,
+        "reactance_rmse_ohm": 15.065604209899902,
+        "complex_impedance_mae_ohm": 14.612475395202637
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 267.47935009002686
+    },
+    {
+      "epoch": 10,
+      "train_huber_loss": 0.0025857601140160114,
+      "validation": {
+        "normalized_component_mae": 0.04395059123635292,
+        "resistance_mae_ohm": 8.770331382751465,
+        "reactance_mae_ohm": 11.3413667678833,
+        "resistance_rmse_ohm": 13.16691780090332,
+        "reactance_rmse_ohm": 16.344383239746094,
+        "complex_impedance_mae_ohm": 15.760493278503418
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 298.47751092910767
+    },
+    {
+      "epoch": 11,
+      "train_huber_loss": 0.002544211223721504,
+      "validation": {
+        "normalized_component_mae": 0.044588614255189896,
+        "resistance_mae_ohm": 8.659326553344727,
+        "reactance_mae_ohm": 11.731830596923828,
+        "resistance_rmse_ohm": 13.741067886352539,
+        "reactance_rmse_ohm": 17.03590202331543,
+        "complex_impedance_mae_ohm": 15.822969436645508
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 330.70149755477905
+    },
+    {
+      "epoch": 12,
+      "train_huber_loss": 0.002347587753320113,
+      "validation": {
+        "normalized_component_mae": 0.04490227624773979,
+        "resistance_mae_ohm": 8.687063217163086,
+        "reactance_mae_ohm": 11.845793724060059,
+        "resistance_rmse_ohm": 13.339499473571777,
+        "reactance_rmse_ohm": 16.220821380615234,
+        "complex_impedance_mae_ohm": 16.124826431274414
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 363.4565989971161
+    },
+    {
+      "epoch": 13,
+      "train_huber_loss": 0.0026520512474235147,
+      "validation": {
+        "normalized_component_mae": 0.04373721405863762,
+        "resistance_mae_ohm": 9.43156909942627,
+        "reactance_mae_ohm": 10.619421005249023,
+        "resistance_rmse_ohm": 13.90834903717041,
+        "reactance_rmse_ohm": 15.211491584777832,
+        "complex_impedance_mae_ohm": 15.65952205657959
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 394.10894894599915
+    },
+    {
+      "epoch": 14,
+      "train_huber_loss": 0.0024287277774419636,
+      "validation": {
+        "normalized_component_mae": 0.038362327963113785,
+        "resistance_mae_ohm": 8.627531051635742,
+        "reactance_mae_ohm": 8.97801399230957,
+        "resistance_rmse_ohm": 13.268193244934082,
+        "reactance_rmse_ohm": 15.508947372436523,
+        "complex_impedance_mae_ohm": 14.03270149230957
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 424.9916682243347
+    },
+    {
+      "epoch": 15,
+      "train_huber_loss": 0.0020292749832151458,
+      "validation": {
+        "normalized_component_mae": 0.04022689908742905,
+        "resistance_mae_ohm": 9.455944061279297,
+        "reactance_mae_ohm": 9.026774406433105,
+        "resistance_rmse_ohm": 15.03854751586914,
+        "reactance_rmse_ohm": 13.0100679397583,
+        "complex_impedance_mae_ohm": 14.451952934265137
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 456.1368417739868
+    },
+    {
+      "epoch": 16,
+      "train_huber_loss": 0.00198491700575687,
+      "validation": {
+        "normalized_component_mae": 0.04237367957830429,
+        "resistance_mae_ohm": 9.781713485717773,
+        "reactance_mae_ohm": 9.677980422973633,
+        "resistance_rmse_ohm": 14.030735969543457,
+        "reactance_rmse_ohm": 13.595827102661133,
+        "complex_impedance_mae_ohm": 15.304587364196777
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 487.8304319381714
+    },
+    {
+      "epoch": 17,
+      "train_huber_loss": 0.0019897119782399386,
+      "validation": {
+        "normalized_component_mae": 0.03777513653039932,
+        "resistance_mae_ohm": 8.353189468383789,
+        "reactance_mae_ohm": 8.975409507751465,
+        "resistance_rmse_ohm": 13.505727767944336,
+        "reactance_rmse_ohm": 13.165980339050293,
+        "complex_impedance_mae_ohm": 13.777876853942871
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 518.6041543483734
+    },
+    {
+      "epoch": 18,
+      "train_huber_loss": 0.0018409166659694165,
+      "validation": {
+        "normalized_component_mae": 0.03749667853116989,
+        "resistance_mae_ohm": 8.050471305847168,
+        "reactance_mae_ohm": 9.137740135192871,
+        "resistance_rmse_ohm": 12.886198043823242,
+        "reactance_rmse_ohm": 13.280054092407227,
+        "complex_impedance_mae_ohm": 13.5977144241333
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 549.6986067295074
+    },
+    {
+      "epoch": 19,
+      "train_huber_loss": 0.0016434412827948108,
+      "validation": {
+        "normalized_component_mae": 0.03508152440190315,
+        "resistance_mae_ohm": 7.191510200500488,
+        "reactance_mae_ohm": 8.871749877929688,
+        "resistance_rmse_ohm": 12.228654861450195,
+        "reactance_rmse_ohm": 12.978039741516113,
+        "complex_impedance_mae_ohm": 12.786779403686523
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 580.7121887207031
+    },
+    {
+      "epoch": 20,
+      "train_huber_loss": 0.0016804037586553022,
+      "validation": {
+        "normalized_component_mae": 0.03633880615234375,
+        "resistance_mae_ohm": 7.222434043884277,
+        "reactance_mae_ohm": 9.404608726501465,
+        "resistance_rmse_ohm": 12.088459968566895,
+        "reactance_rmse_ohm": 13.656617164611816,
+        "complex_impedance_mae_ohm": 13.208337783813477
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 611.7395780086517
+    },
+    {
+      "epoch": 21,
+      "train_huber_loss": 0.0018880925053963438,
+      "validation": {
+        "normalized_component_mae": 0.04457259178161621,
+        "resistance_mae_ohm": 8.876595497131348,
+        "reactance_mae_ohm": 11.51878833770752,
+        "resistance_rmse_ohm": 12.563141822814941,
+        "reactance_rmse_ohm": 14.86098575592041,
+        "complex_impedance_mae_ohm": 15.920869827270508
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 642.9030728340149
+    },
+    {
+      "epoch": 22,
+      "train_huber_loss": 0.0020077555091120303,
+      "validation": {
+        "normalized_component_mae": 0.03949248790740967,
+        "resistance_mae_ohm": 8.964160919189453,
+        "reactance_mae_ohm": 9.164371490478516,
+        "resistance_rmse_ohm": 13.0035400390625,
+        "reactance_rmse_ohm": 13.496476173400879,
+        "complex_impedance_mae_ohm": 14.24319076538086
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 677.1040122509003
+    },
+    {
+      "epoch": 23,
+      "train_huber_loss": 0.0018274479225510731,
+      "validation": {
+        "normalized_component_mae": 0.03679899126291275,
+        "resistance_mae_ohm": 8.58176040649414,
+        "reactance_mae_ohm": 8.322371482849121,
+        "resistance_rmse_ohm": 12.477190017700195,
+        "reactance_rmse_ohm": 12.135228157043457,
+        "complex_impedance_mae_ohm": 13.084420204162598
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 711.0120723247528
+    },
+    {
+      "epoch": 24,
+      "train_huber_loss": 0.001746972106047906,
+      "validation": {
+        "normalized_component_mae": 0.03551746904850006,
+        "resistance_mae_ohm": 7.37899112701416,
+        "reactance_mae_ohm": 8.88902759552002,
+        "resistance_rmse_ohm": 12.042938232421875,
+        "reactance_rmse_ohm": 13.009771347045898,
+        "complex_impedance_mae_ohm": 12.827527046203613
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 741.7717118263245
+    },
+    {
+      "epoch": 25,
+      "train_huber_loss": 0.0016783321043476462,
+      "validation": {
+        "normalized_component_mae": 0.037557508796453476,
+        "resistance_mae_ohm": 7.126490592956543,
+        "reactance_mae_ohm": 10.040435791015625,
+        "resistance_rmse_ohm": 12.44639778137207,
+        "reactance_rmse_ohm": 14.686078071594238,
+        "complex_impedance_mae_ohm": 13.609976768493652
+      },
+      "learning_rate": 0.0003,
+      "elapsed_seconds": 776.0904321670532
+    },
+    {
+      "epoch": 26,
+      "train_huber_loss": 0.0017473458792665042,
+      "validation": {
+        "normalized_component_mae": 0.03531583026051521,
+        "resistance_mae_ohm": 7.800281047821045,
+        "reactance_mae_ohm": 8.399683952331543,
+        "resistance_rmse_ohm": 12.131402969360352,
+        "reactance_rmse_ohm": 12.299463272094727,
+        "complex_impedance_mae_ohm": 12.719022750854492
+      },
+      "learning_rate": 0.00015,
+      "elapsed_seconds": 811.4937970638275
+    },
+    {
+      "epoch": 27,
+      "train_huber_loss": 0.0013962509692646563,
+      "validation": {
+        "normalized_component_mae": 0.03428309038281441,
+        "resistance_mae_ohm": 7.753617763519287,
+        "reactance_mae_ohm": 7.982133865356445,
+        "resistance_rmse_ohm": 12.081084251403809,
+        "reactance_rmse_ohm": 12.57046127319336,
+        "complex_impedance_mae_ohm": 12.265687942504883
+      },
+      "learning_rate": 0.00015,
+      "elapsed_seconds": 846.1895062923431
+    },
+    {
+      "epoch": 28,
+      "train_huber_loss": 0.0013468087199726142,
+      "validation": {
+        "normalized_component_mae": 0.03075852245092392,
+        "resistance_mae_ohm": 6.490851402282715,
+        "reactance_mae_ohm": 7.60270881652832,
+        "resistance_rmse_ohm": 11.251032829284668,
+        "reactance_rmse_ohm": 11.774164199829102,
+        "complex_impedance_mae_ohm": 11.169061660766602
+      },
+      "learning_rate": 0.00015,
+      "elapsed_seconds": 883.2136163711548
+    },
+    {
+      "epoch": 29,
+      "train_huber_loss": 0.001276274175324943,
+      "validation": {
+        "normalized_component_mae": 0.031545475125312805,
+        "resistance_mae_ohm": 6.530378818511963,
+        "reactance_mae_ohm": 7.917126178741455,
+        "resistance_rmse_ohm": 11.399418830871582,
+        "reactance_rmse_ohm": 12.02130126953125,
+        "complex_impedance_mae_ohm": 11.472223281860352
+      },
+      "learning_rate": 0.00015,
+      "elapsed_seconds": 918.6684458255768
+    },
+    {
+      "epoch": 30,
+      "train_huber_loss": 0.0012683907989412546,
+      "validation": {
+        "normalized_component_mae": 0.03136701136827469,
+        "resistance_mae_ohm": 6.651229381561279,
+        "reactance_mae_ohm": 7.722816467285156,
+        "resistance_rmse_ohm": 11.39166259765625,
+        "reactance_rmse_ohm": 12.014690399169922,
+        "complex_impedance_mae_ohm": 11.308721542358398
+      },
+      "learning_rate": 0.00015,
+      "elapsed_seconds": 954.0374493598938
+    },
+    {
+      "epoch": 31,
+      "train_huber_loss": 0.0012370259064482525,
+      "validation": {
+        "normalized_component_mae": 0.03271238133311272,
+        "resistance_mae_ohm": 7.071415901184082,
+        "reactance_mae_ohm": 7.926231384277344,
+        "resistance_rmse_ohm": 11.371737480163574,
+        "reactance_rmse_ohm": 11.992504119873047,
+        "complex_impedance_mae_ohm": 11.7835054397583
+      },
+      "learning_rate": 0.00015,
+      "elapsed_seconds": 985.6778855323792
+    },
+    {
+      "epoch": 32,
+      "train_huber_loss": 0.001409239470376633,
+      "validation": {
+        "normalized_component_mae": 0.03215799108147621,
+        "resistance_mae_ohm": 6.832724571228027,
+        "reactance_mae_ohm": 7.904512882232666,
+        "resistance_rmse_ohm": 12.142755508422852,
+        "reactance_rmse_ohm": 12.381105422973633,
+        "complex_impedance_mae_ohm": 11.731545448303223
+      },
+      "learning_rate": 0.00015,
+      "elapsed_seconds": 1021.9926636219025
+    },
+    {
+      "epoch": 33,
+      "train_huber_loss": 0.0013333687020349316,
+      "validation": {
+        "normalized_component_mae": 0.03245930373668671,
+        "resistance_mae_ohm": 6.464788913726807,
+        "reactance_mae_ohm": 8.38786792755127,
+        "resistance_rmse_ohm": 10.989632606506348,
+        "reactance_rmse_ohm": 12.122446060180664,
+        "complex_impedance_mae_ohm": 11.88866138458252
+      },
+      "learning_rate": 0.00015,
+      "elapsed_seconds": 1057.332535982132
+    },
+    {
+      "epoch": 34,
+      "train_huber_loss": 0.0012242334123584442,
+      "validation": {
+        "normalized_component_mae": 0.03181380033493042,
+        "resistance_mae_ohm": 6.912964820861816,
+        "reactance_mae_ohm": 7.67458963394165,
+        "resistance_rmse_ohm": 11.366899490356445,
+        "reactance_rmse_ohm": 12.37500286102295,
+        "complex_impedance_mae_ohm": 11.396824836730957
+      },
+      "learning_rate": 0.00015,
+      "elapsed_seconds": 1089.6775205135345
+    },
+    {
+      "epoch": 35,
+      "train_huber_loss": 0.0012357269442873076,
+      "validation": {
+        "normalized_component_mae": 0.032726090401411057,
+        "resistance_mae_ohm": 6.7449541091918945,
+        "reactance_mae_ohm": 8.241694450378418,
+        "resistance_rmse_ohm": 11.121270179748535,
+        "reactance_rmse_ohm": 12.337516784667969,
+        "complex_impedance_mae_ohm": 11.84637451171875
+      },
+      "learning_rate": 7.5e-05,
+      "elapsed_seconds": 1122.95982503891
+    },
+    {
+      "epoch": 36,
+      "train_huber_loss": 0.0012076509010512382,
+      "validation": {
+        "normalized_component_mae": 0.031148595735430717,
+        "resistance_mae_ohm": 6.660227298736572,
+        "reactance_mae_ohm": 7.616637229919434,
+        "resistance_rmse_ohm": 11.141865730285645,
+        "reactance_rmse_ohm": 11.898062705993652,
+        "complex_impedance_mae_ohm": 11.197566986083984
+      },
+      "learning_rate": 7.5e-05,
+      "elapsed_seconds": 1155.4473428726196
+    },
+    {
+      "epoch": 37,
+      "train_huber_loss": 0.0011070856708101928,
+      "validation": {
+        "normalized_component_mae": 0.03103627637028694,
+        "resistance_mae_ohm": 6.414956569671631,
+        "reactance_mae_ohm": 7.798811912536621,
+        "resistance_rmse_ohm": 11.147153854370117,
+        "reactance_rmse_ohm": 11.913212776184082,
+        "complex_impedance_mae_ohm": 11.1155366897583
+      },
+      "learning_rate": 7.5e-05,
+      "elapsed_seconds": 1190.7605233192444
+    },
+    {
+      "epoch": 38,
+      "train_huber_loss": 0.001113677048124373,
+      "validation": {
+        "normalized_component_mae": 0.03044905699789524,
+        "resistance_mae_ohm": 6.377388000488281,
+        "reactance_mae_ohm": 7.571847438812256,
+        "resistance_rmse_ohm": 10.8214693069458,
+        "reactance_rmse_ohm": 11.827800750732422,
+        "complex_impedance_mae_ohm": 10.995729446411133
+      },
+      "learning_rate": 7.5e-05,
+      "elapsed_seconds": 1224.1445899009705
+    },
+    {
+      "epoch": 39,
+      "train_huber_loss": 0.0010912384605035186,
+      "validation": {
+        "normalized_component_mae": 0.03075338713824749,
+        "resistance_mae_ohm": 6.4195098876953125,
+        "reactance_mae_ohm": 7.6680121421813965,
+        "resistance_rmse_ohm": 11.097095489501953,
+        "reactance_rmse_ohm": 11.789977073669434,
+        "complex_impedance_mae_ohm": 11.071870803833008
+      },
+      "learning_rate": 7.5e-05,
+      "elapsed_seconds": 1258.1162967681885
+    },
+    {
+      "epoch": 40,
+      "train_huber_loss": 0.0010711291251936927,
+      "validation": {
+        "normalized_component_mae": 0.030692534521222115,
+        "resistance_mae_ohm": 6.296097278594971,
+        "reactance_mae_ohm": 7.757735729217529,
+        "resistance_rmse_ohm": 10.928977012634277,
+        "reactance_rmse_ohm": 11.714506149291992,
+        "complex_impedance_mae_ohm": 11.02987289428711
+      },
+      "learning_rate": 7.5e-05,
+      "elapsed_seconds": 1291.9062745571136
+    },
+    {
+      "epoch": 41,
+      "train_huber_loss": 0.0011113969594589435,
+      "validation": {
+        "normalized_component_mae": 0.030169494450092316,
+        "resistance_mae_ohm": 6.282144069671631,
+        "reactance_mae_ohm": 7.53709602355957,
+        "resistance_rmse_ohm": 10.877001762390137,
+        "reactance_rmse_ohm": 11.72936725616455,
+        "complex_impedance_mae_ohm": 10.892309188842773
+      },
+      "learning_rate": 7.5e-05,
+      "elapsed_seconds": 1324.7293858528137
+    },
+    {
+      "epoch": 42,
+      "train_huber_loss": 0.001088609678845387,
+      "validation": {
+        "normalized_component_mae": 0.03159689903259277,
+        "resistance_mae_ohm": 6.498826503753662,
+        "reactance_mae_ohm": 7.9700140953063965,
+        "resistance_rmse_ohm": 11.04820728302002,
+        "reactance_rmse_ohm": 11.660843849182129,
+        "complex_impedance_mae_ohm": 11.312314987182617
+      },
+      "learning_rate": 7.5e-05,
+      "elapsed_seconds": 1358.9389221668243
+    },
+    {
+      "epoch": 43,
+      "train_huber_loss": 0.0011153739687870257,
+      "validation": {
+        "normalized_component_mae": 0.03057422675192356,
+        "resistance_mae_ohm": 6.367476463317871,
+        "reactance_mae_ohm": 7.637204647064209,
+        "resistance_rmse_ohm": 10.969155311584473,
+        "reactance_rmse_ohm": 11.820928573608398,
+        "complex_impedance_mae_ohm": 11.014286041259766
+      },
+      "learning_rate": 7.5e-05,
+      "elapsed_seconds": 1392.6387152671814
+    },
+    {
+      "epoch": 44,
+      "train_huber_loss": 0.0010783118777908385,
+      "validation": {
+        "normalized_component_mae": 0.030886061489582062,
+        "resistance_mae_ohm": 6.370704174041748,
+        "reactance_mae_ohm": 7.7735795974731445,
+        "resistance_rmse_ohm": 10.920188903808594,
+        "reactance_rmse_ohm": 11.646692276000977,
+        "complex_impedance_mae_ohm": 11.159708976745605
+      },
+      "learning_rate": 7.5e-05,
+      "elapsed_seconds": 1425.0599474906921
+    },
+    {
+      "epoch": 45,
+      "train_huber_loss": 0.001107861775381025,
+      "validation": {
+        "normalized_component_mae": 0.03138022497296333,
+        "resistance_mae_ohm": 6.6666669845581055,
+        "reactance_mae_ohm": 7.714102268218994,
+        "resistance_rmse_ohm": 11.039460182189941,
+        "reactance_rmse_ohm": 11.71408462524414,
+        "complex_impedance_mae_ohm": 11.239521980285645
+      },
+      "learning_rate": 7.5e-05,
+      "elapsed_seconds": 1457.1900870800018
+    },
+    {
+      "epoch": 46,
+      "train_huber_loss": 0.0010716190445236862,
+      "validation": {
+        "normalized_component_mae": 0.030617298558354378,
+        "resistance_mae_ohm": 6.369689464569092,
+        "reactance_mae_ohm": 7.654368877410889,
+        "resistance_rmse_ohm": 10.83716869354248,
+        "reactance_rmse_ohm": 11.659675598144531,
+        "complex_impedance_mae_ohm": 11.033185958862305
+      },
+      "learning_rate": 7.5e-05,
+      "elapsed_seconds": 1488.8995501995087
+    },
+    {
+      "epoch": 47,
+      "train_huber_loss": 0.0010420161343063228,
+      "validation": {
+        "normalized_component_mae": 0.030720461159944534,
+        "resistance_mae_ohm": 6.500443458557129,
+        "reactance_mae_ohm": 7.576602458953857,
+        "resistance_rmse_ohm": 11.049459457397461,
+        "reactance_rmse_ohm": 11.709464073181152,
+        "complex_impedance_mae_ohm": 10.975615501403809
+      },
+      "learning_rate": 7.5e-05,
+      "elapsed_seconds": 1524.7345650196075
+    },
+    {
+      "epoch": 48,
+      "train_huber_loss": 0.0010469677581568249,
+      "validation": {
+        "normalized_component_mae": 0.030339593067765236,
+        "resistance_mae_ohm": 6.196223258972168,
+        "reactance_mae_ohm": 7.694562911987305,
+        "resistance_rmse_ohm": 10.705644607543945,
+        "reactance_rmse_ohm": 11.631255149841309,
+        "complex_impedance_mae_ohm": 11.020648002624512
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 1557.0718982219696
+    },
+    {
+      "epoch": 49,
+      "train_huber_loss": 0.0010458044198458083,
+      "validation": {
+        "normalized_component_mae": 0.030926404520869255,
+        "resistance_mae_ohm": 6.410067081451416,
+        "reactance_mae_ohm": 7.75432014465332,
+        "resistance_rmse_ohm": 10.831478118896484,
+        "reactance_rmse_ohm": 11.59011459350586,
+        "complex_impedance_mae_ohm": 11.102301597595215
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 1590.1044390201569
+    },
+    {
+      "epoch": 50,
+      "train_huber_loss": 0.0010162203325307928,
+      "validation": {
+        "normalized_component_mae": 0.03007443994283676,
+        "resistance_mae_ohm": 6.3152618408203125,
+        "reactance_mae_ohm": 7.4632134437561035,
+        "resistance_rmse_ohm": 10.78174877166748,
+        "reactance_rmse_ohm": 11.483495712280273,
+        "complex_impedance_mae_ohm": 10.791459083557129
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 1622.3571500778198
+    },
+    {
+      "epoch": 51,
+      "train_huber_loss": 0.0010197710216743872,
+      "validation": {
+        "normalized_component_mae": 0.030116606503725052,
+        "resistance_mae_ohm": 6.234982967376709,
+        "reactance_mae_ohm": 7.558130741119385,
+        "resistance_rmse_ohm": 10.836065292358398,
+        "reactance_rmse_ohm": 11.527153015136719,
+        "complex_impedance_mae_ohm": 10.795466423034668
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 1654.7710053920746
+    },
+    {
+      "epoch": 52,
+      "train_huber_loss": 0.00115081974217901,
+      "validation": {
+        "normalized_component_mae": 0.030296767130494118,
+        "resistance_mae_ohm": 6.3705525398254395,
+        "reactance_mae_ohm": 7.510229110717773,
+        "resistance_rmse_ohm": 10.765993118286133,
+        "reactance_rmse_ohm": 11.451240539550781,
+        "complex_impedance_mae_ohm": 10.880908012390137
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 1687.3196108341217
+    },
+    {
+      "epoch": 53,
+      "train_huber_loss": 0.0010636922379489988,
+      "validation": {
+        "normalized_component_mae": 0.030184853821992874,
+        "resistance_mae_ohm": 6.311823844909668,
+        "reactance_mae_ohm": 7.51584005355835,
+        "resistance_rmse_ohm": 10.7136869430542,
+        "reactance_rmse_ohm": 11.49742317199707,
+        "complex_impedance_mae_ohm": 10.840041160583496
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 1720.0477511882782
+    },
+    {
+      "epoch": 54,
+      "train_huber_loss": 0.0010264268930768594,
+      "validation": {
+        "normalized_component_mae": 0.03030303493142128,
+        "resistance_mae_ohm": 6.2893385887146,
+        "reactance_mae_ohm": 7.589986324310303,
+        "resistance_rmse_ohm": 10.847013473510742,
+        "reactance_rmse_ohm": 11.47593879699707,
+        "complex_impedance_mae_ohm": 10.833991050720215
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 1755.0456712245941
+    },
+    {
+      "epoch": 55,
+      "train_huber_loss": 0.0011474419079604559,
+      "validation": {
+        "normalized_component_mae": 0.030080845579504967,
+        "resistance_mae_ohm": 6.207896709442139,
+        "reactance_mae_ohm": 7.567809581756592,
+        "resistance_rmse_ohm": 10.70043659210205,
+        "reactance_rmse_ohm": 11.437276840209961,
+        "complex_impedance_mae_ohm": 10.810491561889648
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 1788.4790093898773
+    },
+    {
+      "epoch": 56,
+      "train_huber_loss": 0.001027042351779528,
+      "validation": {
+        "normalized_component_mae": 0.030333129689097404,
+        "resistance_mae_ohm": 6.3004279136657715,
+        "reactance_mae_ohm": 7.592935085296631,
+        "resistance_rmse_ohm": 10.70494556427002,
+        "reactance_rmse_ohm": 11.57777214050293,
+        "complex_impedance_mae_ohm": 10.881814002990723
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 1819.37144947052
+    },
+    {
+      "epoch": 57,
+      "train_huber_loss": 0.0010045350136351772,
+      "validation": {
+        "normalized_component_mae": 0.029951443895697594,
+        "resistance_mae_ohm": 6.1361846923828125,
+        "reactance_mae_ohm": 7.577900409698486,
+        "resistance_rmse_ohm": 10.646234512329102,
+        "reactance_rmse_ohm": 11.464329719543457,
+        "complex_impedance_mae_ohm": 10.772452354431152
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 1851.267424583435
+    },
+    {
+      "epoch": 58,
+      "train_huber_loss": 0.0009895287876133807,
+      "validation": {
+        "normalized_component_mae": 0.0301169753074646,
+        "resistance_mae_ohm": 6.260236740112305,
+        "reactance_mae_ohm": 7.534370422363281,
+        "resistance_rmse_ohm": 10.686054229736328,
+        "reactance_rmse_ohm": 11.471638679504395,
+        "complex_impedance_mae_ohm": 10.848250389099121
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 1883.3276422023773
+    },
+    {
+      "epoch": 59,
+      "train_huber_loss": 0.0010271135324728675,
+      "validation": {
+        "normalized_component_mae": 0.02992662414908409,
+        "resistance_mae_ohm": 6.202548503875732,
+        "reactance_mae_ohm": 7.503920078277588,
+        "resistance_rmse_ohm": 10.624011993408203,
+        "reactance_rmse_ohm": 11.444961547851562,
+        "complex_impedance_mae_ohm": 10.722580909729004
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 1912.0242669582367
+    },
+    {
+      "epoch": 60,
+      "train_huber_loss": 0.000982465615379624,
+      "validation": {
+        "normalized_component_mae": 0.029829511418938637,
+        "resistance_mae_ohm": 6.179512023925781,
+        "reactance_mae_ohm": 7.482323169708252,
+        "resistance_rmse_ohm": 10.639232635498047,
+        "reactance_rmse_ohm": 11.500158309936523,
+        "complex_impedance_mae_ohm": 10.67640495300293
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 1940.2641966342926
+    },
+    {
+      "epoch": 61,
+      "train_huber_loss": 0.0009874047609628178,
+      "validation": {
+        "normalized_component_mae": 0.02977888472378254,
+        "resistance_mae_ohm": 6.167611122131348,
+        "reactance_mae_ohm": 7.470965385437012,
+        "resistance_rmse_ohm": 10.564233779907227,
+        "reactance_rmse_ohm": 11.48367977142334,
+        "complex_impedance_mae_ohm": 10.704455375671387
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 1968.8783056735992
+    },
+    {
+      "epoch": 62,
+      "train_huber_loss": 0.0009873452800093219,
+      "validation": {
+        "normalized_component_mae": 0.02971011772751808,
+        "resistance_mae_ohm": 6.139037132263184,
+        "reactance_mae_ohm": 7.467292785644531,
+        "resistance_rmse_ohm": 10.58504581451416,
+        "reactance_rmse_ohm": 11.397180557250977,
+        "complex_impedance_mae_ohm": 10.672969818115234
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 1996.9590253829956
+    },
+    {
+      "epoch": 63,
+      "train_huber_loss": 0.0010104595130542293,
+      "validation": {
+        "normalized_component_mae": 0.02988908626139164,
+        "resistance_mae_ohm": 6.174159049987793,
+        "reactance_mae_ohm": 7.514033794403076,
+        "resistance_rmse_ohm": 10.574202537536621,
+        "reactance_rmse_ohm": 11.444548606872559,
+        "complex_impedance_mae_ohm": 10.72347640991211
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 2024.502470254898
+    },
+    {
+      "epoch": 64,
+      "train_huber_loss": 0.000976828199782176,
+      "validation": {
+        "normalized_component_mae": 0.029753219336271286,
+        "resistance_mae_ohm": 6.147019863128662,
+        "reactance_mae_ohm": 7.479001522064209,
+        "resistance_rmse_ohm": 10.635871887207031,
+        "reactance_rmse_ohm": 11.469742774963379,
+        "complex_impedance_mae_ohm": 10.617899894714355
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 2053.5813133716583
+    },
+    {
+      "epoch": 65,
+      "train_huber_loss": 0.0009699587099021301,
+      "validation": {
+        "normalized_component_mae": 0.029958399012684822,
+        "resistance_mae_ohm": 6.177291393280029,
+        "reactance_mae_ohm": 7.54205846786499,
+        "resistance_rmse_ohm": 10.645031929016113,
+        "reactance_rmse_ohm": 11.429118156433105,
+        "complex_impedance_mae_ohm": 10.740965843200684
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 2080.76189661026
+    },
+    {
+      "epoch": 66,
+      "train_huber_loss": 0.0009902968849928584,
+      "validation": {
+        "normalized_component_mae": 0.029792388901114464,
+        "resistance_mae_ohm": 6.1947126388549805,
+        "reactance_mae_ohm": 7.451325416564941,
+        "resistance_rmse_ohm": 10.56454086303711,
+        "reactance_rmse_ohm": 11.4176664352417,
+        "complex_impedance_mae_ohm": 10.651491165161133
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 2108.7665672302246
+    },
+    {
+      "epoch": 67,
+      "train_huber_loss": 0.0009764290043676738,
+      "validation": {
+        "normalized_component_mae": 0.030025793239474297,
+        "resistance_mae_ohm": 6.1833038330078125,
+        "reactance_mae_ohm": 7.5664963722229,
+        "resistance_rmse_ohm": 10.65416145324707,
+        "reactance_rmse_ohm": 11.462234497070312,
+        "complex_impedance_mae_ohm": 10.713309288024902
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 2137.164948940277
+    },
+    {
+      "epoch": 68,
+      "train_huber_loss": 0.001058540838130284,
+      "validation": {
+        "normalized_component_mae": 0.02959020622074604,
+        "resistance_mae_ohm": 6.123903751373291,
+        "reactance_mae_ohm": 7.428014278411865,
+        "resistance_rmse_ohm": 10.5519380569458,
+        "reactance_rmse_ohm": 11.407617568969727,
+        "complex_impedance_mae_ohm": 10.609289169311523
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 2166.6125950813293
+    },
+    {
+      "epoch": 69,
+      "train_huber_loss": 0.0010155707132071257,
+      "validation": {
+        "normalized_component_mae": 0.03064429759979248,
+        "resistance_mae_ohm": 6.350866794586182,
+        "reactance_mae_ohm": 7.684275150299072,
+        "resistance_rmse_ohm": 10.718267440795898,
+        "reactance_rmse_ohm": 11.521462440490723,
+        "complex_impedance_mae_ohm": 10.910870552062988
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 2194.7095081806183
+    },
+    {
+      "epoch": 70,
+      "train_huber_loss": 0.0009719285517348908,
+      "validation": {
+        "normalized_component_mae": 0.029945800080895424,
+        "resistance_mae_ohm": 6.241547584533691,
+        "reactance_mae_ohm": 7.475542068481445,
+        "resistance_rmse_ohm": 10.522662162780762,
+        "reactance_rmse_ohm": 11.395503997802734,
+        "complex_impedance_mae_ohm": 10.706756591796875
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 2223.6451613903046
+    },
+    {
+      "epoch": 71,
+      "train_huber_loss": 0.0009998264140449464,
+      "validation": {
+        "normalized_component_mae": 0.0307582076638937,
+        "resistance_mae_ohm": 6.404876708984375,
+        "reactance_mae_ohm": 7.684029579162598,
+        "resistance_rmse_ohm": 10.642635345458984,
+        "reactance_rmse_ohm": 11.387640953063965,
+        "complex_impedance_mae_ohm": 10.977325439453125
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 2252.1204409599304
+    },
+    {
+      "epoch": 72,
+      "train_huber_loss": 0.0009764101123437285,
+      "validation": {
+        "normalized_component_mae": 0.029687263071537018,
+        "resistance_mae_ohm": 6.137558937072754,
+        "reactance_mae_ohm": 7.458478927612305,
+        "resistance_rmse_ohm": 10.581360816955566,
+        "reactance_rmse_ohm": 11.36068058013916,
+        "complex_impedance_mae_ohm": 10.622788429260254
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 2279.964334964752
+    },
+    {
+      "epoch": 73,
+      "train_huber_loss": 0.0009997508968808688,
+      "validation": {
+        "normalized_component_mae": 0.03014400415122509,
+        "resistance_mae_ohm": 6.308976650238037,
+        "reactance_mae_ohm": 7.500271797180176,
+        "resistance_rmse_ohm": 10.618782043457031,
+        "reactance_rmse_ohm": 11.34245777130127,
+        "complex_impedance_mae_ohm": 10.776541709899902
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 2308.3932349681854
+    },
+    {
+      "epoch": 74,
+      "train_huber_loss": 0.0009498493527644314,
+      "validation": {
+        "normalized_component_mae": 0.029665885493159294,
+        "resistance_mae_ohm": 6.130076885223389,
+        "reactance_mae_ohm": 7.456004619598389,
+        "resistance_rmse_ohm": 10.550810813903809,
+        "reactance_rmse_ohm": 11.347917556762695,
+        "complex_impedance_mae_ohm": 10.61034870147705
+      },
+      "learning_rate": 3.75e-05,
+      "elapsed_seconds": 2336.760534286499
+    },
+    {
+      "epoch": 75,
+      "train_huber_loss": 0.0009686972916824743,
+      "validation": {
+        "normalized_component_mae": 0.02978808991611004,
+        "resistance_mae_ohm": 6.1530938148498535,
+        "reactance_mae_ohm": 7.488838195800781,
+        "resistance_rmse_ohm": 10.487199783325195,
+        "reactance_rmse_ohm": 11.251437187194824,
+        "complex_impedance_mae_ohm": 10.634286880493164
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2364.9559116363525
+    },
+    {
+      "epoch": 76,
+      "train_huber_loss": 0.0009561130937072448,
+      "validation": {
+        "normalized_component_mae": 0.029391566291451454,
+        "resistance_mae_ohm": 6.073737621307373,
+        "reactance_mae_ohm": 7.38673210144043,
+        "resistance_rmse_ohm": 10.470281600952148,
+        "reactance_rmse_ohm": 11.265375137329102,
+        "complex_impedance_mae_ohm": 10.505311965942383
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2394.2150444984436
+    },
+    {
+      "epoch": 77,
+      "train_huber_loss": 0.0009481824818067253,
+      "validation": {
+        "normalized_component_mae": 0.029526788741350174,
+        "resistance_mae_ohm": 6.105595111846924,
+        "reactance_mae_ohm": 7.417010307312012,
+        "resistance_rmse_ohm": 10.493488311767578,
+        "reactance_rmse_ohm": 11.267045974731445,
+        "complex_impedance_mae_ohm": 10.579710006713867
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2426.7040503025055
+    },
+    {
+      "epoch": 78,
+      "train_huber_loss": 0.0009506565329502337,
+      "validation": {
+        "normalized_component_mae": 0.02957121655344963,
+        "resistance_mae_ohm": 6.106124401092529,
+        "reactance_mae_ohm": 7.436373710632324,
+        "resistance_rmse_ohm": 10.509446144104004,
+        "reactance_rmse_ohm": 11.221513748168945,
+        "complex_impedance_mae_ohm": 10.586014747619629
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2459.02849984169
+    },
+    {
+      "epoch": 79,
+      "train_huber_loss": 0.0009670409162936267,
+      "validation": {
+        "normalized_component_mae": 0.02972341515123844,
+        "resistance_mae_ohm": 6.142817974090576,
+        "reactance_mae_ohm": 7.4696574211120605,
+        "resistance_rmse_ohm": 10.5431547164917,
+        "reactance_rmse_ohm": 11.304082870483398,
+        "complex_impedance_mae_ohm": 10.608736038208008
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2491.453843832016
+    },
+    {
+      "epoch": 80,
+      "train_huber_loss": 0.0009496431084698997,
+      "validation": {
+        "normalized_component_mae": 0.02947460487484932,
+        "resistance_mae_ohm": 6.128119945526123,
+        "reactance_mae_ohm": 7.372335910797119,
+        "resistance_rmse_ohm": 10.480550765991211,
+        "reactance_rmse_ohm": 11.28992748260498,
+        "complex_impedance_mae_ohm": 10.544915199279785
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2523.9814808368683
+    },
+    {
+      "epoch": 81,
+      "train_huber_loss": 0.0009374429246236105,
+      "validation": {
+        "normalized_component_mae": 0.029488930478692055,
+        "resistance_mae_ohm": 6.076056480407715,
+        "reactance_mae_ohm": 7.428067684173584,
+        "resistance_rmse_ohm": 10.449424743652344,
+        "reactance_rmse_ohm": 11.30050277709961,
+        "complex_impedance_mae_ohm": 10.562390327453613
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2556.4801156520844
+    },
+    {
+      "epoch": 82,
+      "train_huber_loss": 0.0009418749032192864,
+      "validation": {
+        "normalized_component_mae": 0.029602183029055595,
+        "resistance_mae_ohm": 6.12014627456665,
+        "reactance_mae_ohm": 7.436934471130371,
+        "resistance_rmse_ohm": 10.44202995300293,
+        "reactance_rmse_ohm": 11.198142051696777,
+        "complex_impedance_mae_ohm": 10.60910415649414
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2588.5190007686615
+    },
+    {
+      "epoch": 83,
+      "train_huber_loss": 0.001019191309751477,
+      "validation": {
+        "normalized_component_mae": 0.029297614470124245,
+        "resistance_mae_ohm": 6.046600341796875,
+        "reactance_mae_ohm": 7.3704376220703125,
+        "resistance_rmse_ohm": 10.484396934509277,
+        "reactance_rmse_ohm": 11.247896194458008,
+        "complex_impedance_mae_ohm": 10.467700004577637
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2620.650497674942
+    },
+    {
+      "epoch": 84,
+      "train_huber_loss": 0.0009631361026549712,
+      "validation": {
+        "normalized_component_mae": 0.029614217579364777,
+        "resistance_mae_ohm": 6.11160945892334,
+        "reactance_mae_ohm": 7.450400352478027,
+        "resistance_rmse_ohm": 10.433499336242676,
+        "reactance_rmse_ohm": 11.18470287322998,
+        "complex_impedance_mae_ohm": 10.568230628967285
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2652.9414377212524
+    },
+    {
+      "epoch": 85,
+      "train_huber_loss": 0.0009308568478445522,
+      "validation": {
+        "normalized_component_mae": 0.02938268892467022,
+        "resistance_mae_ohm": 6.025022983551025,
+        "reactance_mae_ohm": 7.428921222686768,
+        "resistance_rmse_ohm": 10.446009635925293,
+        "reactance_rmse_ohm": 11.340548515319824,
+        "complex_impedance_mae_ohm": 10.51919937133789
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2684.8936126232147
+    },
+    {
+      "epoch": 86,
+      "train_huber_loss": 0.0009436895452381577,
+      "validation": {
+        "normalized_component_mae": 0.029256494715809822,
+        "resistance_mae_ohm": 6.063567638397217,
+        "reactance_mae_ohm": 7.335975170135498,
+        "resistance_rmse_ohm": 10.454938888549805,
+        "reactance_rmse_ohm": 11.179187774658203,
+        "complex_impedance_mae_ohm": 10.442407608032227
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2717.1841411590576
+    },
+    {
+      "epoch": 87,
+      "train_huber_loss": 0.0009176707899314351,
+      "validation": {
+        "normalized_component_mae": 0.029330354183912277,
+        "resistance_mae_ohm": 6.089788913726807,
+        "reactance_mae_ohm": 7.34415340423584,
+        "resistance_rmse_ohm": 10.390083312988281,
+        "reactance_rmse_ohm": 11.117461204528809,
+        "complex_impedance_mae_ohm": 10.479422569274902
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2749.6043117046356
+    },
+    {
+      "epoch": 88,
+      "train_huber_loss": 0.0010369361698394641,
+      "validation": {
+        "normalized_component_mae": 0.029290171340107918,
+        "resistance_mae_ohm": 6.021669864654541,
+        "reactance_mae_ohm": 7.390730857849121,
+        "resistance_rmse_ohm": 10.409497261047363,
+        "reactance_rmse_ohm": 11.199599266052246,
+        "complex_impedance_mae_ohm": 10.4959716796875
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2781.6409454345703
+    },
+    {
+      "epoch": 89,
+      "train_huber_loss": 0.000958057695243042,
+      "validation": {
+        "normalized_component_mae": 0.029422609135508537,
+        "resistance_mae_ohm": 6.079578876495361,
+        "reactance_mae_ohm": 7.395077228546143,
+        "resistance_rmse_ohm": 10.48753547668457,
+        "reactance_rmse_ohm": 11.299288749694824,
+        "complex_impedance_mae_ohm": 10.528773307800293
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2813.7179198265076
+    },
+    {
+      "epoch": 90,
+      "train_huber_loss": 0.0009177379033644684,
+      "validation": {
+        "normalized_component_mae": 0.029307536780834198,
+        "resistance_mae_ohm": 6.0194525718688965,
+        "reactance_mae_ohm": 7.400598049163818,
+        "resistance_rmse_ohm": 10.43154525756836,
+        "reactance_rmse_ohm": 11.117790222167969,
+        "complex_impedance_mae_ohm": 10.477644920349121
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2845.8207058906555
+    },
+    {
+      "epoch": 91,
+      "train_huber_loss": 0.0009098314330913126,
+      "validation": {
+        "normalized_component_mae": 0.02949581667780876,
+        "resistance_mae_ohm": 6.103987216949463,
+        "reactance_mae_ohm": 7.404684066772461,
+        "resistance_rmse_ohm": 10.386012077331543,
+        "reactance_rmse_ohm": 11.178776741027832,
+        "complex_impedance_mae_ohm": 10.526633262634277
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2878.2292127609253
+    },
+    {
+      "epoch": 92,
+      "train_huber_loss": 0.0009410790153197013,
+      "validation": {
+        "normalized_component_mae": 0.02924877218902111,
+        "resistance_mae_ohm": 6.075494289398193,
+        "reactance_mae_ohm": 7.32122278213501,
+        "resistance_rmse_ohm": 10.42313289642334,
+        "reactance_rmse_ohm": 11.194913864135742,
+        "complex_impedance_mae_ohm": 10.452577590942383
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2910.4278960227966
+    },
+    {
+      "epoch": 93,
+      "train_huber_loss": 0.0009503320616204292,
+      "validation": {
+        "normalized_component_mae": 0.02932220883667469,
+        "resistance_mae_ohm": 6.018235206604004,
+        "reactance_mae_ohm": 7.408309459686279,
+        "resistance_rmse_ohm": 10.412678718566895,
+        "reactance_rmse_ohm": 11.14316177368164,
+        "complex_impedance_mae_ohm": 10.487256050109863
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2942.8319642543793
+    },
+    {
+      "epoch": 94,
+      "train_huber_loss": 0.0009666463993198704,
+      "validation": {
+        "normalized_component_mae": 0.029379364103078842,
+        "resistance_mae_ohm": 6.0738983154296875,
+        "reactance_mae_ohm": 7.381127834320068,
+        "resistance_rmse_ohm": 10.463689804077148,
+        "reactance_rmse_ohm": 11.248502731323242,
+        "complex_impedance_mae_ohm": 10.493796348571777
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 2975.105400800705
+    },
+    {
+      "epoch": 95,
+      "train_huber_loss": 0.0010054263766505755,
+      "validation": {
+        "normalized_component_mae": 0.029551004990935326,
+        "resistance_mae_ohm": 6.165587902069092,
+        "reactance_mae_ohm": 7.370989799499512,
+        "resistance_rmse_ohm": 10.455724716186523,
+        "reactance_rmse_ohm": 11.177169799804688,
+        "complex_impedance_mae_ohm": 10.517024993896484
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 3007.357034921646
+    },
+    {
+      "epoch": 96,
+      "train_huber_loss": 0.0009084793855436146,
+      "validation": {
+        "normalized_component_mae": 0.029140818864107132,
+        "resistance_mae_ohm": 5.965947151184082,
+        "reactance_mae_ohm": 7.376751899719238,
+        "resistance_rmse_ohm": 10.353533744812012,
+        "reactance_rmse_ohm": 11.140456199645996,
+        "complex_impedance_mae_ohm": 10.427692413330078
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 3039.4054715633392
+    },
+    {
+      "epoch": 97,
+      "train_huber_loss": 0.0008933017961680889,
+      "validation": {
+        "normalized_component_mae": 0.02932180091738701,
+        "resistance_mae_ohm": 6.039849281311035,
+        "reactance_mae_ohm": 7.387650012969971,
+        "resistance_rmse_ohm": 10.405790328979492,
+        "reactance_rmse_ohm": 11.178831100463867,
+        "complex_impedance_mae_ohm": 10.463360786437988
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 3071.79905128479
+    },
+    {
+      "epoch": 98,
+      "train_huber_loss": 0.0008918270104913972,
+      "validation": {
+        "normalized_component_mae": 0.029393097385764122,
+        "resistance_mae_ohm": 6.043632984161377,
+        "reactance_mae_ohm": 7.415942192077637,
+        "resistance_rmse_ohm": 10.363222122192383,
+        "reactance_rmse_ohm": 11.20792007446289,
+        "complex_impedance_mae_ohm": 10.49488353729248
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 3103.694694042206
+    },
+    {
+      "epoch": 99,
+      "train_huber_loss": 0.0009099002854782157,
+      "validation": {
+        "normalized_component_mae": 0.02933650091290474,
+        "resistance_mae_ohm": 6.031416416168213,
+        "reactance_mae_ohm": 7.4022135734558105,
+        "resistance_rmse_ohm": 10.344112396240234,
+        "reactance_rmse_ohm": 11.179516792297363,
+        "complex_impedance_mae_ohm": 10.482919692993164
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 3136.1457934379578
+    },
+    {
+      "epoch": 100,
+      "train_huber_loss": 0.000930479283852037,
+      "validation": {
+        "normalized_component_mae": 0.029305482283234596,
+        "resistance_mae_ohm": 6.056291580200195,
+        "reactance_mae_ohm": 7.36477518081665,
+        "resistance_rmse_ohm": 10.415908813476562,
+        "reactance_rmse_ohm": 11.136152267456055,
+        "complex_impedance_mae_ohm": 10.447698593139648
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 3168.5571007728577
+    },
+    {
+      "epoch": 101,
+      "train_huber_loss": 0.0009822997599258088,
+      "validation": {
+        "normalized_component_mae": 0.029217416420578957,
+        "resistance_mae_ohm": 6.05863094329834,
+        "reactance_mae_ohm": 7.323177814483643,
+        "resistance_rmse_ohm": 10.30461311340332,
+        "reactance_rmse_ohm": 11.118476867675781,
+        "complex_impedance_mae_ohm": 10.437695503234863
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 3201.1798396110535
+    },
+    {
+      "epoch": 102,
+      "train_huber_loss": 0.000923293708183337,
+      "validation": {
+        "normalized_component_mae": 0.02944725751876831,
+        "resistance_mae_ohm": 6.068423271179199,
+        "reactance_mae_ohm": 7.416673183441162,
+        "resistance_rmse_ohm": 10.38631820678711,
+        "reactance_rmse_ohm": 11.28272533416748,
+        "complex_impedance_mae_ohm": 10.553244590759277
+      },
+      "learning_rate": 1.875e-05,
+      "elapsed_seconds": 3233.6178538799286
+    },
+    {
+      "epoch": 103,
+      "train_huber_loss": 0.0009048126376001164,
+      "validation": {
+        "normalized_component_mae": 0.029489202424883842,
+        "resistance_mae_ohm": 6.081140518188477,
+        "reactance_mae_ohm": 7.423373222351074,
+        "resistance_rmse_ohm": 10.41592788696289,
+        "reactance_rmse_ohm": 11.137630462646484,
+        "complex_impedance_mae_ohm": 10.49020767211914
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3266.354271888733
+    },
+    {
+      "epoch": 104,
+      "train_huber_loss": 0.0009126436052611098,
+      "validation": {
+        "normalized_component_mae": 0.029226025566458702,
+        "resistance_mae_ohm": 6.006401538848877,
+        "reactance_mae_ohm": 7.376515865325928,
+        "resistance_rmse_ohm": 10.378628730773926,
+        "reactance_rmse_ohm": 11.153545379638672,
+        "complex_impedance_mae_ohm": 10.430131912231445
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3298.7889358997345
+    },
+    {
+      "epoch": 105,
+      "train_huber_loss": 0.0010424636420793831,
+      "validation": {
+        "normalized_component_mae": 0.029215406626462936,
+        "resistance_mae_ohm": 6.013625621795654,
+        "reactance_mae_ohm": 7.364923477172852,
+        "resistance_rmse_ohm": 10.35080623626709,
+        "reactance_rmse_ohm": 11.163407325744629,
+        "complex_impedance_mae_ohm": 10.425049781799316
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3331.222771883011
+    },
+    {
+      "epoch": 106,
+      "train_huber_loss": 0.0008882281763362698,
+      "validation": {
+        "normalized_component_mae": 0.029242824763059616,
+        "resistance_mae_ohm": 6.0039825439453125,
+        "reactance_mae_ohm": 7.386321067810059,
+        "resistance_rmse_ohm": 10.33086109161377,
+        "reactance_rmse_ohm": 11.225531578063965,
+        "complex_impedance_mae_ohm": 10.452627182006836
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3363.6526186466217
+    },
+    {
+      "epoch": 107,
+      "train_huber_loss": 0.0009008470296976157,
+      "validation": {
+        "normalized_component_mae": 0.02937452681362629,
+        "resistance_mae_ohm": 6.059449672698975,
+        "reactance_mae_ohm": 7.392649173736572,
+        "resistance_rmse_ohm": 10.326338768005371,
+        "reactance_rmse_ohm": 11.184357643127441,
+        "complex_impedance_mae_ohm": 10.467226028442383
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3395.8190944194794
+    },
+    {
+      "epoch": 108,
+      "train_huber_loss": 0.0008885166789696086,
+      "validation": {
+        "normalized_component_mae": 0.02915779873728752,
+        "resistance_mae_ohm": 5.980400085449219,
+        "reactance_mae_ohm": 7.370650768280029,
+        "resistance_rmse_ohm": 10.308844566345215,
+        "reactance_rmse_ohm": 11.145913124084473,
+        "complex_impedance_mae_ohm": 10.418413162231445
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3428.002256155014
+    },
+    {
+      "epoch": 109,
+      "train_huber_loss": 0.0009110115133807994,
+      "validation": {
+        "normalized_component_mae": 0.0291186161339283,
+        "resistance_mae_ohm": 5.969069004058838,
+        "reactance_mae_ohm": 7.363864421844482,
+        "resistance_rmse_ohm": 10.332555770874023,
+        "reactance_rmse_ohm": 11.164969444274902,
+        "complex_impedance_mae_ohm": 10.39979076385498
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3460.7434480190277
+    },
+    {
+      "epoch": 110,
+      "train_huber_loss": 0.0009042426099767908,
+      "validation": {
+        "normalized_component_mae": 0.02918236143887043,
+        "resistance_mae_ohm": 5.976979732513428,
+        "reactance_mae_ohm": 7.384873390197754,
+        "resistance_rmse_ohm": 10.353805541992188,
+        "reactance_rmse_ohm": 11.188614845275879,
+        "complex_impedance_mae_ohm": 10.417902946472168
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3492.8975541591644
+    },
+    {
+      "epoch": 111,
+      "train_huber_loss": 0.000950129015109269,
+      "validation": {
+        "normalized_component_mae": 0.02926887385547161,
+        "resistance_mae_ohm": 6.030394554138184,
+        "reactance_mae_ohm": 7.372941017150879,
+        "resistance_rmse_ohm": 10.33337116241455,
+        "reactance_rmse_ohm": 11.118595123291016,
+        "complex_impedance_mae_ohm": 10.449275970458984
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3525.1629054546356
+    },
+    {
+      "epoch": 112,
+      "train_huber_loss": 0.0009014870156534016,
+      "validation": {
+        "normalized_component_mae": 0.0290591511875391,
+        "resistance_mae_ohm": 5.965368747711182,
+        "reactance_mae_ohm": 7.340783596038818,
+        "resistance_rmse_ohm": 10.321497917175293,
+        "reactance_rmse_ohm": 11.051309585571289,
+        "complex_impedance_mae_ohm": 10.384510040283203
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3557.2650220394135
+    },
+    {
+      "epoch": 113,
+      "train_huber_loss": 0.0009131396436714567,
+      "validation": {
+        "normalized_component_mae": 0.02908177301287651,
+        "resistance_mae_ohm": 5.997040271759033,
+        "reactance_mae_ohm": 7.320886611938477,
+        "resistance_rmse_ohm": 10.305760383605957,
+        "reactance_rmse_ohm": 11.069801330566406,
+        "complex_impedance_mae_ohm": 10.384429931640625
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3589.141003370285
+    },
+    {
+      "epoch": 114,
+      "train_huber_loss": 0.0009101781470235437,
+      "validation": {
+        "normalized_component_mae": 0.029292503371834755,
+        "resistance_mae_ohm": 6.0745978355407715,
+        "reactance_mae_ohm": 7.341622829437256,
+        "resistance_rmse_ohm": 10.381875991821289,
+        "reactance_rmse_ohm": 11.155847549438477,
+        "complex_impedance_mae_ohm": 10.428865432739258
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3621.324522972107
+    },
+    {
+      "epoch": 115,
+      "train_huber_loss": 0.0008853595209075138,
+      "validation": {
+        "normalized_component_mae": 0.02907565049827099,
+        "resistance_mae_ohm": 6.002099990844727,
+        "reactance_mae_ohm": 7.313357830047607,
+        "resistance_rmse_ohm": 10.329193115234375,
+        "reactance_rmse_ohm": 11.10399055480957,
+        "complex_impedance_mae_ohm": 10.364931106567383
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3653.6664378643036
+    },
+    {
+      "epoch": 116,
+      "train_huber_loss": 0.0008923922214307822,
+      "validation": {
+        "normalized_component_mae": 0.028968513011932373,
+        "resistance_mae_ohm": 5.962851524353027,
+        "reactance_mae_ohm": 7.302642345428467,
+        "resistance_rmse_ohm": 10.305249214172363,
+        "reactance_rmse_ohm": 11.029212951660156,
+        "complex_impedance_mae_ohm": 10.34325122833252
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3685.790818452835
+    },
+    {
+      "epoch": 117,
+      "train_huber_loss": 0.0008918150670069735,
+      "validation": {
+        "normalized_component_mae": 0.02896600402891636,
+        "resistance_mae_ohm": 5.937056064605713,
+        "reactance_mae_ohm": 7.325960636138916,
+        "resistance_rmse_ohm": 10.309189796447754,
+        "reactance_rmse_ohm": 11.085114479064941,
+        "complex_impedance_mae_ohm": 10.356961250305176
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3717.8663222789764
+    },
+    {
+      "epoch": 118,
+      "train_huber_loss": 0.0009282269311370328,
+      "validation": {
+        "normalized_component_mae": 0.02901506796479225,
+        "resistance_mae_ohm": 6.005527019500732,
+        "reactance_mae_ohm": 7.283021450042725,
+        "resistance_rmse_ohm": 10.325091361999512,
+        "reactance_rmse_ohm": 11.078251838684082,
+        "complex_impedance_mae_ohm": 10.340880393981934
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3749.7501854896545
+    },
+    {
+      "epoch": 119,
+      "train_huber_loss": 0.0008682695224706549,
+      "validation": {
+        "normalized_component_mae": 0.02903265506029129,
+        "resistance_mae_ohm": 5.9630446434021,
+        "reactance_mae_ohm": 7.331140518188477,
+        "resistance_rmse_ohm": 10.277118682861328,
+        "reactance_rmse_ohm": 11.04793643951416,
+        "complex_impedance_mae_ohm": 10.360956192016602
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3782.1447660923004
+    },
+    {
+      "epoch": 120,
+      "train_huber_loss": 0.0008947200622060336,
+      "validation": {
+        "normalized_component_mae": 0.029002157971262932,
+        "resistance_mae_ohm": 5.947166442871094,
+        "reactance_mae_ohm": 7.332544326782227,
+        "resistance_rmse_ohm": 10.287519454956055,
+        "reactance_rmse_ohm": 11.031991004943848,
+        "complex_impedance_mae_ohm": 10.349666595458984
+      },
+      "learning_rate": 9.375e-06,
+      "elapsed_seconds": 3814.211349964142
+    }
+  ],
+  "runtime_seconds": 3820.5799417495728,
+  "physical_validation": "NOT_ESTABLISHED",
+  "note": "This tests agreement with held-out labels from the supplied solver dataset. It does not establish independent physical accuracy."
+}

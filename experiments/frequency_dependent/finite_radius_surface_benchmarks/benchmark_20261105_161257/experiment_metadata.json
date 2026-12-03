@@ -1,0 +1,56 @@
+{
+  "experiment": "independent_finite_radius_cylindrical_surface_interaction_benchmark",
+  "timestamp": "benchmark_20261105_161257",
+  "frequency_hz": 1000000000.0,
+  "geometry_mm": {
+    "vertical": 60.0,
+    "horizontal": 25.0,
+    "bend_angle_deg": 90.0
+  },
+  "wire_radius_mm": 1.0,
+  "meshes_mm": [
+    0.8333333333333334,
+    0.625,
+    0.5
+  ],
+  "axial_quadrature_orders": [
+    12,
+    20,
+    28
+  ],
+  "azimuthal_quadrature_orders": [
+    8,
+    12,
+    16
+  ],
+  "max_pairs_per_class_per_mesh": 6,
+  "pair_selection": "near-radius nonadjacent pairs, deterministic first six per class after distance sort",
+  "models": [
+    "centreline line-kernel",
+    "effective-radius line-kernel sqrt(R^2+a^2)",
+    "double circumferentially averaged finite cylindrical side-surface kernel"
+  ],
+  "surface_model_assumptions": [
+    "uniform azimuthal current around each cylindrical side surface",
+    "linear axial basis functions retained",
+    "no end-cap surface currents",
+    "no unknown circumferential current variation",
+    "PEC image and all non-selected matrix interactions remain unchanged in counterfactual systems"
+  ],
+  "important_scope": "reduced finite-radius surface-averaged kernel benchmark; not a full-wave cylindrical PEC EFIE solution or physical validation",
+  "source_sha256_before": {
+    "physics/thin_wire_mpiemom.py": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+    "geometry/bend_monopole.py": "13b1d021c6edc7895568ca8df661af7dbb11103e9a1d54f81c1874cbf8081afe"
+  },
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "source_sha256_after": {
+    "physics/thin_wire_mpiemom.py": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+    "geometry/bend_monopole.py": "13b1d021c6edc7895568ca8df661af7dbb11103e9a1d54f81c1874cbf8081afe"
+  },
+  "solver_and_geometry_unchanged": true,
+  "pair_records": 81,
+  "entry_records": 324,
+  "system_records": 6,
+  "all_source_files_unchanged": true
+}

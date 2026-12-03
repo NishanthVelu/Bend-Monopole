@@ -1,0 +1,224 @@
+{
+  "title": "Fixed-geometry thin-wire solver numerical convergence audit",
+  "scope": "Four requested cases only; numerical convergence is not physical validation.",
+  "physical_settings": {
+    "vertical_length_mm": 65.0,
+    "horizontal_length_mm": 20.0,
+    "frequency_hz": 1000000000.0,
+    "wire_radius_mm": 1.0,
+    "bend_angle_deg": 90.0,
+    "voltage_V": {
+      "real": 1.0,
+      "imag": 0.0
+    },
+    "include_pec_image": true
+  },
+  "cases": [
+    {
+      "case_id": 1,
+      "segment_length_mm": 2.5,
+      "quadrature_order": 32,
+      "physical_settings": {
+        "vertical_length_mm": 65.0,
+        "horizontal_length_mm": 20.0,
+        "frequency_hz": 1000000000.0,
+        "wire_radius_mm": 1.0,
+        "bend_angle_deg": 90.0,
+        "voltage_V": {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        "include_pec_image": true
+      },
+      "n_elements": 34,
+      "n_nodes": 35,
+      "matrix_dimensions": [
+        34,
+        34
+      ],
+      "status": "completed",
+      "input_resistance_ohm": 72.64638168959691,
+      "input_reactance_ohm": 57.12486135830678,
+      "input_impedance_magnitude_ohm": 92.41615961397862,
+      "feed_current_real_A": 0.008505858498199091,
+      "feed_current_imag_A": -0.00668850913345048,
+      "feed_current_magnitude_A": 0.010820618430553597,
+      "feed_current_phase_deg": -38.179437722619774,
+      "condition_number": 358.1991673350122,
+      "linear_system_relative_residual": 1.2160745535026879e-14,
+      "runtime_seconds": 0.8305261000059545,
+      "finite": true,
+      "warnings": [],
+      "quality_checks": {
+        "finite": true,
+        "condition_number_le_1e8": true,
+        "relative_residual_le_1e-9": true
+      },
+      "comparison_to_baseline": {
+        "complex_impedance_absolute_difference_ohm": 0.0,
+        "complex_impedance_relative_difference": 0.0,
+        "current_profile_relative_L2_on_common_arclength_grid": 0.0,
+        "current_profile_max_absolute_difference_A": 0.0
+      }
+    },
+    {
+      "case_id": 2,
+      "segment_length_mm": 1.25,
+      "quadrature_order": 32,
+      "physical_settings": {
+        "vertical_length_mm": 65.0,
+        "horizontal_length_mm": 20.0,
+        "frequency_hz": 1000000000.0,
+        "wire_radius_mm": 1.0,
+        "bend_angle_deg": 90.0,
+        "voltage_V": {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        "include_pec_image": true
+      },
+      "n_elements": 68,
+      "n_nodes": 69,
+      "matrix_dimensions": [
+        68,
+        68
+      ],
+      "status": "completed",
+      "input_resistance_ohm": 52.48852116598379,
+      "input_reactance_ohm": 60.42107677277619,
+      "input_impedance_magnitude_ohm": 80.03593800645834,
+      "feed_current_real_A": 0.008193967906827368,
+      "feed_current_imag_A": -0.009432316875654944,
+      "feed_current_magnitude_A": 0.01249438720789787,
+      "feed_current_phase_deg": -49.01875822069924,
+      "condition_number": 520.8003367039224,
+      "linear_system_relative_residual": 1.7826773355362124e-14,
+      "runtime_seconds": 2.558587599894963,
+      "finite": true,
+      "warnings": [],
+      "quality_checks": {
+        "finite": true,
+        "condition_number_le_1e8": true,
+        "relative_residual_le_1e-9": true
+      },
+      "comparison_to_baseline": {
+        "complex_impedance_absolute_difference_ohm": 20.42558143476033,
+        "complex_impedance_relative_difference": 0.221017422927741,
+        "current_profile_relative_L2_on_common_arclength_grid": 0.02979706684605796,
+        "current_profile_max_absolute_difference_A": 0.0027614772617509204
+      }
+    },
+    {
+      "case_id": 3,
+      "segment_length_mm": 2.5,
+      "quadrature_order": 16,
+      "physical_settings": {
+        "vertical_length_mm": 65.0,
+        "horizontal_length_mm": 20.0,
+        "frequency_hz": 1000000000.0,
+        "wire_radius_mm": 1.0,
+        "bend_angle_deg": 90.0,
+        "voltage_V": {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        "include_pec_image": true
+      },
+      "n_elements": 34,
+      "n_nodes": 35,
+      "matrix_dimensions": [
+        34,
+        34
+      ],
+      "status": "completed",
+      "input_resistance_ohm": 72.54488439518595,
+      "input_reactance_ohm": 57.14784040912516,
+      "input_impedance_magnitude_ohm": 92.35061404959758,
+      "feed_current_real_A": 0.008506036031473995,
+      "feed_current_imag_A": -0.006700701141005632,
+      "feed_current_magnitude_A": 0.01082829833121567,
+      "feed_current_phase_deg": -38.22956825205722,
+      "condition_number": 358.21264587965413,
+      "linear_system_relative_residual": 1.2391587453545456e-14,
+      "runtime_seconds": 0.33245139999780804,
+      "finite": true,
+      "warnings": [],
+      "quality_checks": {
+        "finite": true,
+        "condition_number_le_1e8": true,
+        "relative_residual_le_1e-9": true
+      },
+      "comparison_to_baseline": {
+        "complex_impedance_absolute_difference_ohm": 0.10406602495175368,
+        "complex_impedance_relative_difference": 0.0011260587475873964,
+        "current_profile_relative_L2_on_common_arclength_grid": 0.00012051105361621487,
+        "current_profile_max_absolute_difference_A": 1.2193300057350508e-05
+      }
+    },
+    {
+      "case_id": 4,
+      "segment_length_mm": 2.5,
+      "quadrature_order": 64,
+      "physical_settings": {
+        "vertical_length_mm": 65.0,
+        "horizontal_length_mm": 20.0,
+        "frequency_hz": 1000000000.0,
+        "wire_radius_mm": 1.0,
+        "bend_angle_deg": 90.0,
+        "voltage_V": {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        "include_pec_image": true
+      },
+      "n_elements": 34,
+      "n_nodes": 35,
+      "matrix_dimensions": [
+        34,
+        34
+      ],
+      "status": "completed",
+      "input_resistance_ohm": 72.67284661344868,
+      "input_reactance_ohm": 57.11883047974842,
+      "input_impedance_magnitude_ohm": 92.43323769227213,
+      "feed_current_real_A": 0.008505813204293253,
+      "feed_current_imag_A": -0.006685331938250003,
+      "feed_current_magnitude_A": 0.010818619199829292,
+      "feed_current_phase_deg": -38.16635901534061,
+      "condition_number": 358.1956804356249,
+      "linear_system_relative_residual": 1.2221313955075155e-14,
+      "runtime_seconds": 1.7943453000625595,
+      "finite": true,
+      "warnings": [],
+      "quality_checks": {
+        "finite": true,
+        "condition_number_le_1e8": true,
+        "relative_residual_le_1e-9": true
+      },
+      "comparison_to_baseline": {
+        "complex_impedance_absolute_difference_ohm": 0.02714339128896823,
+        "complex_impedance_relative_difference": 0.0002937082800491376,
+        "current_profile_relative_L2_on_common_arclength_grid": 3.1387236765308066e-05,
+        "current_profile_max_absolute_difference_A": 3.1775180376895354e-06
+      }
+    }
+  ],
+  "current_profile_comparison": {
+    "method": "Reconstruct nodal complex current, parameterize along conductor arclength from feed to open end, linearly interpolate real and imaginary parts to a shared 1001-point arclength grid, compare each result with case 1 using relative L2 and maximum absolute difference.",
+    "raw_different-mesh_arrays_compared": false
+  },
+  "source_sha256_before": {
+    "data\\generate_dataset.py": "4e7867ae49f4be6b4ea72bb3e2d3190e99ee56b791a4933ba92347337120aef2",
+    "physics\\thin_wire_mpiemom.py": "51f37ba014b16159c3204b0577e9de951a8fcb9d9e3dff199b0a3c8d68be79da"
+  },
+  "source_sha256_after": {
+    "data\\generate_dataset.py": "4e7867ae49f4be6b4ea72bb3e2d3190e99ee56b791a4933ba92347337120aef2",
+    "physics\\thin_wire_mpiemom.py": "51f37ba014b16159c3204b0577e9de951a8fcb9d9e3dff199b0a3c8d68be79da"
+  },
+  "source_hashes_unchanged": true,
+  "quality_gate_reference": {
+    "condition_number_max": 100000000.0,
+    "relative_linear_residual_max": 1e-09,
+    "note": "Adopted from existing dataset-generator defaults for reporting; these are numerical gates, not physical validity criteria."
+  }
+}

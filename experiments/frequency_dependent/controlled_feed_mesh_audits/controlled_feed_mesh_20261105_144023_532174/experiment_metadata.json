@@ -1,0 +1,84 @@
+{
+  "experiment": "controlled_feed_mesh_refinement_transition_audit",
+  "timestamp": "20261105_144023_532174",
+  "solver_version": "adjacent-near-singular-pec-vector-v2",
+  "solver_sha256_before": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_sha256_after": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_unchanged": true,
+  "frequency_hz": 1000000000.0,
+  "vertical_length_mm": 60.0,
+  "horizontal_length_mm": 25.0,
+  "bend_angle_deg": 90.0,
+  "wire_radius_mm": 1.0,
+  "quadrature_order": 32,
+  "include_pec_image": true,
+  "image_scalar_sign": -1.0,
+  "feed_model": "uniform_fixed_5mm",
+  "feed_support_mm": 5.0,
+  "transition_length_mm": 5.0,
+  "coarse_target_step_mm": 2.5,
+  "case_definitions": [
+    {
+      "name": "uniform_2p5mm_control",
+      "kind": "uniform",
+      "step_mm": 2.5
+    },
+    {
+      "name": "uniform_1p25mm_reference",
+      "kind": "uniform",
+      "step_mm": 1.25
+    },
+    {
+      "name": "A_feed_1p25_abrupt",
+      "kind": "feed_abrupt",
+      "feed_step_mm": 1.25
+    },
+    {
+      "name": "B_feed_0p833_graded",
+      "kind": "feed_graded",
+      "feed_step_mm": 0.8333333333333334
+    },
+    {
+      "name": "C_feed_0p625_graded",
+      "kind": "feed_graded",
+      "feed_step_mm": 0.625
+    },
+    {
+      "name": "D_feed_0p625_abrupt",
+      "kind": "feed_abrupt",
+      "feed_step_mm": 0.625
+    },
+    {
+      "name": "E_feed_0p5_graded",
+      "kind": "feed_graded",
+      "feed_step_mm": 0.5
+    }
+  ],
+  "reference_note": "Uniform 1.25 mm is a numerical comparison reference, not validated ground truth.",
+  "feed_port_note": "Synthetic fixed-support work-conjugate port; not a coaxial feed model.",
+  "region_definitions_arclength_mm": {
+    "feed_0_5mm": [
+      0.0,
+      5.0
+    ],
+    "vertical_5_55mm": [
+      5.0,
+      55.0
+    ],
+    "bend_55_65mm": [
+      55.0,
+      65.0
+    ],
+    "horizontal_65_85mm": [
+      65.0,
+      85.0
+    ]
+  },
+  "limitations": [
+    "Thin-wire equivalent-radius model, not finite-width strip EFIE.",
+    "PEC image formulation is not independently physically validated.",
+    "A small linear residual is not evidence of physical correctness.",
+    "Mesh grading is a discretization sensitivity test, not a proven accuracy improvement.",
+    "The uniform 1.25 mm comparison mesh is not independently validated ground truth."
+  ]
+}

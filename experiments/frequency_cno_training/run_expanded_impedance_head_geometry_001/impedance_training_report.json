@@ -1,0 +1,48 @@
+{
+  "status": "EXPERIMENTAL_HELD_OUT_SOLVER_LABEL_AGREEMENT_ONLY_NOT_PHYSICAL_VALIDATION",
+  "architecture": "geometry_conditioned_spatial_impedance_head",
+  "feature_definition": "4x4 conductor-aware spatial bins + global masked mean + masked max + standardized [vertical_mm,horizontal_mm,log10_frequency_hz]",
+  "validation_samples": 459,
+  "validation_vertical_lengths_mm": [
+    40.0,
+    50.0,
+    60.0,
+    70.0,
+    80.0,
+    90.0,
+    100.0,
+    110.0,
+    120.0
+  ],
+  "training_samples": 1632,
+  "excluded_by_quality_gate": 0,
+  "best_epoch": 50,
+  "best_validation_normalized_mse": 0.0027713708113878965,
+  "impedance_metrics": {
+    "resistance": {
+      "mae_ohm": 3.5406753724543147,
+      "rmse_ohm": 9.385323984225419,
+      "mape_percent": 3.332566092919556,
+      "max_absolute_error_ohm": 82.92828117985323
+    },
+    "reactance": {
+      "mae_ohm": 3.0259400832466574,
+      "rmse_ohm": 8.983973039092978,
+      "mape_percent": 2.748993964773,
+      "max_absolute_error_ohm": 80.88057082242727
+    }
+  },
+  "dataset_sha256": "33bba07482e37b28f5be3c1e0f3500ebb1a3cd9152174878b1f476a3791ce21a",
+  "metadata_sha256": "43f2192c3a79825f4808d7434daf1d6ea220cc7be4dd2e45948b9584c5766421",
+  "base_checkpoint_sha256": "9442a39e571954211b9fd38d86a753627417e06a4bdb0704f71fb8c83311f964",
+  "base_current_checkpoint": "C:\\Users\\NIB8KOR\\WorkSpace\\PDE\\Bend_Monopole_PDE\\experiments\\frequency_cno_training\\run_expanded_001\\frequency_cno_best.pt",
+  "backbone_frozen": true,
+  "physical_validation": "NOT_ESTABLISHED",
+  "notes": [
+    "This is a new candidate head; it does not overwrite the original impedance head.",
+    "Validation holds out complete vertical-length/frequency groups.",
+    "Geometry normalization and impedance scaling use training groups only.",
+    "Targets are experimental EFIE/MoM solver labels, not measured antenna impedances.",
+    "The app must implement the same feature extraction and head architecture before this checkpoint can be deployed."
+  ]
+}

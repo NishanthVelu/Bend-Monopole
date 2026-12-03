@@ -1,0 +1,46 @@
+{
+  "solver_sha256_before": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_sha256_after": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_unchanged": true,
+  "expected_solver_sha256": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "source_verified_green_helper_is_unregularized": true,
+  "source_verified_assembler_calls_green_helper": true,
+  "note": "The helper name green_regularized is historical; its verified implementation is the ordinary exp(-j*k*r)/(4*pi*r) centreline Green function. The assembler applies finite-radius R_kernel only in self/adjacent branches.",
+  "scalar_potential_integral": "sum(W*G) * dphi_m * dphi_n",
+  "geometries_mm": [
+    [
+      60.0,
+      15.0
+    ],
+    [
+      60.0,
+      30.0
+    ]
+  ],
+  "mesh_sizes_mm": [
+    0.625,
+    1.25
+  ],
+  "composite_panels": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "gauss_order_per_panel": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "production_q_for_pair_comparison": 64,
+  "max_pairs_per_case": 12,
+  "selected_pair_count": 48,
+  "convergence_rows": 288,
+  "kernel": "G=exp(-j*k*R)/(4*pi*R), unregularized centreline",
+  "scope": "independent composite quadrature convergence for selected direct nonadjacent pairs; no physical validation"
+}

@@ -1,0 +1,665 @@
+[
+  {
+    "index": 28,
+    "V_mm": 65.0,
+    "H_mm": 12.5,
+    "regions": {
+      "vertical_arm": {
+        "node_count": 27,
+        "reference_norm_A": 0.43691162053000643,
+        "prediction_norm_A": 0.34531723822707444,
+        "norm_ratio": 0.7903594731771585,
+        "mean_abs_phase_error_deg": 34.37240970179007
+      },
+      "horizontal_arm": {
+        "node_count": 5,
+        "reference_norm_A": 0.0434307202710571,
+        "prediction_norm_A": 0.027810142456388885,
+        "norm_ratio": 0.6403334387001174,
+        "mean_abs_phase_error_deg": 29.430876660528238
+      },
+      "all_non_endpoint_nodes": {
+        "node_count": 31,
+        "reference_norm_A": 0.4390649059278356,
+        "prediction_norm_A": 0.34624140817982185,
+        "norm_ratio": 0.7885882098641923,
+        "mean_abs_phase_error_deg": 33.734792535175636
+      }
+    },
+    "special_nodes": {
+      "feed": {
+        "reference_A": [
+          0.06404805668596625,
+          -0.07678156897825913
+        ],
+        "prediction_A": [
+          0.07098357485728837,
+          -0.023256129481747538
+        ]
+      },
+      "bend": {
+        "reference_A": [
+          0.018922675431439485,
+          -0.029323686668659376
+        ],
+        "prediction_A": [
+          0.021334969779074044,
+          -0.006987784170811805
+        ]
+      },
+      "open_endpoint_prediction_abs_A": 0.011588196661806858
+    }
+  },
+  {
+    "index": 37,
+    "V_mm": 70.0,
+    "H_mm": 12.5,
+    "regions": {
+      "vertical_arm": {
+        "node_count": 29,
+        "reference_norm_A": 0.12216582669477931,
+        "prediction_norm_A": 0.10750468848458088,
+        "norm_ratio": 0.8799898579917278,
+        "mean_abs_phase_error_deg": 8.142733008081693
+      },
+      "horizontal_arm": {
+        "node_count": 5,
+        "reference_norm_A": 0.011582680179267663,
+        "prediction_norm_A": 0.010366736071843925,
+        "norm_ratio": 0.8950204884703448,
+        "mean_abs_phase_error_deg": 7.923736317745942
+      },
+      "all_non_endpoint_nodes": {
+        "node_count": 33,
+        "reference_norm_A": 0.12271368176431695,
+        "prediction_norm_A": 0.10798242577908163,
+        "norm_ratio": 0.8799542498160223,
+        "mean_abs_phase_error_deg": 8.116187954707664
+      }
+    },
+    "special_nodes": {
+      "feed": {
+        "reference_A": [
+          0.01041622556958604,
+          -0.0234694799090469
+        ],
+        "prediction_A": [
+          0.00995684194535096,
+          -0.01763810365858226
+        ]
+      },
+      "bend": {
+        "reference_A": [
+          0.0024780457508166453,
+          -0.0089716086391942
+        ],
+        "prediction_A": [
+          0.0033576109271726056,
+          -0.007092363798825078
+        ]
+      },
+      "open_endpoint_prediction_abs_A": 0.002126731251279979
+    }
+  },
+  {
+    "index": 18,
+    "V_mm": 60.0,
+    "H_mm": 10.0,
+    "regions": {
+      "vertical_arm": {
+        "node_count": 25,
+        "reference_norm_A": 0.13012980385302,
+        "prediction_norm_A": 0.13239649535602882,
+        "norm_ratio": 1.0174186960703409,
+        "mean_abs_phase_error_deg": 13.391922699680446
+      },
+      "horizontal_arm": {
+        "node_count": 4,
+        "reference_norm_A": 0.010262910981145186,
+        "prediction_norm_A": 0.023873491816493782,
+        "norm_ratio": 2.326191064148728,
+        "mean_abs_phase_error_deg": 31.80794820649255
+      },
+      "all_non_endpoint_nodes": {
+        "node_count": 28,
+        "reference_norm_A": 0.13053387756683077,
+        "prediction_norm_A": 0.13411160367658861,
+        "norm_ratio": 1.0274084105708583,
+        "mean_abs_phase_error_deg": 15.365068289696028
+      }
+    },
+    "special_nodes": {
+      "feed": {
+        "reference_A": [
+          -0.003534923679022769,
+          0.033174828046218116
+        ],
+        "prediction_A": [
+          -0.0032535980978800607,
+          0.029700430589497992
+        ]
+      },
+      "bend": {
+        "reference_A": [
+          -8.922794066703858e-05,
+          0.009482491808011279
+        ],
+        "prediction_A": [
+          0.01151493438522111,
+          0.01313349502335135
+        ]
+      },
+      "open_endpoint_prediction_abs_A": 0.01062324589590097
+    }
+  },
+  {
+    "index": 24,
+    "V_mm": 60.0,
+    "H_mm": 25.0,
+    "regions": {
+      "vertical_arm": {
+        "node_count": 25,
+        "reference_norm_A": 0.11388345643496653,
+        "prediction_norm_A": 0.08650369935142929,
+        "norm_ratio": 0.7595809089341038,
+        "mean_abs_phase_error_deg": 8.191113816743563
+      },
+      "horizontal_arm": {
+        "node_count": 10,
+        "reference_norm_A": 0.027801345246522325,
+        "prediction_norm_A": 0.026239377998376685,
+        "norm_ratio": 0.9438168464764838,
+        "mean_abs_phase_error_deg": 4.049188171451024
+      },
+      "all_non_endpoint_nodes": {
+        "node_count": 34,
+        "reference_norm_A": 0.11722779724575247,
+        "prediction_norm_A": 0.09033558417157067,
+        "norm_ratio": 0.7705986659648151,
+        "mean_abs_phase_error_deg": 7.094721734166127
+      }
+    },
+    "special_nodes": {
+      "feed": {
+        "reference_A": [
+          0.006893429545382268,
+          -0.02285965694119034
+        ],
+        "prediction_A": [
+          0.008298514280720449,
+          -0.015187485267610702
+        ]
+      },
+      "bend": {
+        "reference_A": [
+          0.0025720458082145355,
+          -0.0145912268234005
+        ],
+        "prediction_A": [
+          0.0020396171740283183,
+          -0.010986624531508931
+        ]
+      },
+      "open_endpoint_prediction_abs_A": 0.0032980587631564074
+    }
+  },
+  {
+    "index": 7,
+    "V_mm": 50.0,
+    "H_mm": 27.5,
+    "regions": {
+      "vertical_arm": {
+        "node_count": 21,
+        "reference_norm_A": 0.9767696876318143,
+        "prediction_norm_A": 0.1442472961347116,
+        "norm_ratio": 0.14767789987877317,
+        "mean_abs_phase_error_deg": 103.09065728790289
+      },
+      "horizontal_arm": {
+        "node_count": 11,
+        "reference_norm_A": 0.2943557406554178,
+        "prediction_norm_A": 0.038634064681111135,
+        "norm_ratio": 0.13124957099558457,
+        "mean_abs_phase_error_deg": 124.92689055467345
+      },
+      "all_non_endpoint_nodes": {
+        "node_count": 31,
+        "reference_norm_A": 1.0201589703243077,
+        "prediction_norm_A": 0.14880670711684654,
+        "norm_ratio": 0.14586619482406846,
+        "mean_abs_phase_error_deg": 110.13460350299015
+      }
+    },
+    "special_nodes": {
+      "feed": {
+        "reference_A": [
+          -0.11780779123335018,
+          0.20431651079932847
+        ],
+        "prediction_A": [
+          -0.00023751240967190973,
+          0.006807294130426121
+        ]
+      },
+      "bend": {
+        "reference_A": [
+          -0.06376967038242545,
+          0.13388098116215227
+        ],
+        "prediction_A": [
+          0.015828376587200436,
+          0.004611633196967091
+        ]
+      },
+      "open_endpoint_prediction_abs_A": 0.01250749027585118
+    }
+  },
+  {
+    "index": 17,
+    "V_mm": 55.0,
+    "H_mm": 30.0,
+    "regions": {
+      "vertical_arm": {
+        "node_count": 23,
+        "reference_norm_A": 0.12473736688757144,
+        "prediction_norm_A": 0.10541833097050966,
+        "norm_ratio": 0.8451223045739418,
+        "mean_abs_phase_error_deg": 13.78694182919412
+      },
+      "horizontal_arm": {
+        "node_count": 12,
+        "reference_norm_A": 0.03944155491945091,
+        "prediction_norm_A": 0.038856755453197916,
+        "norm_ratio": 0.985173011879291,
+        "mean_abs_phase_error_deg": 11.118111969640692
+      },
+      "all_non_endpoint_nodes": {
+        "node_count": 34,
+        "reference_norm_A": 0.1308244891161768,
+        "prediction_norm_A": 0.11226071176209905,
+        "norm_ratio": 0.858101663690867,
+        "mean_abs_phase_error_deg": 12.923496874632715
+      }
+    },
+    "special_nodes": {
+      "feed": {
+        "reference_A": [
+          0.006003790534528461,
+          -0.026075725086188495
+        ],
+        "prediction_A": [
+          0.006876234140546325,
+          -0.019165716227607228
+        ]
+      },
+      "bend": {
+        "reference_A": [
+          0.0023137427526019366,
+          -0.01873397212782723
+        ],
+        "prediction_A": [
+          0.003328624861927871,
+          -0.014987478950637564
+        ]
+      },
+      "open_endpoint_prediction_abs_A": 0.004517138875932234
+    }
+  },
+  {
+    "index": 27,
+    "V_mm": 65.0,
+    "H_mm": 10.0,
+    "regions": {
+      "vertical_arm": {
+        "node_count": 27,
+        "reference_norm_A": 0.815690377907933,
+        "prediction_norm_A": 0.35243279019961393,
+        "norm_ratio": 0.43206687211822553,
+        "mean_abs_phase_error_deg": 36.97420334649942
+      },
+      "horizontal_arm": {
+        "node_count": 4,
+        "reference_norm_A": 0.06073314148283572,
+        "prediction_norm_A": 0.04742445574416139,
+        "norm_ratio": 0.7808661726738505,
+        "mean_abs_phase_error_deg": 42.19190416723194
+      },
+      "all_non_endpoint_nodes": {
+        "node_count": 30,
+        "reference_norm_A": 0.8179482300769166,
+        "prediction_norm_A": 0.3549186906895628,
+        "norm_ratio": 0.43391339162893916,
+        "mean_abs_phase_error_deg": 37.495973428572675
+      }
+    },
+    "special_nodes": {
+      "feed": {
+        "reference_A": [
+          0.13710963571619944,
+          0.13610569979948753
+        ],
+        "prediction_A": [
+          0.05286820266939709,
+          0.003754980116434876
+        ]
+      },
+      "bend": {
+        "reference_A": [
+          0.04422352105268413,
+          0.03455012106954599
+        ],
+        "prediction_A": [
+          0.03052033994649128,
+          -0.003704303903769963
+        ]
+      },
+      "open_endpoint_prediction_abs_A": 0.022151153688273632
+    }
+  },
+  {
+    "index": 52,
+    "V_mm": 75.0,
+    "H_mm": 27.5,
+    "regions": {
+      "vertical_arm": {
+        "node_count": 31,
+        "reference_norm_A": 0.03895096863940392,
+        "prediction_norm_A": 0.0394837852366967,
+        "norm_ratio": 1.0136791616718297,
+        "mean_abs_phase_error_deg": 14.139822607863094
+      },
+      "horizontal_arm": {
+        "node_count": 11,
+        "reference_norm_A": 0.009639591500889905,
+        "prediction_norm_A": 0.01064468815533961,
+        "norm_ratio": 1.1042675568105678,
+        "mean_abs_phase_error_deg": 14.089380706962965
+      },
+      "all_non_endpoint_nodes": {
+        "node_count": 41,
+        "reference_norm_A": 0.04012604742871961,
+        "prediction_norm_A": 0.040693672630284304,
+        "norm_ratio": 1.0141460531983129,
+        "mean_abs_phase_error_deg": 14.127519705204522
+      }
+    },
+    "special_nodes": {
+      "feed": {
+        "reference_A": [
+          0.0022667340262190697,
+          -0.0052852993010919615
+        ],
+        "prediction_A": [
+          -0.0008235753472993654,
+          -0.005437429421226709
+        ]
+      },
+      "bend": {
+        "reference_A": [
+          0.0008503821346968317,
+          -0.0047838946485121445
+        ],
+        "prediction_A": [
+          0.0021652599713873236,
+          -0.004629232977194647
+        ]
+      },
+      "open_endpoint_prediction_abs_A": 0.0040377828571216716
+    }
+  },
+  {
+    "index": 62,
+    "V_mm": 80.0,
+    "H_mm": 30.0,
+    "regions": {
+      "vertical_arm": {
+        "node_count": 33,
+        "reference_norm_A": 0.03185855709609247,
+        "prediction_norm_A": 0.04013768112031308,
+        "norm_ratio": 1.2598712803988246,
+        "mean_abs_phase_error_deg": 19.037690192822136
+      },
+      "horizontal_arm": {
+        "node_count": 12,
+        "reference_norm_A": 0.008606406261427158,
+        "prediction_norm_A": 0.01440065796714633,
+        "norm_ratio": 1.6732486858874287,
+        "mean_abs_phase_error_deg": 40.59810837123042
+      },
+      "all_non_endpoint_nodes": {
+        "node_count": 44,
+        "reference_norm_A": 0.03300057407048727,
+        "prediction_norm_A": 0.041985739428846036,
+        "norm_ratio": 1.2722730016504256,
+        "mean_abs_phase_error_deg": 24.427794737424207
+      }
+    },
+    "special_nodes": {
+      "feed": {
+        "reference_A": [
+          0.0017809644400402502,
+          -0.003483417949695585
+        ],
+        "prediction_A": [
+          -0.003141459581627364,
+          -0.00495802180365727
+        ]
+      },
+      "bend": {
+        "reference_A": [
+          0.0007156915169153177,
+          -0.004058203723996683
+        ],
+        "prediction_A": [
+          0.001989563690941815,
+          -0.00414015834450397
+        ]
+      },
+      "open_endpoint_prediction_abs_A": 0.007457216653397924
+    }
+  },
+  {
+    "index": 40,
+    "V_mm": 70.0,
+    "H_mm": 20.0,
+    "regions": {
+      "vertical_arm": {
+        "node_count": 29,
+        "reference_norm_A": 0.06674208613591569,
+        "prediction_norm_A": 0.05762540620377269,
+        "norm_ratio": 0.8634043306111604,
+        "mean_abs_phase_error_deg": 4.3491754901964175
+      },
+      "horizontal_arm": {
+        "node_count": 8,
+        "reference_norm_A": 0.011463852151839024,
+        "prediction_norm_A": 0.01227225780156531,
+        "norm_ratio": 1.070517801435236,
+        "mean_abs_phase_error_deg": 10.087434013578704
+      },
+      "all_non_endpoint_nodes": {
+        "node_count": 36,
+        "reference_norm_A": 0.06771946520708216,
+        "prediction_norm_A": 0.0588645099640399,
+        "norm_ratio": 0.8692406206108638,
+        "mean_abs_phase_error_deg": 5.4649479808540855
+      }
+    },
+    "special_nodes": {
+      "feed": {
+        "reference_A": [
+          0.0044410808758812105,
+          -0.011696229721202737
+        ],
+        "prediction_A": [
+          0.0024463497294512143,
+          -0.009532878042668908
+        ]
+      },
+      "bend": {
+        "reference_A": [
+          0.0013690887302061383,
+          -0.006824489487453795
+        ],
+        "prediction_A": [
+          0.0016683905594592691,
+          -0.006960275143773471
+        ]
+      },
+      "open_endpoint_prediction_abs_A": 0.002503041827723304
+    }
+  },
+  {
+    "index": 51,
+    "V_mm": 75.0,
+    "H_mm": 25.0,
+    "regions": {
+      "vertical_arm": {
+        "node_count": 31,
+        "reference_norm_A": 0.04205763182118824,
+        "prediction_norm_A": 0.04100594403185436,
+        "norm_ratio": 0.9749941272536403,
+        "mean_abs_phase_error_deg": 12.667805737090116
+      },
+      "horizontal_arm": {
+        "node_count": 10,
+        "reference_norm_A": 0.009238175904848234,
+        "prediction_norm_A": 0.009561237422819684,
+        "norm_ratio": 1.0349702713283373,
+        "mean_abs_phase_error_deg": 11.689356476319793
+      },
+      "all_non_endpoint_nodes": {
+        "node_count": 40,
+        "reference_norm_A": 0.04306028667409849,
+        "prediction_norm_A": 0.04202732799861226,
+        "norm_ratio": 0.9760113377018558,
+        "mean_abs_phase_error_deg": 12.447654653416794
+      }
+    },
+    "special_nodes": {
+      "feed": {
+        "reference_A": [
+          0.0025282521857701076,
+          -0.006003667974376026
+        ],
+        "prediction_A": [
+          -0.0004032763351832627,
+          -0.00586702355920579
+        ]
+      },
+      "bend": {
+        "reference_A": [
+          0.0008822343712651341,
+          -0.004844513393970886
+        ],
+        "prediction_A": [
+          0.0021074853257129697,
+          -0.004792260411405349
+        ]
+      },
+      "open_endpoint_prediction_abs_A": 0.0025706824572790917
+    }
+  },
+  {
+    "index": 5,
+    "V_mm": 50.0,
+    "H_mm": 22.5,
+    "regions": {
+      "vertical_arm": {
+        "node_count": 21,
+        "reference_norm_A": 0.14388268546561062,
+        "prediction_norm_A": 0.14328693095296277,
+        "norm_ratio": 0.9958594426374517,
+        "mean_abs_phase_error_deg": 12.02492435603834
+      },
+      "horizontal_arm": {
+        "node_count": 9,
+        "reference_norm_A": 0.03454158254939639,
+        "prediction_norm_A": 0.03601312391616853,
+        "norm_ratio": 1.0426020251002615,
+        "mean_abs_phase_error_deg": 25.624804154248917
+      },
+      "all_non_endpoint_nodes": {
+        "node_count": 29,
+        "reference_norm_A": 0.14797076772732037,
+        "prediction_norm_A": 0.14730292130735895,
+        "norm_ratio": 0.995486632730107,
+        "mean_abs_phase_error_deg": 15.77661533485505
+      }
+    },
+    "special_nodes": {
+      "feed": {
+        "reference_A": [
+          -0.007942926116992257,
+          0.0360045233909064
+        ],
+        "prediction_A": [
+          -0.00907483132748388,
+          0.036057066840668985
+        ]
+      },
+      "bend": {
+        "reference_A": [
+          -0.0028233563838692155,
+          0.019367195359069896
+        ],
+        "prediction_A": [
+          0.007626813021159825,
+          0.0209657197681562
+        ]
+      },
+      "open_endpoint_prediction_abs_A": 0.011399081122548381
+    }
+  },
+  {
+    "index": 60,
+    "V_mm": 80.0,
+    "H_mm": 25.0,
+    "regions": {
+      "vertical_arm": {
+        "node_count": 33,
+        "reference_norm_A": 0.03581236925913816,
+        "prediction_norm_A": 0.03948526315933453,
+        "norm_ratio": 1.1025593663915203,
+        "mean_abs_phase_error_deg": 14.934382894326326
+      },
+      "horizontal_arm": {
+        "node_count": 10,
+        "reference_norm_A": 0.007672200700428466,
+        "prediction_norm_A": 0.013345576332494067,
+        "norm_ratio": 1.739471743974159,
+        "mean_abs_phase_error_deg": 41.83455736984801
+      },
+      "all_non_endpoint_nodes": {
+        "node_count": 42,
+        "reference_norm_A": 0.03662497038279374,
+        "prediction_norm_A": 0.041302205018068604,
+        "norm_ratio": 1.1277061683979466,
+        "mean_abs_phase_error_deg": 20.698705996223833
+      }
+    },
+    "special_nodes": {
+      "feed": {
+        "reference_A": [
+          0.0021248138861156827,
+          -0.004434130787644542
+        ],
+        "prediction_A": [
+          -0.0016714053390441304,
+          -0.0054125588956833335
+        ]
+      },
+      "bend": {
+        "reference_A": [
+          0.0007323445907811698,
+          -0.004023434969598501
+        ],
+        "prediction_A": [
+          0.002119076449445135,
+          -0.004133473760212761
+        ]
+      },
+      "open_endpoint_prediction_abs_A": 0.005596273318357097
+    }
+  }
+]

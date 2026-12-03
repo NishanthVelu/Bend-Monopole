@@ -1,0 +1,27 @@
+{
+  "solver_sha256_before": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_sha256_after": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_unchanged": true,
+  "frequency_hz": 1249000000.0,
+  "orders": [
+    32,
+    64,
+    128
+  ],
+  "meshes_mm": [
+    0.625,
+    1.25
+  ],
+  "geometries_mm": [
+    [
+      60.0,
+      15.0
+    ],
+    [
+      60.0,
+      30.0
+    ]
+  ],
+  "pair_blocks": 72,
+  "scope": "independent local block integral evaluation using production quadrature point generators; direct finite-radius and PEC image centerline kernels; not independent physical-model validation"
+}

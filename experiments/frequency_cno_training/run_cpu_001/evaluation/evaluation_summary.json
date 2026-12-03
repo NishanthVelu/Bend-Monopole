@@ -1,0 +1,22 @@
+{
+  "status": "HELD_OUT_SOLVER_LABEL_AGREEMENT_ONLY_NOT_PHYSICAL_VALIDATION",
+  "validation_samples": 112,
+  "validation_vertical_lengths_mm": [
+    60.0,
+    65.0,
+    70.0,
+    75.0,
+    80.0,
+    85.0,
+    90.0
+  ],
+  "complex_current_relative_l2_mean": 0.004572875926636958,
+  "complex_current_relative_l2_median": 0.0038713717367500067,
+  "complex_current_relative_l2_p95": 0.0078111998504027625,
+  "complex_current_relative_l2_max": 0.014860663563013077,
+  "complex_current_relative_l2_pooled": 0.004502754785728685,
+  "current_magnitude_mae_A_pooled": 4.489785715122707e-05,
+  "current_magnitude_rmse_A_pooled": 5.950393246184246e-05,
+  "impedance_prediction": "NOT_AVAILABLE: model predicts current fields only; impedance values are solver labels",
+  "physical_validation": "NOT_ESTABLISHED"
+}

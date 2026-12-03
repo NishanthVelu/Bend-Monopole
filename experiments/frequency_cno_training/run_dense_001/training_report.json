@@ -1,0 +1,3743 @@
+{
+  "status": "EXPERIMENTAL_HELD_OUT_GROUP_LABEL_AGREEMENT_NOT_PHYSICAL_VALIDATION",
+  "dataset_sha256": "043b4d0f4125a687d524ece4a3756ca5d5d84237b6dd1fc16c3ca4e7a75b92ef",
+  "metadata_sha256": "66994bdf2885f7b6a13f16c5b442a85c959b998cf1faf28959528ab2a6dfe330",
+  "device": "cpu",
+  "cpu_threads": 2,
+  "batch_size": 10,
+  "seed": 42,
+  "epochs_completed": 52,
+  "best_epoch": 32,
+  "best_validation_masked_normalized_mse": 4.809785203792795e-05,
+  "samples_total": 1891,
+  "samples_quality_accepted": 1891,
+  "samples_excluded": 0,
+  "train_count": 1464,
+  "validation_count": 427,
+  "validation_vertical_lengths_mm": [
+    60.0,
+    65.0,
+    70.0,
+    75.0,
+    80.0,
+    85.0,
+    90.0
+  ],
+  "training_vertical_lengths_mm": [
+    61.0,
+    62.0,
+    63.0,
+    64.0,
+    66.0,
+    67.0,
+    68.0,
+    69.0,
+    71.0,
+    72.0,
+    73.0,
+    74.0,
+    76.0,
+    77.0,
+    78.0,
+    79.0,
+    81.0,
+    82.0,
+    83.0,
+    84.0,
+    86.0,
+    87.0,
+    88.0,
+    89.0
+  ],
+  "current_channel_rms_A": [
+    0.008133078925311565,
+    0.01549161970615387
+  ],
+  "validation_mean_current_relative_l2": 0.008017011598598831,
+  "validation_per_sample": [
+    {
+      "dataset_index": 0,
+      "source_sample_index": 0,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 0.1,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.008087572641670704
+    },
+    {
+      "dataset_index": 1,
+      "source_sample_index": 1,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 0.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.007493856828659773
+    },
+    {
+      "dataset_index": 2,
+      "source_sample_index": 2,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 1.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.004234002903103828
+    },
+    {
+      "dataset_index": 3,
+      "source_sample_index": 3,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 1.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.006891345139592886
+    },
+    {
+      "dataset_index": 4,
+      "source_sample_index": 4,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 2.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.00713755190372467
+    },
+    {
+      "dataset_index": 5,
+      "source_sample_index": 5,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 2.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.006550024263560772
+    },
+    {
+      "dataset_index": 6,
+      "source_sample_index": 6,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 3.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.007345462217926979
+    },
+    {
+      "dataset_index": 7,
+      "source_sample_index": 7,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 3.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.010207577608525753
+    },
+    {
+      "dataset_index": 8,
+      "source_sample_index": 8,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 4.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.01052921824157238
+    },
+    {
+      "dataset_index": 9,
+      "source_sample_index": 9,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 4.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.009762284345924854
+    },
+    {
+      "dataset_index": 10,
+      "source_sample_index": 10,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 5.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.009863288141787052
+    },
+    {
+      "dataset_index": 11,
+      "source_sample_index": 11,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 5.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.016799507662653923
+    },
+    {
+      "dataset_index": 12,
+      "source_sample_index": 12,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 6.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.013550307601690292
+    },
+    {
+      "dataset_index": 13,
+      "source_sample_index": 13,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 6.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.011323485523462296
+    },
+    {
+      "dataset_index": 14,
+      "source_sample_index": 14,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 7.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.010422073304653168
+    },
+    {
+      "dataset_index": 15,
+      "source_sample_index": 15,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 7.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.009188149124383926
+    },
+    {
+      "dataset_index": 16,
+      "source_sample_index": 16,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 8.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.012537095695734024
+    },
+    {
+      "dataset_index": 17,
+      "source_sample_index": 17,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 8.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.0125896530225873
+    },
+    {
+      "dataset_index": 18,
+      "source_sample_index": 18,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 9.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.012795698828995228
+    },
+    {
+      "dataset_index": 19,
+      "source_sample_index": 19,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 9.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.014386871829628944
+    },
+    {
+      "dataset_index": 20,
+      "source_sample_index": 20,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 10.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.014847743324935436
+    },
+    {
+      "dataset_index": 21,
+      "source_sample_index": 21,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 10.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.016384972259402275
+    },
+    {
+      "dataset_index": 22,
+      "source_sample_index": 22,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 11.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.016566526144742966
+    },
+    {
+      "dataset_index": 23,
+      "source_sample_index": 23,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 11.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.016720741987228394
+    },
+    {
+      "dataset_index": 24,
+      "source_sample_index": 24,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 12.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.016934065148234367
+    },
+    {
+      "dataset_index": 25,
+      "source_sample_index": 25,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 12.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.015901697799563408
+    },
+    {
+      "dataset_index": 26,
+      "source_sample_index": 26,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 13.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.016891460865736008
+    },
+    {
+      "dataset_index": 27,
+      "source_sample_index": 27,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 13.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.01649302802979946
+    },
+    {
+      "dataset_index": 28,
+      "source_sample_index": 28,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 14.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.01598222926259041
+    },
+    {
+      "dataset_index": 29,
+      "source_sample_index": 29,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 14.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.014909074641764164
+    },
+    {
+      "dataset_index": 30,
+      "source_sample_index": 30,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 15.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.015359455719590187
+    },
+    {
+      "dataset_index": 31,
+      "source_sample_index": 31,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 15.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.014843881130218506
+    },
+    {
+      "dataset_index": 32,
+      "source_sample_index": 32,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 16.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.014358547516167164
+    },
+    {
+      "dataset_index": 33,
+      "source_sample_index": 33,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 16.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.01492490153759718
+    },
+    {
+      "dataset_index": 34,
+      "source_sample_index": 34,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 17.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.015064891427755356
+    },
+    {
+      "dataset_index": 35,
+      "source_sample_index": 35,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 17.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.014457491226494312
+    },
+    {
+      "dataset_index": 36,
+      "source_sample_index": 36,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 18.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.013937548734247684
+    },
+    {
+      "dataset_index": 37,
+      "source_sample_index": 37,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 18.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.013470129109919071
+    },
+    {
+      "dataset_index": 38,
+      "source_sample_index": 38,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 19.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.015634482726454735
+    },
+    {
+      "dataset_index": 39,
+      "source_sample_index": 39,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 19.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.014986350201070309
+    },
+    {
+      "dataset_index": 40,
+      "source_sample_index": 40,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 20.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.014735118485987186
+    },
+    {
+      "dataset_index": 41,
+      "source_sample_index": 41,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 20.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.01516792830079794
+    },
+    {
+      "dataset_index": 42,
+      "source_sample_index": 42,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 21.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.01672341302037239
+    },
+    {
+      "dataset_index": 43,
+      "source_sample_index": 43,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 21.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.017008090391755104
+    },
+    {
+      "dataset_index": 44,
+      "source_sample_index": 44,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 22.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.016779115423560143
+    },
+    {
+      "dataset_index": 45,
+      "source_sample_index": 45,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 22.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.01908627524971962
+    },
+    {
+      "dataset_index": 46,
+      "source_sample_index": 46,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 23.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.018656611442565918
+    },
+    {
+      "dataset_index": 47,
+      "source_sample_index": 47,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 23.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.019745973870158195
+    },
+    {
+      "dataset_index": 48,
+      "source_sample_index": 48,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 24.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.01896495558321476
+    },
+    {
+      "dataset_index": 49,
+      "source_sample_index": 49,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 24.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.02084038034081459
+    },
+    {
+      "dataset_index": 50,
+      "source_sample_index": 50,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 25.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.02073969691991806
+    },
+    {
+      "dataset_index": 51,
+      "source_sample_index": 51,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 25.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.020291779190301895
+    },
+    {
+      "dataset_index": 52,
+      "source_sample_index": 52,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 26.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.019869396463036537
+    },
+    {
+      "dataset_index": 53,
+      "source_sample_index": 53,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 26.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.021275537088513374
+    },
+    {
+      "dataset_index": 54,
+      "source_sample_index": 54,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 27.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.020471589639782906
+    },
+    {
+      "dataset_index": 55,
+      "source_sample_index": 55,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 27.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.01991588994860649
+    },
+    {
+      "dataset_index": 56,
+      "source_sample_index": 56,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 28.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.01994362659752369
+    },
+    {
+      "dataset_index": 57,
+      "source_sample_index": 57,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 28.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.02024216204881668
+    },
+    {
+      "dataset_index": 58,
+      "source_sample_index": 58,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 29.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.020691100507974625
+    },
+    {
+      "dataset_index": 59,
+      "source_sample_index": 59,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 29.5,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.02241441234946251
+    },
+    {
+      "dataset_index": 60,
+      "source_sample_index": 60,
+      "vertical_length_mm": 60.0,
+      "horizontal_length_mm": 30.0,
+      "frequency_hz": 1249135241.6666667,
+      "current_relative_l2": 0.024550961330533028
+    },
+    {
+      "dataset_index": 305,
+      "source_sample_index": 305,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 0.1,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.0074381702579557896
+    },
+    {
+      "dataset_index": 306,
+      "source_sample_index": 306,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 0.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.006230607628822327
+    },
+    {
+      "dataset_index": 307,
+      "source_sample_index": 307,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 1.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.006472749635577202
+    },
+    {
+      "dataset_index": 308,
+      "source_sample_index": 308,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 1.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.008488993160426617
+    },
+    {
+      "dataset_index": 309,
+      "source_sample_index": 309,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 2.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.007678014691919088
+    },
+    {
+      "dataset_index": 310,
+      "source_sample_index": 310,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 2.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.005809048190712929
+    },
+    {
+      "dataset_index": 311,
+      "source_sample_index": 311,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 3.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.005651792977005243
+    },
+    {
+      "dataset_index": 312,
+      "source_sample_index": 312,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 3.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.007409712299704552
+    },
+    {
+      "dataset_index": 313,
+      "source_sample_index": 313,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 4.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.0062796855345368385
+    },
+    {
+      "dataset_index": 314,
+      "source_sample_index": 314,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 4.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.005288079380989075
+    },
+    {
+      "dataset_index": 315,
+      "source_sample_index": 315,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 5.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.006278465036302805
+    },
+    {
+      "dataset_index": 316,
+      "source_sample_index": 316,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 5.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.012290247716009617
+    },
+    {
+      "dataset_index": 317,
+      "source_sample_index": 317,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 6.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.008378058671951294
+    },
+    {
+      "dataset_index": 318,
+      "source_sample_index": 318,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 6.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.006105748005211353
+    },
+    {
+      "dataset_index": 319,
+      "source_sample_index": 319,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 7.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.004815309774130583
+    },
+    {
+      "dataset_index": 320,
+      "source_sample_index": 320,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 7.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.00478141475468874
+    },
+    {
+      "dataset_index": 321,
+      "source_sample_index": 321,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 8.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.005689301528036594
+    },
+    {
+      "dataset_index": 322,
+      "source_sample_index": 322,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 8.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.005060121882706881
+    },
+    {
+      "dataset_index": 323,
+      "source_sample_index": 323,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 9.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.0050306664779782295
+    },
+    {
+      "dataset_index": 324,
+      "source_sample_index": 324,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 9.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.006031809840351343
+    },
+    {
+      "dataset_index": 325,
+      "source_sample_index": 325,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 10.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.006373653654009104
+    },
+    {
+      "dataset_index": 326,
+      "source_sample_index": 326,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 10.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.007530833128839731
+    },
+    {
+      "dataset_index": 327,
+      "source_sample_index": 327,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 11.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.007825820706784725
+    },
+    {
+      "dataset_index": 328,
+      "source_sample_index": 328,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 11.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.007461764849722385
+    },
+    {
+      "dataset_index": 329,
+      "source_sample_index": 329,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 12.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.008083447813987732
+    },
+    {
+      "dataset_index": 330,
+      "source_sample_index": 330,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 12.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.007241584826260805
+    },
+    {
+      "dataset_index": 331,
+      "source_sample_index": 331,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 13.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.008887308649718761
+    },
+    {
+      "dataset_index": 332,
+      "source_sample_index": 332,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 13.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.007951822131872177
+    },
+    {
+      "dataset_index": 333,
+      "source_sample_index": 333,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 14.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.0074439868330955505
+    },
+    {
+      "dataset_index": 334,
+      "source_sample_index": 334,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 14.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.006910736672580242
+    },
+    {
+      "dataset_index": 335,
+      "source_sample_index": 335,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 15.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.007610253058373928
+    },
+    {
+      "dataset_index": 336,
+      "source_sample_index": 336,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 15.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.007304769475013018
+    },
+    {
+      "dataset_index": 337,
+      "source_sample_index": 337,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 16.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.007084050681442022
+    },
+    {
+      "dataset_index": 338,
+      "source_sample_index": 338,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 16.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.007351582404226065
+    },
+    {
+      "dataset_index": 339,
+      "source_sample_index": 339,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 17.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.007965684868395329
+    },
+    {
+      "dataset_index": 340,
+      "source_sample_index": 340,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 17.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.007528723683208227
+    },
+    {
+      "dataset_index": 341,
+      "source_sample_index": 341,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 18.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.007139607798308134
+    },
+    {
+      "dataset_index": 342,
+      "source_sample_index": 342,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 18.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.006850757636129856
+    },
+    {
+      "dataset_index": 343,
+      "source_sample_index": 343,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 19.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.008906632661819458
+    },
+    {
+      "dataset_index": 344,
+      "source_sample_index": 344,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 19.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.008220463991165161
+    },
+    {
+      "dataset_index": 345,
+      "source_sample_index": 345,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 20.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.00798677746206522
+    },
+    {
+      "dataset_index": 346,
+      "source_sample_index": 346,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 20.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.009193094447255135
+    },
+    {
+      "dataset_index": 347,
+      "source_sample_index": 347,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 21.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.009621347300708294
+    },
+    {
+      "dataset_index": 348,
+      "source_sample_index": 348,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 21.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.01016597542911768
+    },
+    {
+      "dataset_index": 349,
+      "source_sample_index": 349,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 22.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.010033244267106056
+    },
+    {
+      "dataset_index": 350,
+      "source_sample_index": 350,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 22.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.012408113107085228
+    },
+    {
+      "dataset_index": 351,
+      "source_sample_index": 351,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 23.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.011914156377315521
+    },
+    {
+      "dataset_index": 352,
+      "source_sample_index": 352,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 23.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.012823515571653843
+    },
+    {
+      "dataset_index": 353,
+      "source_sample_index": 353,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 24.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.0120627973228693
+    },
+    {
+      "dataset_index": 354,
+      "source_sample_index": 354,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 24.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.014232920482754707
+    },
+    {
+      "dataset_index": 355,
+      "source_sample_index": 355,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 25.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.01402649749070406
+    },
+    {
+      "dataset_index": 356,
+      "source_sample_index": 356,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 25.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.013163136318325996
+    },
+    {
+      "dataset_index": 357,
+      "source_sample_index": 357,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 26.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.012529219500720501
+    },
+    {
+      "dataset_index": 358,
+      "source_sample_index": 358,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 26.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.014397748745977879
+    },
+    {
+      "dataset_index": 359,
+      "source_sample_index": 359,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 27.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.012911378405988216
+    },
+    {
+      "dataset_index": 360,
+      "source_sample_index": 360,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 27.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.011583778075873852
+    },
+    {
+      "dataset_index": 361,
+      "source_sample_index": 361,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 28.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.011279646307229996
+    },
+    {
+      "dataset_index": 362,
+      "source_sample_index": 362,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 28.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.010980899445712566
+    },
+    {
+      "dataset_index": 363,
+      "source_sample_index": 363,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 29.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.010092832148075104
+    },
+    {
+      "dataset_index": 364,
+      "source_sample_index": 364,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 29.5,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.010940308682620525
+    },
+    {
+      "dataset_index": 365,
+      "source_sample_index": 365,
+      "vertical_length_mm": 65.0,
+      "horizontal_length_mm": 30.0,
+      "frequency_hz": 1153047915.3846154,
+      "current_relative_l2": 0.012240182608366013
+    },
+    {
+      "dataset_index": 610,
+      "source_sample_index": 610,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 0.1,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.006464899517595768
+    },
+    {
+      "dataset_index": 611,
+      "source_sample_index": 611,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 0.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.005560487508773804
+    },
+    {
+      "dataset_index": 612,
+      "source_sample_index": 612,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 1.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004779506009072065
+    },
+    {
+      "dataset_index": 613,
+      "source_sample_index": 613,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 1.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.006181709468364716
+    },
+    {
+      "dataset_index": 614,
+      "source_sample_index": 614,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 2.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.005742269568145275
+    },
+    {
+      "dataset_index": 615,
+      "source_sample_index": 615,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 2.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.0056738099083304405
+    },
+    {
+      "dataset_index": 616,
+      "source_sample_index": 616,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 3.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.00442930031567812
+    },
+    {
+      "dataset_index": 617,
+      "source_sample_index": 617,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 3.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.005545155145227909
+    },
+    {
+      "dataset_index": 618,
+      "source_sample_index": 618,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 4.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004521588329225779
+    },
+    {
+      "dataset_index": 619,
+      "source_sample_index": 619,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 4.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.0040355767123401165
+    },
+    {
+      "dataset_index": 620,
+      "source_sample_index": 620,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 5.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.0057402802631258965
+    },
+    {
+      "dataset_index": 621,
+      "source_sample_index": 621,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 5.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.010695935226976871
+    },
+    {
+      "dataset_index": 622,
+      "source_sample_index": 622,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 6.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.007197598461061716
+    },
+    {
+      "dataset_index": 623,
+      "source_sample_index": 623,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 6.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.005164685193449259
+    },
+    {
+      "dataset_index": 624,
+      "source_sample_index": 624,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 7.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.003983796574175358
+    },
+    {
+      "dataset_index": 625,
+      "source_sample_index": 625,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 7.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004441261291503906
+    },
+    {
+      "dataset_index": 626,
+      "source_sample_index": 626,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 8.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004408597480505705
+    },
+    {
+      "dataset_index": 627,
+      "source_sample_index": 627,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 8.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.0036853922065347433
+    },
+    {
+      "dataset_index": 628,
+      "source_sample_index": 628,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 9.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.003809448331594467
+    },
+    {
+      "dataset_index": 629,
+      "source_sample_index": 629,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 9.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004317072220146656
+    },
+    {
+      "dataset_index": 630,
+      "source_sample_index": 630,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 10.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004557541571557522
+    },
+    {
+      "dataset_index": 631,
+      "source_sample_index": 631,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 10.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004800183232873678
+    },
+    {
+      "dataset_index": 632,
+      "source_sample_index": 632,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 11.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.005225555971264839
+    },
+    {
+      "dataset_index": 633,
+      "source_sample_index": 633,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 11.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004312446340918541
+    },
+    {
+      "dataset_index": 634,
+      "source_sample_index": 634,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 12.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004997254349291325
+    },
+    {
+      "dataset_index": 635,
+      "source_sample_index": 635,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 12.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004512181971222162
+    },
+    {
+      "dataset_index": 636,
+      "source_sample_index": 636,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 13.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.006303590722382069
+    },
+    {
+      "dataset_index": 637,
+      "source_sample_index": 637,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 13.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004486751742660999
+    },
+    {
+      "dataset_index": 638,
+      "source_sample_index": 638,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 14.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004104784224182367
+    },
+    {
+      "dataset_index": 639,
+      "source_sample_index": 639,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 14.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004026421811431646
+    },
+    {
+      "dataset_index": 640,
+      "source_sample_index": 640,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 15.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004625165369361639
+    },
+    {
+      "dataset_index": 641,
+      "source_sample_index": 641,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 15.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.00428604893386364
+    },
+    {
+      "dataset_index": 642,
+      "source_sample_index": 642,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 16.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004347429145127535
+    },
+    {
+      "dataset_index": 643,
+      "source_sample_index": 643,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 16.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.003922210540622473
+    },
+    {
+      "dataset_index": 644,
+      "source_sample_index": 644,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 17.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004819516092538834
+    },
+    {
+      "dataset_index": 645,
+      "source_sample_index": 645,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 17.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.0047280085273087025
+    },
+    {
+      "dataset_index": 646,
+      "source_sample_index": 646,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 18.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.0044687590561807156
+    },
+    {
+      "dataset_index": 647,
+      "source_sample_index": 647,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 18.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.004842233844101429
+    },
+    {
+      "dataset_index": 648,
+      "source_sample_index": 648,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 19.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.006131987553089857
+    },
+    {
+      "dataset_index": 649,
+      "source_sample_index": 649,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 19.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.005510710645467043
+    },
+    {
+      "dataset_index": 650,
+      "source_sample_index": 650,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 20.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.005397637840360403
+    },
+    {
+      "dataset_index": 651,
+      "source_sample_index": 651,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 20.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.007175866048783064
+    },
+    {
+      "dataset_index": 652,
+      "source_sample_index": 652,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 21.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.006536235101521015
+    },
+    {
+      "dataset_index": 653,
+      "source_sample_index": 653,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 21.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.00713826110586524
+    },
+    {
+      "dataset_index": 654,
+      "source_sample_index": 654,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 22.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.007137542590498924
+    },
+    {
+      "dataset_index": 655,
+      "source_sample_index": 655,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 22.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.008967562578618526
+    },
+    {
+      "dataset_index": 656,
+      "source_sample_index": 656,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 23.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.00859911646693945
+    },
+    {
+      "dataset_index": 657,
+      "source_sample_index": 657,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 23.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.00903869979083538
+    },
+    {
+      "dataset_index": 658,
+      "source_sample_index": 658,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 24.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.008611643686890602
+    },
+    {
+      "dataset_index": 659,
+      "source_sample_index": 659,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 24.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.010275999084115028
+    },
+    {
+      "dataset_index": 660,
+      "source_sample_index": 660,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 25.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.01006951555609703
+    },
+    {
+      "dataset_index": 661,
+      "source_sample_index": 661,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 25.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.009312781505286694
+    },
+    {
+      "dataset_index": 662,
+      "source_sample_index": 662,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 26.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.008868326433002949
+    },
+    {
+      "dataset_index": 663,
+      "source_sample_index": 663,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 26.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.010421941056847572
+    },
+    {
+      "dataset_index": 664,
+      "source_sample_index": 664,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 27.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.009052759036421776
+    },
+    {
+      "dataset_index": 665,
+      "source_sample_index": 665,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 27.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.007875324226915836
+    },
+    {
+      "dataset_index": 666,
+      "source_sample_index": 666,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 28.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.007544595282524824
+    },
+    {
+      "dataset_index": 667,
+      "source_sample_index": 667,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 28.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.007491699419915676
+    },
+    {
+      "dataset_index": 668,
+      "source_sample_index": 668,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 29.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.006893597077578306
+    },
+    {
+      "dataset_index": 669,
+      "source_sample_index": 669,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 29.5,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.008244569413363934
+    },
+    {
+      "dataset_index": 670,
+      "source_sample_index": 670,
+      "vertical_length_mm": 70.0,
+      "horizontal_length_mm": 30.0,
+      "frequency_hz": 1070687349.9999999,
+      "current_relative_l2": 0.009512865915894508
+    },
+    {
+      "dataset_index": 915,
+      "source_sample_index": 915,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 0.1,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.006171383894979954
+    },
+    {
+      "dataset_index": 916,
+      "source_sample_index": 916,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 0.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.005181134678423405
+    },
+    {
+      "dataset_index": 917,
+      "source_sample_index": 917,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 1.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.005267885513603687
+    },
+    {
+      "dataset_index": 918,
+      "source_sample_index": 918,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 1.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.006751219742000103
+    },
+    {
+      "dataset_index": 919,
+      "source_sample_index": 919,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 2.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.0065832133404910564
+    },
+    {
+      "dataset_index": 920,
+      "source_sample_index": 920,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 2.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.0054188878275454044
+    },
+    {
+      "dataset_index": 921,
+      "source_sample_index": 921,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 3.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.005093230865895748
+    },
+    {
+      "dataset_index": 922,
+      "source_sample_index": 922,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 3.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.006565593183040619
+    },
+    {
+      "dataset_index": 923,
+      "source_sample_index": 923,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 4.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.005094021558761597
+    },
+    {
+      "dataset_index": 924,
+      "source_sample_index": 924,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 4.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.0038107207510620356
+    },
+    {
+      "dataset_index": 925,
+      "source_sample_index": 925,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 5.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004943775478750467
+    },
+    {
+      "dataset_index": 926,
+      "source_sample_index": 926,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 5.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.011439654044806957
+    },
+    {
+      "dataset_index": 927,
+      "source_sample_index": 927,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 6.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.00826231949031353
+    },
+    {
+      "dataset_index": 928,
+      "source_sample_index": 928,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 6.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.006412358954548836
+    },
+    {
+      "dataset_index": 929,
+      "source_sample_index": 929,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 7.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.0050493828020989895
+    },
+    {
+      "dataset_index": 930,
+      "source_sample_index": 930,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 7.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004511681385338306
+    },
+    {
+      "dataset_index": 931,
+      "source_sample_index": 931,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 8.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.005263071972876787
+    },
+    {
+      "dataset_index": 932,
+      "source_sample_index": 932,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 8.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.0042739915661513805
+    },
+    {
+      "dataset_index": 933,
+      "source_sample_index": 933,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 9.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004110443405807018
+    },
+    {
+      "dataset_index": 934,
+      "source_sample_index": 934,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 9.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.0045745279639959335
+    },
+    {
+      "dataset_index": 935,
+      "source_sample_index": 935,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 10.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.00487478356808424
+    },
+    {
+      "dataset_index": 936,
+      "source_sample_index": 936,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 10.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004761421587318182
+    },
+    {
+      "dataset_index": 937,
+      "source_sample_index": 937,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 11.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004948072601109743
+    },
+    {
+      "dataset_index": 938,
+      "source_sample_index": 938,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 11.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004296781495213509
+    },
+    {
+      "dataset_index": 939,
+      "source_sample_index": 939,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 12.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.005091363564133644
+    },
+    {
+      "dataset_index": 940,
+      "source_sample_index": 940,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 12.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004854125902056694
+    },
+    {
+      "dataset_index": 941,
+      "source_sample_index": 941,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 13.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.00593662029132247
+    },
+    {
+      "dataset_index": 942,
+      "source_sample_index": 942,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 13.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004710365552455187
+    },
+    {
+      "dataset_index": 943,
+      "source_sample_index": 943,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 14.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004521066788583994
+    },
+    {
+      "dataset_index": 944,
+      "source_sample_index": 944,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 14.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004441448021680117
+    },
+    {
+      "dataset_index": 945,
+      "source_sample_index": 945,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 15.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.0051419297233223915
+    },
+    {
+      "dataset_index": 946,
+      "source_sample_index": 946,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 15.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004321950487792492
+    },
+    {
+      "dataset_index": 947,
+      "source_sample_index": 947,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 16.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004299672786146402
+    },
+    {
+      "dataset_index": 948,
+      "source_sample_index": 948,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 16.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.00402456521987915
+    },
+    {
+      "dataset_index": 949,
+      "source_sample_index": 949,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 17.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004672388546168804
+    },
+    {
+      "dataset_index": 950,
+      "source_sample_index": 950,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 17.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004406449850648642
+    },
+    {
+      "dataset_index": 951,
+      "source_sample_index": 951,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 18.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.003848150372505188
+    },
+    {
+      "dataset_index": 952,
+      "source_sample_index": 952,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 18.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004029952920973301
+    },
+    {
+      "dataset_index": 953,
+      "source_sample_index": 953,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 19.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.0048761386424303055
+    },
+    {
+      "dataset_index": 954,
+      "source_sample_index": 954,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 19.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004327190574258566
+    },
+    {
+      "dataset_index": 955,
+      "source_sample_index": 955,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 20.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.004308326635509729
+    },
+    {
+      "dataset_index": 956,
+      "source_sample_index": 956,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 20.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.006751139182597399
+    },
+    {
+      "dataset_index": 957,
+      "source_sample_index": 957,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 21.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.0052555520087480545
+    },
+    {
+      "dataset_index": 958,
+      "source_sample_index": 958,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 21.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.0057023800909519196
+    },
+    {
+      "dataset_index": 959,
+      "source_sample_index": 959,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 22.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.006035889033228159
+    },
+    {
+      "dataset_index": 960,
+      "source_sample_index": 960,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 22.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.006983480416238308
+    },
+    {
+      "dataset_index": 961,
+      "source_sample_index": 961,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 23.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.006827089469879866
+    },
+    {
+      "dataset_index": 962,
+      "source_sample_index": 962,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 23.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.007157126907259226
+    },
+    {
+      "dataset_index": 963,
+      "source_sample_index": 963,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 24.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.007112161722034216
+    },
+    {
+      "dataset_index": 964,
+      "source_sample_index": 964,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 24.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.008153541013598442
+    },
+    {
+      "dataset_index": 965,
+      "source_sample_index": 965,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 25.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.007988975383341312
+    },
+    {
+      "dataset_index": 966,
+      "source_sample_index": 966,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 25.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.007516254670917988
+    },
+    {
+      "dataset_index": 967,
+      "source_sample_index": 967,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 26.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.007412548176944256
+    },
+    {
+      "dataset_index": 968,
+      "source_sample_index": 968,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 26.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.008213182911276817
+    },
+    {
+      "dataset_index": 969,
+      "source_sample_index": 969,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 27.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.007181945256888866
+    },
+    {
+      "dataset_index": 970,
+      "source_sample_index": 970,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 27.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.0064921327866613865
+    },
+    {
+      "dataset_index": 971,
+      "source_sample_index": 971,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 28.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.0060900794342160225
+    },
+    {
+      "dataset_index": 972,
+      "source_sample_index": 972,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 28.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.006099991500377655
+    },
+    {
+      "dataset_index": 973,
+      "source_sample_index": 973,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 29.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.006352078169584274
+    },
+    {
+      "dataset_index": 974,
+      "source_sample_index": 974,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 29.5,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.008194957859814167
+    },
+    {
+      "dataset_index": 975,
+      "source_sample_index": 975,
+      "vertical_length_mm": 75.0,
+      "horizontal_length_mm": 30.0,
+      "frequency_hz": 999308193.3333334,
+      "current_relative_l2": 0.009060834534466267
+    },
+    {
+      "dataset_index": 1220,
+      "source_sample_index": 1220,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 0.1,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.006726451683789492
+    },
+    {
+      "dataset_index": 1221,
+      "source_sample_index": 1221,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 0.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.005910438019782305
+    },
+    {
+      "dataset_index": 1222,
+      "source_sample_index": 1222,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 1.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.005708672106266022
+    },
+    {
+      "dataset_index": 1223,
+      "source_sample_index": 1223,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 1.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.006547096651047468
+    },
+    {
+      "dataset_index": 1224,
+      "source_sample_index": 1224,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 2.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.006534954998642206
+    },
+    {
+      "dataset_index": 1225,
+      "source_sample_index": 1225,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 2.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.005680033937096596
+    },
+    {
+      "dataset_index": 1226,
+      "source_sample_index": 1226,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 3.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.005811541806906462
+    },
+    {
+      "dataset_index": 1227,
+      "source_sample_index": 1227,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 3.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.007580241654068232
+    },
+    {
+      "dataset_index": 1228,
+      "source_sample_index": 1228,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 4.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.0064934235997498035
+    },
+    {
+      "dataset_index": 1229,
+      "source_sample_index": 1229,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 4.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004838243592530489
+    },
+    {
+      "dataset_index": 1230,
+      "source_sample_index": 1230,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 5.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004792910069227219
+    },
+    {
+      "dataset_index": 1231,
+      "source_sample_index": 1231,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 5.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.012330574914813042
+    },
+    {
+      "dataset_index": 1232,
+      "source_sample_index": 1232,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 6.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.009351495653390884
+    },
+    {
+      "dataset_index": 1233,
+      "source_sample_index": 1233,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 6.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.007499399594962597
+    },
+    {
+      "dataset_index": 1234,
+      "source_sample_index": 1234,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 7.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.0061091650277376175
+    },
+    {
+      "dataset_index": 1235,
+      "source_sample_index": 1235,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 7.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.005056979134678841
+    },
+    {
+      "dataset_index": 1236,
+      "source_sample_index": 1236,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 8.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.006248303223401308
+    },
+    {
+      "dataset_index": 1237,
+      "source_sample_index": 1237,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 8.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004947959911078215
+    },
+    {
+      "dataset_index": 1238,
+      "source_sample_index": 1238,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 9.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004370426293462515
+    },
+    {
+      "dataset_index": 1239,
+      "source_sample_index": 1239,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 9.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004546558018773794
+    },
+    {
+      "dataset_index": 1240,
+      "source_sample_index": 1240,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 10.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004640747793018818
+    },
+    {
+      "dataset_index": 1241,
+      "source_sample_index": 1241,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 10.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004975362215191126
+    },
+    {
+      "dataset_index": 1242,
+      "source_sample_index": 1242,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 11.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.0049623409286141396
+    },
+    {
+      "dataset_index": 1243,
+      "source_sample_index": 1243,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 11.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004244215786457062
+    },
+    {
+      "dataset_index": 1244,
+      "source_sample_index": 1244,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 12.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004740958102047443
+    },
+    {
+      "dataset_index": 1245,
+      "source_sample_index": 1245,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 12.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004337758757174015
+    },
+    {
+      "dataset_index": 1246,
+      "source_sample_index": 1246,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 13.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.005498012062162161
+    },
+    {
+      "dataset_index": 1247,
+      "source_sample_index": 1247,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 13.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004285234957933426
+    },
+    {
+      "dataset_index": 1248,
+      "source_sample_index": 1248,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 14.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004124294966459274
+    },
+    {
+      "dataset_index": 1249,
+      "source_sample_index": 1249,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 14.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.0039949179627001286
+    },
+    {
+      "dataset_index": 1250,
+      "source_sample_index": 1250,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 15.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.00464858440682292
+    },
+    {
+      "dataset_index": 1251,
+      "source_sample_index": 1251,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 15.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.0038598673418164253
+    },
+    {
+      "dataset_index": 1252,
+      "source_sample_index": 1252,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 16.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.0038556940853595734
+    },
+    {
+      "dataset_index": 1253,
+      "source_sample_index": 1253,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 16.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.003867736319079995
+    },
+    {
+      "dataset_index": 1254,
+      "source_sample_index": 1254,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 17.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004552225116640329
+    },
+    {
+      "dataset_index": 1255,
+      "source_sample_index": 1255,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 17.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004277040716260672
+    },
+    {
+      "dataset_index": 1256,
+      "source_sample_index": 1256,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 18.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.0034403230529278517
+    },
+    {
+      "dataset_index": 1257,
+      "source_sample_index": 1257,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 18.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.0033361671958118677
+    },
+    {
+      "dataset_index": 1258,
+      "source_sample_index": 1258,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 19.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004771043546497822
+    },
+    {
+      "dataset_index": 1259,
+      "source_sample_index": 1259,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 19.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004034448880702257
+    },
+    {
+      "dataset_index": 1260,
+      "source_sample_index": 1260,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 20.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.0038194051012396812
+    },
+    {
+      "dataset_index": 1261,
+      "source_sample_index": 1261,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 20.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.005757098086178303
+    },
+    {
+      "dataset_index": 1262,
+      "source_sample_index": 1262,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 21.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.004901280626654625
+    },
+    {
+      "dataset_index": 1263,
+      "source_sample_index": 1263,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 21.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.005221815779805183
+    },
+    {
+      "dataset_index": 1264,
+      "source_sample_index": 1264,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 22.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.005360971670597792
+    },
+    {
+      "dataset_index": 1265,
+      "source_sample_index": 1265,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 22.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.006632697302848101
+    },
+    {
+      "dataset_index": 1266,
+      "source_sample_index": 1266,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 23.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.0064020343124866486
+    },
+    {
+      "dataset_index": 1267,
+      "source_sample_index": 1267,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 23.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.006750104017555714
+    },
+    {
+      "dataset_index": 1268,
+      "source_sample_index": 1268,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 24.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.006513536907732487
+    },
+    {
+      "dataset_index": 1269,
+      "source_sample_index": 1269,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 24.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.007654685992747545
+    },
+    {
+      "dataset_index": 1270,
+      "source_sample_index": 1270,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 25.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.007458848878741264
+    },
+    {
+      "dataset_index": 1271,
+      "source_sample_index": 1271,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 25.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.006904445588588715
+    },
+    {
+      "dataset_index": 1272,
+      "source_sample_index": 1272,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 26.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.00682677049189806
+    },
+    {
+      "dataset_index": 1273,
+      "source_sample_index": 1273,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 26.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.007738850079476833
+    },
+    {
+      "dataset_index": 1274,
+      "source_sample_index": 1274,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 27.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.006728888489305973
+    },
+    {
+      "dataset_index": 1275,
+      "source_sample_index": 1275,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 27.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.006029258016496897
+    },
+    {
+      "dataset_index": 1276,
+      "source_sample_index": 1276,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 28.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.005719177424907684
+    },
+    {
+      "dataset_index": 1277,
+      "source_sample_index": 1277,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 28.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.005700371693819761
+    },
+    {
+      "dataset_index": 1278,
+      "source_sample_index": 1278,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 29.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.005860865581780672
+    },
+    {
+      "dataset_index": 1279,
+      "source_sample_index": 1279,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 29.5,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.00760277733206749
+    },
+    {
+      "dataset_index": 1280,
+      "source_sample_index": 1280,
+      "vertical_length_mm": 80.0,
+      "horizontal_length_mm": 30.0,
+      "frequency_hz": 936851431.25,
+      "current_relative_l2": 0.008702458813786507
+    },
+    {
+      "dataset_index": 1525,
+      "source_sample_index": 1525,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 0.1,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.007246815599501133
+    },
+    {
+      "dataset_index": 1526,
+      "source_sample_index": 1526,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 0.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.006535656750202179
+    },
+    {
+      "dataset_index": 1527,
+      "source_sample_index": 1527,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 1.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.007502659223973751
+    },
+    {
+      "dataset_index": 1528,
+      "source_sample_index": 1528,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 1.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.008286266587674618
+    },
+    {
+      "dataset_index": 1529,
+      "source_sample_index": 1529,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 2.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.007688063196837902
+    },
+    {
+      "dataset_index": 1530,
+      "source_sample_index": 1530,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 2.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.006208434235304594
+    },
+    {
+      "dataset_index": 1531,
+      "source_sample_index": 1531,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 3.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.006628119386732578
+    },
+    {
+      "dataset_index": 1532,
+      "source_sample_index": 1532,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 3.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.008431357331573963
+    },
+    {
+      "dataset_index": 1533,
+      "source_sample_index": 1533,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 4.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.007334375288337469
+    },
+    {
+      "dataset_index": 1534,
+      "source_sample_index": 1534,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 4.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.005542751867324114
+    },
+    {
+      "dataset_index": 1535,
+      "source_sample_index": 1535,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 5.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.005018408875912428
+    },
+    {
+      "dataset_index": 1536,
+      "source_sample_index": 1536,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 5.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.012101203203201294
+    },
+    {
+      "dataset_index": 1537,
+      "source_sample_index": 1537,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 6.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.009055924601852894
+    },
+    {
+      "dataset_index": 1538,
+      "source_sample_index": 1538,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 6.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.00720130605623126
+    },
+    {
+      "dataset_index": 1539,
+      "source_sample_index": 1539,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 7.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.0059725502505898476
+    },
+    {
+      "dataset_index": 1540,
+      "source_sample_index": 1540,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 7.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.005132981576025486
+    },
+    {
+      "dataset_index": 1541,
+      "source_sample_index": 1541,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 8.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.005860082805156708
+    },
+    {
+      "dataset_index": 1542,
+      "source_sample_index": 1542,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 8.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004601906053721905
+    },
+    {
+      "dataset_index": 1543,
+      "source_sample_index": 1543,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 9.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004095739219337702
+    },
+    {
+      "dataset_index": 1544,
+      "source_sample_index": 1544,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 9.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004379816818982363
+    },
+    {
+      "dataset_index": 1545,
+      "source_sample_index": 1545,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 10.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004523174837231636
+    },
+    {
+      "dataset_index": 1546,
+      "source_sample_index": 1546,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 10.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.0049191121943295
+    },
+    {
+      "dataset_index": 1547,
+      "source_sample_index": 1547,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 11.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004888120573014021
+    },
+    {
+      "dataset_index": 1548,
+      "source_sample_index": 1548,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 11.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004458927549421787
+    },
+    {
+      "dataset_index": 1549,
+      "source_sample_index": 1549,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 12.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004885534755885601
+    },
+    {
+      "dataset_index": 1550,
+      "source_sample_index": 1550,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 12.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004287509247660637
+    },
+    {
+      "dataset_index": 1551,
+      "source_sample_index": 1551,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 13.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.005385551601648331
+    },
+    {
+      "dataset_index": 1552,
+      "source_sample_index": 1552,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 13.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004363027401268482
+    },
+    {
+      "dataset_index": 1553,
+      "source_sample_index": 1553,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 14.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004268832970410585
+    },
+    {
+      "dataset_index": 1554,
+      "source_sample_index": 1554,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 14.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.003935822751373053
+    },
+    {
+      "dataset_index": 1555,
+      "source_sample_index": 1555,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 15.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004567849915474653
+    },
+    {
+      "dataset_index": 1556,
+      "source_sample_index": 1556,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 15.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.003938749898225069
+    },
+    {
+      "dataset_index": 1557,
+      "source_sample_index": 1557,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 16.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.0038733736146241426
+    },
+    {
+      "dataset_index": 1558,
+      "source_sample_index": 1558,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 16.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004191756714135408
+    },
+    {
+      "dataset_index": 1559,
+      "source_sample_index": 1559,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 17.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004645823501050472
+    },
+    {
+      "dataset_index": 1560,
+      "source_sample_index": 1560,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 17.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004410832189023495
+    },
+    {
+      "dataset_index": 1561,
+      "source_sample_index": 1561,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 18.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.0037566672544926405
+    },
+    {
+      "dataset_index": 1562,
+      "source_sample_index": 1562,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 18.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.0037008340004831553
+    },
+    {
+      "dataset_index": 1563,
+      "source_sample_index": 1563,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 19.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004809833597391844
+    },
+    {
+      "dataset_index": 1564,
+      "source_sample_index": 1564,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 19.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004131866618990898
+    },
+    {
+      "dataset_index": 1565,
+      "source_sample_index": 1565,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 20.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.0038291262462735176
+    },
+    {
+      "dataset_index": 1566,
+      "source_sample_index": 1566,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 20.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.005443410016596317
+    },
+    {
+      "dataset_index": 1567,
+      "source_sample_index": 1567,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 21.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004638818558305502
+    },
+    {
+      "dataset_index": 1568,
+      "source_sample_index": 1568,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 21.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004683162551373243
+    },
+    {
+      "dataset_index": 1569,
+      "source_sample_index": 1569,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 22.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004773925989866257
+    },
+    {
+      "dataset_index": 1570,
+      "source_sample_index": 1570,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 22.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.005810930859297514
+    },
+    {
+      "dataset_index": 1571,
+      "source_sample_index": 1571,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 23.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.005450056400150061
+    },
+    {
+      "dataset_index": 1572,
+      "source_sample_index": 1572,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 23.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.005582027602940798
+    },
+    {
+      "dataset_index": 1573,
+      "source_sample_index": 1573,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 24.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.005221863277256489
+    },
+    {
+      "dataset_index": 1574,
+      "source_sample_index": 1574,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 24.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.00631388183683157
+    },
+    {
+      "dataset_index": 1575,
+      "source_sample_index": 1575,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 25.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.006001949775964022
+    },
+    {
+      "dataset_index": 1576,
+      "source_sample_index": 1576,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 25.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.005311355926096439
+    },
+    {
+      "dataset_index": 1577,
+      "source_sample_index": 1577,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 26.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.005253136623650789
+    },
+    {
+      "dataset_index": 1578,
+      "source_sample_index": 1578,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 26.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.006332833785563707
+    },
+    {
+      "dataset_index": 1579,
+      "source_sample_index": 1579,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 27.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.005287674255669117
+    },
+    {
+      "dataset_index": 1580,
+      "source_sample_index": 1580,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 27.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.004650137387216091
+    },
+    {
+      "dataset_index": 1581,
+      "source_sample_index": 1581,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 28.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.0046157436445355415
+    },
+    {
+      "dataset_index": 1582,
+      "source_sample_index": 1582,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 28.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.00502500357106328
+    },
+    {
+      "dataset_index": 1583,
+      "source_sample_index": 1583,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 29.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.005409534554928541
+    },
+    {
+      "dataset_index": 1584,
+      "source_sample_index": 1584,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 29.5,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.007208564784377813
+    },
+    {
+      "dataset_index": 1585,
+      "source_sample_index": 1585,
+      "vertical_length_mm": 85.0,
+      "horizontal_length_mm": 30.0,
+      "frequency_hz": 881742523.5294117,
+      "current_relative_l2": 0.008765368722379208
+    },
+    {
+      "dataset_index": 1830,
+      "source_sample_index": 1830,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 0.1,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.009385301731526852
+    },
+    {
+      "dataset_index": 1831,
+      "source_sample_index": 1831,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 0.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.006622149143368006
+    },
+    {
+      "dataset_index": 1832,
+      "source_sample_index": 1832,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 1.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.006791602820158005
+    },
+    {
+      "dataset_index": 1833,
+      "source_sample_index": 1833,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 1.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.007027064450085163
+    },
+    {
+      "dataset_index": 1834,
+      "source_sample_index": 1834,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 2.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.006069000344723463
+    },
+    {
+      "dataset_index": 1835,
+      "source_sample_index": 1835,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 2.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.006293212063610554
+    },
+    {
+      "dataset_index": 1836,
+      "source_sample_index": 1836,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 3.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.005781225394457579
+    },
+    {
+      "dataset_index": 1837,
+      "source_sample_index": 1837,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 3.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.006422220263630152
+    },
+    {
+      "dataset_index": 1838,
+      "source_sample_index": 1838,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 4.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.006591751240193844
+    },
+    {
+      "dataset_index": 1839,
+      "source_sample_index": 1839,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 4.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.006623975466936827
+    },
+    {
+      "dataset_index": 1840,
+      "source_sample_index": 1840,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 5.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.008278864435851574
+    },
+    {
+      "dataset_index": 1841,
+      "source_sample_index": 1841,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 5.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.008868247270584106
+    },
+    {
+      "dataset_index": 1842,
+      "source_sample_index": 1842,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 6.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.007189403288066387
+    },
+    {
+      "dataset_index": 1843,
+      "source_sample_index": 1843,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 6.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.006723396945744753
+    },
+    {
+      "dataset_index": 1844,
+      "source_sample_index": 1844,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 7.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.0073816836811602116
+    },
+    {
+      "dataset_index": 1845,
+      "source_sample_index": 1845,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 7.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.00799196120351553
+    },
+    {
+      "dataset_index": 1846,
+      "source_sample_index": 1846,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 8.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.006182589568197727
+    },
+    {
+      "dataset_index": 1847,
+      "source_sample_index": 1847,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 8.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.006211987696588039
+    },
+    {
+      "dataset_index": 1848,
+      "source_sample_index": 1848,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 9.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.006621412467211485
+    },
+    {
+      "dataset_index": 1849,
+      "source_sample_index": 1849,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 9.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.007219381630420685
+    },
+    {
+      "dataset_index": 1850,
+      "source_sample_index": 1850,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 10.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.007134726736694574
+    },
+    {
+      "dataset_index": 1851,
+      "source_sample_index": 1851,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 10.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.005599018186330795
+    },
+    {
+      "dataset_index": 1852,
+      "source_sample_index": 1852,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 11.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.005665801465511322
+    },
+    {
+      "dataset_index": 1853,
+      "source_sample_index": 1853,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 11.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.005727014970034361
+    },
+    {
+      "dataset_index": 1854,
+      "source_sample_index": 1854,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 12.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.005907388869673014
+    },
+    {
+      "dataset_index": 1855,
+      "source_sample_index": 1855,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 12.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.005747261457145214
+    },
+    {
+      "dataset_index": 1856,
+      "source_sample_index": 1856,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 13.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.006581201683729887
+    },
+    {
+      "dataset_index": 1857,
+      "source_sample_index": 1857,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 13.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.006029259879142046
+    },
+    {
+      "dataset_index": 1858,
+      "source_sample_index": 1858,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 14.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.006540539208799601
+    },
+    {
+      "dataset_index": 1859,
+      "source_sample_index": 1859,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 14.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.0063275787979364395
+    },
+    {
+      "dataset_index": 1860,
+      "source_sample_index": 1860,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 15.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.007156114559620619
+    },
+    {
+      "dataset_index": 1861,
+      "source_sample_index": 1861,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 15.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.0068578957580029964
+    },
+    {
+      "dataset_index": 1862,
+      "source_sample_index": 1862,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 16.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.007110655307769775
+    },
+    {
+      "dataset_index": 1863,
+      "source_sample_index": 1863,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 16.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.008037678897380829
+    },
+    {
+      "dataset_index": 1864,
+      "source_sample_index": 1864,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 17.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.008423881605267525
+    },
+    {
+      "dataset_index": 1865,
+      "source_sample_index": 1865,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 17.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.008526424877345562
+    },
+    {
+      "dataset_index": 1866,
+      "source_sample_index": 1866,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 18.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.00826827622950077
+    },
+    {
+      "dataset_index": 1867,
+      "source_sample_index": 1867,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 18.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.008562234230339527
+    },
+    {
+      "dataset_index": 1868,
+      "source_sample_index": 1868,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 19.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.010259078815579414
+    },
+    {
+      "dataset_index": 1869,
+      "source_sample_index": 1869,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 19.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.01012927945703268
+    },
+    {
+      "dataset_index": 1870,
+      "source_sample_index": 1870,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 20.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.010068596340715885
+    },
+    {
+      "dataset_index": 1871,
+      "source_sample_index": 1871,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 20.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.010014666244387627
+    },
+    {
+      "dataset_index": 1872,
+      "source_sample_index": 1872,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 21.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.01130965631455183
+    },
+    {
+      "dataset_index": 1873,
+      "source_sample_index": 1873,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 21.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.01147047895938158
+    },
+    {
+      "dataset_index": 1874,
+      "source_sample_index": 1874,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 22.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.01145903766155243
+    },
+    {
+      "dataset_index": 1875,
+      "source_sample_index": 1875,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 22.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.0132890734821558
+    },
+    {
+      "dataset_index": 1876,
+      "source_sample_index": 1876,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 23.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.013015640899538994
+    },
+    {
+      "dataset_index": 1877,
+      "source_sample_index": 1877,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 23.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.013604557141661644
+    },
+    {
+      "dataset_index": 1878,
+      "source_sample_index": 1878,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 24.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.012931681238114834
+    },
+    {
+      "dataset_index": 1879,
+      "source_sample_index": 1879,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 24.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.014566897414624691
+    },
+    {
+      "dataset_index": 1880,
+      "source_sample_index": 1880,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 25.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.014441471546888351
+    },
+    {
+      "dataset_index": 1881,
+      "source_sample_index": 1881,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 25.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.013724763877689838
+    },
+    {
+      "dataset_index": 1882,
+      "source_sample_index": 1882,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 26.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.013428080826997757
+    },
+    {
+      "dataset_index": 1883,
+      "source_sample_index": 1883,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 26.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.01523446012288332
+    },
+    {
+      "dataset_index": 1884,
+      "source_sample_index": 1884,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 27.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.014385443180799484
+    },
+    {
+      "dataset_index": 1885,
+      "source_sample_index": 1885,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 27.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.013616240583360195
+    },
+    {
+      "dataset_index": 1886,
+      "source_sample_index": 1886,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 28.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.014085095375776291
+    },
+    {
+      "dataset_index": 1887,
+      "source_sample_index": 1887,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 28.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.01432584784924984
+    },
+    {
+      "dataset_index": 1888,
+      "source_sample_index": 1888,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 29.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.013750438578426838
+    },
+    {
+      "dataset_index": 1889,
+      "source_sample_index": 1889,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 29.5,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.013793165795505047
+    },
+    {
+      "dataset_index": 1890,
+      "source_sample_index": 1890,
+      "vertical_length_mm": 90.0,
+      "horizontal_length_mm": 30.0,
+      "frequency_hz": 832756827.7777778,
+      "current_relative_l2": 0.01613299734890461
+    }
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "train_masked_normalized_mse": 0.11150457507587785,
+      "validation_masked_normalized_mse": 0.011172890758862616
+    },
+    {
+      "epoch": 2,
+      "train_masked_normalized_mse": 0.004081081908448048,
+      "validation_masked_normalized_mse": 0.01890349807346385
+    },
+    {
+      "epoch": 3,
+      "train_masked_normalized_mse": 0.004023532502924973,
+      "validation_masked_normalized_mse": 0.0014418746433743329
+    },
+    {
+      "epoch": 4,
+      "train_masked_normalized_mse": 0.0017924095598226856,
+      "validation_masked_normalized_mse": 0.006170903908730272
+    },
+    {
+      "epoch": 5,
+      "train_masked_normalized_mse": 0.0018107685306803227,
+      "validation_masked_normalized_mse": 0.00047039151787661623
+    },
+    {
+      "epoch": 6,
+      "train_masked_normalized_mse": 0.0018649359515954846,
+      "validation_masked_normalized_mse": 0.006319475305438893
+    },
+    {
+      "epoch": 7,
+      "train_masked_normalized_mse": 0.0012981244318839005,
+      "validation_masked_normalized_mse": 0.0020207926768932676
+    },
+    {
+      "epoch": 8,
+      "train_masked_normalized_mse": 0.0022057077909192566,
+      "validation_masked_normalized_mse": 0.0012546481643044944
+    },
+    {
+      "epoch": 9,
+      "train_masked_normalized_mse": 0.00045727123595460566,
+      "validation_masked_normalized_mse": 0.0030543334595237435
+    },
+    {
+      "epoch": 10,
+      "train_masked_normalized_mse": 0.0011859765277748222,
+      "validation_masked_normalized_mse": 0.0010545817798867602
+    },
+    {
+      "epoch": 11,
+      "train_masked_normalized_mse": 0.002143494171547968,
+      "validation_masked_normalized_mse": 0.0021617459154990577
+    },
+    {
+      "epoch": 12,
+      "train_masked_normalized_mse": 0.0013746171562594273,
+      "validation_masked_normalized_mse": 0.005694239824597493
+    },
+    {
+      "epoch": 13,
+      "train_masked_normalized_mse": 0.0011697693407397161,
+      "validation_masked_normalized_mse": 0.0004999086593795132
+    },
+    {
+      "epoch": 14,
+      "train_masked_normalized_mse": 0.0010682184100154033,
+      "validation_masked_normalized_mse": 0.00032836393580077544
+    },
+    {
+      "epoch": 15,
+      "train_masked_normalized_mse": 0.0007202252582290533,
+      "validation_masked_normalized_mse": 0.00024006487646600991
+    },
+    {
+      "epoch": 16,
+      "train_masked_normalized_mse": 0.00032737364557030815,
+      "validation_masked_normalized_mse": 0.0002815235509027936
+    },
+    {
+      "epoch": 17,
+      "train_masked_normalized_mse": 0.0008048934143430198,
+      "validation_masked_normalized_mse": 0.00020957524625634413
+    },
+    {
+      "epoch": 18,
+      "train_masked_normalized_mse": 0.0014850882965646987,
+      "validation_masked_normalized_mse": 0.00125169316677341
+    },
+    {
+      "epoch": 19,
+      "train_masked_normalized_mse": 0.002460286293536556,
+      "validation_masked_normalized_mse": 0.0012856159660266453
+    },
+    {
+      "epoch": 20,
+      "train_masked_normalized_mse": 0.0019048993170540937,
+      "validation_masked_normalized_mse": 0.0007497165925597873
+    },
+    {
+      "epoch": 21,
+      "train_masked_normalized_mse": 0.000991977558664892,
+      "validation_masked_normalized_mse": 0.007949186416464036
+    },
+    {
+      "epoch": 22,
+      "train_masked_normalized_mse": 0.0010464556268935561,
+      "validation_masked_normalized_mse": 0.00020112281571094484
+    },
+    {
+      "epoch": 23,
+      "train_masked_normalized_mse": 0.0005264302632344477,
+      "validation_masked_normalized_mse": 0.0004988154748998572
+    },
+    {
+      "epoch": 24,
+      "train_masked_normalized_mse": 0.0004497987709105566,
+      "validation_masked_normalized_mse": 0.00014441121188729812
+    },
+    {
+      "epoch": 25,
+      "train_masked_normalized_mse": 0.0012809640080426491,
+      "validation_masked_normalized_mse": 0.00026693632836569353
+    },
+    {
+      "epoch": 26,
+      "train_masked_normalized_mse": 0.0015923570940345462,
+      "validation_masked_normalized_mse": 0.000280257220833421
+    },
+    {
+      "epoch": 27,
+      "train_masked_normalized_mse": 0.0003445001244212368,
+      "validation_masked_normalized_mse": 0.00014466946786783884
+    },
+    {
+      "epoch": 28,
+      "train_masked_normalized_mse": 0.0002591020969653599,
+      "validation_masked_normalized_mse": 0.0008767047912287721
+    },
+    {
+      "epoch": 29,
+      "train_masked_normalized_mse": 0.0010567455512352111,
+      "validation_masked_normalized_mse": 0.0002820080959275175
+    },
+    {
+      "epoch": 30,
+      "train_masked_normalized_mse": 0.0005886612261438007,
+      "validation_masked_normalized_mse": 0.001323509864715242
+    },
+    {
+      "epoch": 31,
+      "train_masked_normalized_mse": 0.001602237628744939,
+      "validation_masked_normalized_mse": 0.00025635795128297576
+    },
+    {
+      "epoch": 32,
+      "train_masked_normalized_mse": 0.00012504354567279571,
+      "validation_masked_normalized_mse": 4.809785203792795e-05
+    },
+    {
+      "epoch": 33,
+      "train_masked_normalized_mse": 0.00015728770777554215,
+      "validation_masked_normalized_mse": 0.00013241986646351535
+    },
+    {
+      "epoch": 34,
+      "train_masked_normalized_mse": 0.00012630865586245256,
+      "validation_masked_normalized_mse": 8.023232742625352e-05
+    },
+    {
+      "epoch": 35,
+      "train_masked_normalized_mse": 0.0011287801142588541,
+      "validation_masked_normalized_mse": 0.0002594150052853625
+    },
+    {
+      "epoch": 36,
+      "train_masked_normalized_mse": 0.0004531175109521576,
+      "validation_masked_normalized_mse": 0.00011077945590153976
+    },
+    {
+      "epoch": 37,
+      "train_masked_normalized_mse": 0.0004922280245316833,
+      "validation_masked_normalized_mse": 0.00031511467446134904
+    },
+    {
+      "epoch": 38,
+      "train_masked_normalized_mse": 0.0003860213387486597,
+      "validation_masked_normalized_mse": 6.197702744723363e-05
+    },
+    {
+      "epoch": 39,
+      "train_masked_normalized_mse": 0.0007747298420085548,
+      "validation_masked_normalized_mse": 0.0001566618409815355
+    },
+    {
+      "epoch": 40,
+      "train_masked_normalized_mse": 0.0007733007297327673,
+      "validation_masked_normalized_mse": 0.0012038807227694789
+    },
+    {
+      "epoch": 41,
+      "train_masked_normalized_mse": 0.0007409827782986107,
+      "validation_masked_normalized_mse": 0.000743471903518384
+    },
+    {
+      "epoch": 42,
+      "train_masked_normalized_mse": 0.0010347843065134845,
+      "validation_masked_normalized_mse": 0.00016414041892236813
+    },
+    {
+      "epoch": 43,
+      "train_masked_normalized_mse": 0.00024557419672010855,
+      "validation_masked_normalized_mse": 0.00037003858097489276
+    },
+    {
+      "epoch": 44,
+      "train_masked_normalized_mse": 0.0010231162769265385,
+      "validation_masked_normalized_mse": 0.0005436208860841536
+    },
+    {
+      "epoch": 45,
+      "train_masked_normalized_mse": 0.00022457840684498423,
+      "validation_masked_normalized_mse": 7.119221495773314e-05
+    },
+    {
+      "epoch": 46,
+      "train_masked_normalized_mse": 0.0006624777919334062,
+      "validation_masked_normalized_mse": 0.0004615036277886154
+    },
+    {
+      "epoch": 47,
+      "train_masked_normalized_mse": 0.0004449279964740149,
+      "validation_masked_normalized_mse": 0.0013467282989634958
+    },
+    {
+      "epoch": 48,
+      "train_masked_normalized_mse": 0.0009450975005017185,
+      "validation_masked_normalized_mse": 0.0011176783233912012
+    },
+    {
+      "epoch": 49,
+      "train_masked_normalized_mse": 0.0006767486643741217,
+      "validation_masked_normalized_mse": 9.503336878641881e-05
+    },
+    {
+      "epoch": 50,
+      "train_masked_normalized_mse": 0.0001530127598251514,
+      "validation_masked_normalized_mse": 7.123225183578184e-05
+    },
+    {
+      "epoch": 51,
+      "train_masked_normalized_mse": 0.00011640696694565517,
+      "validation_masked_normalized_mse": 0.00012079896591490128
+    },
+    {
+      "epoch": 52,
+      "train_masked_normalized_mse": 0.00013126131172649198,
+      "validation_masked_normalized_mse": 0.00032580307142995987
+    }
+  ],
+  "physical_validation": "NOT_ESTABLISHED",
+  "notes": [
+    "Validation holds out complete vertical-length/frequency groups.",
+    "Labels are from an experimental thin-wire EFIE/MoM solver.",
+    "Rasterized current field is a grid representation, not a lossless mesh representation."
+  ]
+}

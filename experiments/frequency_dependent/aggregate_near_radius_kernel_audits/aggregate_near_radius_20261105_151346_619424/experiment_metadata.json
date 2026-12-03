@@ -1,0 +1,35 @@
+{
+  "experiment": "aggregate_near_radius_kernel_audit",
+  "timestamp": "20261105_151346_619424",
+  "solver_version": "adjacent-near-singular-pec-vector-v2",
+  "solver_sha256_before": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "frequency_hz": 1000000000.0,
+  "geometry_mm": {
+    "vertical": 60.0,
+    "horizontal": 25.0
+  },
+  "wire_radius_mm": 1.0,
+  "mesh_sizes_mm": [
+    0.8333333333333334,
+    0.625,
+    0.5
+  ],
+  "quadrature_order": 32,
+  "pec_image": true,
+  "image_scalar_sign": -1.0,
+  "excitation": "production point-node delta-gap, 1 V peak phasor",
+  "baseline": "production matrix, including PEC image; unchanged",
+  "diagnostic": "On copied full matrices only, replace selected direct nonadjacent centerline pair blocks with sqrt(R^2+a^2) radius-regularized blocks. PEC image blocks and all self/adjacent blocks remain unchanged.",
+  "limitations": [
+    "Radius regularization is a sensitivity experiment, not a validated physical correction.",
+    "The equivalent-radius thin-wire model is not a finite-width strip solver.",
+    "No independent full-wave or measured reference is available in this audit.",
+    "The experiment tests only direct nonadjacent pairs with centerline minimum distance below radius."
+  ],
+  "solver_sha256_after": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_unchanged": true,
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "pair_count_total": 443,
+  "all_results_finite": true
+}

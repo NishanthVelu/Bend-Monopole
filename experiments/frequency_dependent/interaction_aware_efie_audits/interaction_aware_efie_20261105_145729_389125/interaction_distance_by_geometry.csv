@@ -1,0 +1,5 @@
+mesh_case,interaction_type,geometry_class,count_lt_0.25mm,count_lt_0.5mm,count_lt_1mm,count_lt_2mm,minimum_distance_mm,median_distance_mm,pair_count
+uniform_1p25mm,direct_nonadjacent,same_arm_parallel,0,0,0,64,1.2499999999999942,15.000000000000002,1252
+uniform_1p25mm,direct_nonadjacent,across_bend,0,0,0,3,1.2499999999999942,32.715630820756,959
+uniform_1p25mm,image_nonadjacent,same_arm_parallel,0,0,0,0,2.5,63.75,1252
+uniform_1p25mm,image_nonadjacent,across_bend,0,0,0,0,60.0,90.34655499796327,959

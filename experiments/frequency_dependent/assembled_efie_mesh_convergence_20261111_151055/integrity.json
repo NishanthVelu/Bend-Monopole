@@ -1,0 +1,36 @@
+{
+  "solver_path": "physics\\thin_wire_mpiemom.py",
+  "solver_sha256_before": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_sha256_after": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "solver_unchanged": true,
+  "expected_solver_sha256": "cb6818e5680b7ec06ec92d0d853c9032f8a75e96408dc7883ca61c4b79cc2701",
+  "quadrature_order_primary": 64,
+  "q128_spot_check_requested": true,
+  "geometries_mm": [
+    [
+      60.0,
+      15.0
+    ],
+    [
+      60.0,
+      30.0
+    ]
+  ],
+  "mesh_sizes_mm": [
+    2.5,
+    1.25,
+    0.625
+  ],
+  "pec_states": [
+    false,
+    true
+  ],
+  "frequency_rule": "f = c / (4 * vertical_length)",
+  "feed_model": "existing point-node delta-gap; unchanged across meshes",
+  "wire_radius_mm": 1.0,
+  "case_count_success": 14,
+  "case_count_failed": 0,
+  "convergence_comparison_count": 8,
+  "scope": "assembled numerical mesh sensitivity; not independent physical validation",
+  "failures": []
+}

@@ -1,0 +1,48 @@
+{
+  "status": "EXPERIMENTAL_HELD_OUT_SOLVER_LABEL_AGREEMENT_ONLY_NOT_PHYSICAL_VALIDATION",
+  "validation_samples": 459,
+  "validation_vertical_lengths_mm": [
+    40.0,
+    50.0,
+    60.0,
+    70.0,
+    80.0,
+    90.0,
+    100.0,
+    110.0,
+    120.0
+  ],
+  "training_samples": 1632,
+  "excluded_by_quality_gate": 0,
+  "best_epoch": 74,
+  "best_validation_normalized_mse": 0.0027876216918230057,
+  "impedance_metrics": {
+    "resistance": {
+      "mae_ohm": 4.76081206295489,
+      "rmse_ohm": 10.832840019552004,
+      "mean_absolute_percentage_error_percent": 7.970726976658181,
+      "truth_mean_ohm": 125.58614016062957,
+      "truth_std_ohm": 200.5533299686647
+    },
+    "reactance": {
+      "mae_ohm": 3.145730336315731,
+      "rmse_ohm": 7.948113800191899,
+      "mean_absolute_percentage_error_percent": 3.230556023300791,
+      "truth_mean_ohm": 121.80426742771466,
+      "truth_std_ohm": 169.77108268183807
+    }
+  },
+  "dataset_sha256": "33bba07482e37b28f5be3c1e0f3500ebb1a3cd9152174878b1f476a3791ce21a",
+  "metadata_sha256": "43f2192c3a79825f4808d7434daf1d6ea220cc7be4dd2e45948b9584c5766421",
+  "base_current_checkpoint": "C:\\Users\\NIB8KOR\\WorkSpace\\PDE\\Bend_Monopole_PDE\\experiments\\frequency_cno_training\\run_expanded_001\\frequency_cno_best.pt",
+  "backbone_frozen": true,
+  "current_field_model_modified": false,
+  "physical_validation": "NOT_ESTABLISHED",
+  "notes": [
+    "The impedance head uses frozen latent features from the current-field CNO.",
+    "Only training-group impedance labels were used to fit the head.",
+    "Validation holds out complete vertical-length/frequency groups.",
+    "The reported targets are experimental EFIE/MoM solver labels, not measured antenna impedances.",
+    "The original current-field checkpoint is preserved unchanged."
+  ]
+}

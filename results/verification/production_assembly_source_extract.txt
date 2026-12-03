@@ -1,0 +1,571 @@
+﻿
+  physics\thin_wire_mpiemom.py:313:    if order < 
+2:
+  physics\thin_wire_mpiemom.py:314:        raise 
+ValueError("Quadrature order must be >= 2")
+  physics\thin_wire_mpiemom.py:315:    return 
+np.polynomial.legendre.leggauss(order)
+  physics\thin_wire_mpiemom.py:316:
+  physics\thin_wire_mpiemom.py:317:
+> physics\thin_wire_mpiemom.py:318:def 
+element_quadrature(
+  physics\thin_wire_mpiemom.py:319:    mesh: 
+ThinWireMesh,
+  physics\thin_wire_mpiemom.py:320:    
+element_index: int,
+  physics\thin_wire_mpiemom.py:321:    order: int,
+  physics\thin_wire_mpiemom.py:322:) -> 
+tuple[np.ndarray, np.ndarray, np.ndarray, 
+np.ndarray]:
+  physics\thin_wire_mpiemom.py:323:    """
+  physics\thin_wire_mpiemom.py:324:    Return 
+quadrature data for one element.
+  physics\thin_wire_mpiemom.py:325:
+  physics\thin_wire_mpiemom.py:326:    Returns:
+  physics\thin_wire_mpiemom.py:327:        
+points: (Q,3) Cartesian coordinates
+  physics\thin_wire_mpiemom.py:328:        
+weights: (Q,) ds weights
+  physics\thin_wire_mpiemom.py:329:        
+basis_left: (Q,) local hat basis value at left 
+node
+  physics\thin_wire_mpiemom.py:330:        
+basis_right: (Q,) local hat basis value at right 
+node
+  physics\thin_wire_mpiemom.py:352:    s_local = 
+u * e.length_m
+  physics\thin_wire_mpiemom.py:353:
+  physics\thin_wire_mpiemom.py:354:    return 
+points, weights, basis_left, basis_right, s_local
+  physics\thin_wire_mpiemom.py:355:
+  physics\thin_wire_mpiemom.py:356:
+> physics\thin_wire_mpiemom.py:357:def 
+green_regularized(
+  physics\thin_wire_mpiemom.py:358:    
+distance_m: np.ndarray,
+  physics\thin_wire_mpiemom.py:359:    *,
+  physics\thin_wire_mpiemom.py:360:    
+frequency_hz: float,
+  physics\thin_wire_mpiemom.py:361:    radius_m: 
+float,
+  physics\thin_wire_mpiemom.py:362:) -> 
+np.ndarray:
+  physics\thin_wire_mpiemom.py:363:    """
+  physics\thin_wire_mpiemom.py:364:    Ordinary 
+free-space Green function for non-self 
+interactions.
+  physics\thin_wire_mpiemom.py:365:
+  physics\thin_wire_mpiemom.py:366:    
+Same-element self interaction is handled 
+explicitly in the Galerkin
+  physics\thin_wire_mpiemom.py:367:    assembler 
+using the finite-radius kernel
+  physics\thin_wire_mpiemom.py:368:
+  physics\thin_wire_mpiemom.py:369:        R_eff 
+= sqrt((s - s')^2 + a^2).
+  physics\thin_wire_mpiemom.py:439:        return 
+points, weights, 1.0 - u, u
+  physics\thin_wire_mpiemom.py:440:
+  physics\thin_wire_mpiemom.py:441:    return 
+(*data(observation_element, obs_shared_at_start),
+  physics\thin_wire_mpiemom.py:442:            
+*data(source_element, src_shared_at_start))
+  physics\thin_wire_mpiemom.py:443:
+> physics\thin_wire_mpiemom.py:444:def 
+assemble_galerkin_matrix(
+  physics\thin_wire_mpiemom.py:445:    mesh: 
+ThinWireMesh,
+  physics\thin_wire_mpiemom.py:446:    *,
+  physics\thin_wire_mpiemom.py:447:    
+frequency_hz: float,
+  physics\thin_wire_mpiemom.py:448:    
+quadrature_order: int = 8,
+  physics\thin_wire_mpiemom.py:449:    
+include_pec_image: bool = False,
+> physics\thin_wire_mpiemom.py:450:    
+image_scalar_sign: float = -1.0,
+> physics\thin_wire_mpiemom.py:451:    
+image_vector_sign_vertical: float = +1.0,
+> physics\thin_wire_mpiemom.py:452:    
+image_vector_sign_horizontal: float = -1.0,
+  physics\thin_wire_mpiemom.py:453:) -> 
+np.ndarray:
+  physics\thin_wire_mpiemom.py:454:    """
+  physics\thin_wire_mpiemom.py:455:    Assemble 
+the mixed-potential Galerkin matrix.
+  physics\thin_wire_mpiemom.py:456:
+  physics\thin_wire_mpiemom.py:457:    Unknowns 
+are nodal current amplitudes for all nodes except 
+the open
+  physics\thin_wire_mpiemom.py:458:    endpoint. 
+The basis functions are standard piecewise-linear 
+hats.
+  physics\thin_wire_mpiemom.py:459:
+  physics\thin_wire_mpiemom.py:460:    For the 
+direct interaction:
+  physics\thin_wire_mpiemom.py:461:
+  physics\thin_wire_mpiemom.py:462:        Z = 
+j*k*eta * A
+  physics\thin_wire_mpiemom.py:463:            - 
+j*eta/k * Phi
+  physics\thin_wire_mpiemom.py:464:
+  physics\thin_wire_mpiemom.py:496:    for em in 
+mesh.elements:
+  physics\thin_wire_mpiemom.py:497:        # 
+Ordinary quadrature for the observation element. 
+Adjacent pairs
+  physics\thin_wire_mpiemom.py:498:        # 
+replace this locally with endpoint-clustered 
+quadrature.
+  physics\thin_wire_mpiemom.py:499:        xm, 
+wm, bm_left, bm_right, sm = qdata[em.index]
+  physics\thin_wire_mpiemom.py:500:
+> physics\thin_wire_mpiemom.py:501:        dphi_m 
+= {
+  physics\thin_wire_mpiemom.py:502:            
+em.start_node: -1.0 / em.length_m,
+  physics\thin_wire_mpiemom.py:503:            
+em.end_node: +1.0 / em.length_m,
+  physics\thin_wire_mpiemom.py:504:        }
+  physics\thin_wire_mpiemom.py:505:        tm = 
+np.array([em.tx, em.ty, em.tz])
+  physics\thin_wire_mpiemom.py:506:
+  physics\thin_wire_mpiemom.py:507:        for en 
+in mesh.elements:
+  physics\thin_wire_mpiemom.py:508:            
+is_self = em.index == en.index
+  physics\thin_wire_mpiemom.py:509:            
+is_adjacent = _is_adjacent(em, en)
+  physics\thin_wire_mpiemom.py:510:
+  physics\thin_wire_mpiemom.py:511:            if 
+is_adjacent:
+  physics\thin_wire_mpiemom.py:512:               
+ (
+  physics\thin_wire_mpiemom.py:513:               
+     xmo, wmo, bmo_left, bmo_right,
+  physics\thin_wire_mpiemom.py:530:            
+src_basis = [
+  physics\thin_wire_mpiemom.py:531:               
+ (en.start_node, bns_left),
+  physics\thin_wire_mpiemom.py:532:               
+ (en.end_node, bns_right),
+  physics\thin_wire_mpiemom.py:533:            ]
+  physics\thin_wire_mpiemom.py:534:
+> physics\thin_wire_mpiemom.py:535:            
+dphi_n = {
+  physics\thin_wire_mpiemom.py:536:               
+ en.start_node: -1.0 / en.length_m,
+  physics\thin_wire_mpiemom.py:537:               
+ en.end_node: +1.0 / en.length_m,
+  physics\thin_wire_mpiemom.py:538:            }
+  physics\thin_wire_mpiemom.py:539:            tn 
+= np.array([en.tx, en.ty, en.tz])
+  physics\thin_wire_mpiemom.py:540:
+  physics\thin_wire_mpiemom.py:541:            
+delta = xmo[:, None, :] - xns[None, :, :]
+  physics\thin_wire_mpiemom.py:542:            R 
+= np.linalg.norm(delta, axis=2)
+  physics\thin_wire_mpiemom.py:543:
+  physics\thin_wire_mpiemom.py:544:            if 
+is_self:
+  physics\thin_wire_mpiemom.py:545:               
+ # Same-element finite-radius regularization.
+  physics\thin_wire_mpiemom.py:546:               
+ ds = sm_pair[:, None] - sn_pair[None, :]
+  physics\thin_wire_mpiemom.py:547:               
+ R_kernel = np.sqrt(ds * ds + mesh.radius_m * 
+mesh.radius_m)
+  physics\thin_wire_mpiemom.py:586:
+  physics\thin_wire_mpiemom.py:587:               
+     A_integral = np.sum(
+  physics\thin_wire_mpiemom.py:588:               
+         W * phi_m[:, None] * phi_n[None, :] * 
+tangent_dot * G
+  physics\thin_wire_mpiemom.py:589:               
+     )
+  physics\thin_wire_mpiemom.py:590:               
+     phi_integral = np.sum(
+> physics\thin_wire_mpiemom.py:591:               
+         W * dphi_m[node_m] * dphi_n[node_n] * G
+  physics\thin_wire_mpiemom.py:592:               
+     )
+  physics\thin_wire_mpiemom.py:593:
+  physics\thin_wire_mpiemom.py:594:               
+     Z[col_m, col_n] += (
+  physics\thin_wire_mpiemom.py:595:               
+         1j * k * eta * A_integral
+  physics\thin_wire_mpiemom.py:596:               
+         - 1j * eta / k * phi_integral
+  physics\thin_wire_mpiemom.py:597:               
+     )
+  physics\thin_wire_mpiemom.py:598:
+  physics\thin_wire_mpiemom.py:599:               
+     if include_pec_image:
+  physics\thin_wire_mpiemom.py:600:               
+         # PEC image is deliberately unchanged 
+from the validated
+  physics\thin_wire_mpiemom.py:601:               
+         # baseline. Only the direct adjacent 
+interaction is
+  physics\thin_wire_mpiemom.py:602:               
+         # altered in this step.
+  physics\thin_wire_mpiemom.py:603:               
+         xn_img = xns.copy()
+  physics\thin_wire_mpiemom.py:604:               
+         xn_img[:, 1] *= -1.0
+> physics\thin_wire_mpiemom.py:605:               
+         delta_img = xmo[:, None, :] - 
+xn_img[None, :, :]
+> physics\thin_wire_mpiemom.py:606:               
+         R_img = np.linalg.norm(delta_img, axis=2)
+  physics\thin_wire_mpiemom.py:607:               
+         G_img = green_regularized(
+  physics\thin_wire_mpiemom.py:608:               
+             R_img,
+  physics\thin_wire_mpiemom.py:609:               
+             frequency_hz=frequency_hz,
+  physics\thin_wire_mpiemom.py:610:               
+             radius_m=mesh.radius_m,
+  physics\thin_wire_mpiemom.py:611:               
+         )
+  physics\thin_wire_mpiemom.py:612:
+  physics\thin_wire_mpiemom.py:613:               
+         if abs(tn[1]) >= abs(tn[0]):
+> physics\thin_wire_mpiemom.py:614:               
+             vector_sign = 
+image_vector_sign_vertical
+  physics\thin_wire_mpiemom.py:615:               
+         else:
+> physics\thin_wire_mpiemom.py:616:               
+             vector_sign = 
+image_vector_sign_horizontal
+  physics\thin_wire_mpiemom.py:617:
+> physics\thin_wire_mpiemom.py:618:               
+         A_img = np.sum(
+  physics\thin_wire_mpiemom.py:619:               
+             W * phi_m[:, None] * phi_n[None, :]
+  physics\thin_wire_mpiemom.py:620:               
+             * tangent_dot * G_img
+  physics\thin_wire_mpiemom.py:621:               
+         )
+> physics\thin_wire_mpiemom.py:622:               
+         phi_img = np.sum(
+> physics\thin_wire_mpiemom.py:623:               
+             W * dphi_m[node_m] * dphi_n[node_n] 
+* G_img
+  physics\thin_wire_mpiemom.py:624:               
+         )
+  physics\thin_wire_mpiemom.py:625:
+  physics\thin_wire_mpiemom.py:626:               
+         Z[col_m, col_n] += (
+> physics\thin_wire_mpiemom.py:627:               
+             1j * k * eta * vector_sign * A_img
+> physics\thin_wire_mpiemom.py:628:               
+             - 1j * eta / k * image_scalar_sign * 
+phi_img
+  physics\thin_wire_mpiemom.py:629:               
+         )
+  physics\thin_wire_mpiemom.py:630:
+  physics\thin_wire_mpiemom.py:631:    return Z
+  physics\thin_wire_mpiemom.py:632:
+  physics\thin_wire_mpiemom.py:633:
+> physics\thin_wire_mpiemom.py:634:def 
+delta_gap_excitation(
+  physics\thin_wire_mpiemom.py:635:    mesh: 
+ThinWireMesh,
+  physics\thin_wire_mpiemom.py:636:    *,
+  physics\thin_wire_mpiemom.py:637:    voltage_V: 
+complex = 1.0 + 0.0j,
+  physics\thin_wire_mpiemom.py:638:) -> 
+np.ndarray:
+  physics\thin_wire_mpiemom.py:639:    """
+  physics\thin_wire_mpiemom.py:640:    Delta-gap 
+drive at the feed node.
+  physics\thin_wire_mpiemom.py:641:
+  physics\thin_wire_mpiemom.py:642:    The 
+voltage is applied to the first current basis 
+coefficient.
+  physics\thin_wire_mpiemom.py:643:    For the 
+current project feed_node=0, this is the first 
+unknown.
+  physics\thin_wire_mpiemom.py:644:
+  physics\thin_wire_mpiemom.py:645:    This is a 
+numerical excitation convention. The input 
+impedance is
+  physics\thin_wire_mpiemom.py:646:    Z_in = V / 
+I_feed under this convention.
+  physics\thin_wire_mpiemom.py:654:    V = 
+np.zeros(len(unknown_nodes), dtype=complex)
+  physics\thin_wire_mpiemom.py:655:    
+V[node_to_col[mesh.feed_node]] = voltage_V
+  physics\thin_wire_mpiemom.py:656:    return V
+  physics\thin_wire_mpiemom.py:657:
+  physics\thin_wire_mpiemom.py:658:
+> physics\thin_wire_mpiemom.py:659:def solve_mom(
+  physics\thin_wire_mpiemom.py:660:    mesh: 
+ThinWireMesh,
+  physics\thin_wire_mpiemom.py:661:    *,
+  physics\thin_wire_mpiemom.py:662:    
+frequency_hz: float,
+  physics\thin_wire_mpiemom.py:663:    voltage_V: 
+complex = 1.0 + 0.0j,
+  physics\thin_wire_mpiemom.py:664:    
+quadrature_order: int = 8,
+  physics\thin_wire_mpiemom.py:665:    
+include_pec_image: bool = False,
+> physics\thin_wire_mpiemom.py:666:    
+image_scalar_sign: float = -1.0,
+  physics\thin_wire_mpiemom.py:667:) -> MoMResult:
+  physics\thin_wire_mpiemom.py:668:    
+"""Assemble and solve the thin-wire EFIE."""
+  physics\thin_wire_mpiemom.py:669:    Z = 
+assemble_galerkin_matrix(
+  physics\thin_wire_mpiemom.py:670:        mesh,
+  physics\thin_wire_mpiemom.py:671:        
+frequency_hz=frequency_hz,
+  physics\thin_wire_mpiemom.py:672:        
+quadrature_order=quadrature_order,
+  physics\thin_wire_mpiemom.py:673:        
+include_pec_image=include_pec_image,
+> physics\thin_wire_mpiemom.py:674:        
+image_scalar_sign=image_scalar_sign,
+  physics\thin_wire_mpiemom.py:675:    )
+  physics\thin_wire_mpiemom.py:676:
+  physics\thin_wire_mpiemom.py:677:    V = 
+delta_gap_excitation(mesh, voltage_V=voltage_V)
+  physics\thin_wire_mpiemom.py:678:
+  physics\thin_wire_mpiemom.py:679:    
+condition_number = float(np.linalg.cond(Z))
+  physics\thin_wire_mpiemom.py:680:
+  physics\thin_wire_mpiemom.py:681:    I = 
+np.linalg.solve(Z, V)
+  physics\thin_wire_mpiemom.py:682:
+  physics\thin_wire_mpiemom.py:683:    feed_col = 
+mesh.feed_node
+  physics\thin_wire_mpiemom.py:684:    if 
+feed_col >= mesh.open_end_node:
+  physics\thin_wire_mpiemom.py:685:        raise 
+ValueError("Feed node is outside the unknown set")
+  physics\thin_wire_mpiemom.py:686:
+  physics\thin_wire_mpiemom.py:852:    ):
+  physics\thin_wire_mpiemom.py:853:        return 
+"adjacent"
+  physics\thin_wire_mpiemom.py:854:    return 
+"nonadjacent"
+  physics\thin_wire_mpiemom.py:855:
+  physics\thin_wire_mpiemom.py:856:
+> physics\thin_wire_mpiemom.py:857:def 
+assemble_galerkin_matrix_with_diagnostics(
+  physics\thin_wire_mpiemom.py:858:    mesh: 
+ThinWireMesh,
+  physics\thin_wire_mpiemom.py:859:    *,
+  physics\thin_wire_mpiemom.py:860:    
+frequency_hz: float,
+  physics\thin_wire_mpiemom.py:861:    
+quadrature_order: int = 16,
+  physics\thin_wire_mpiemom.py:862:    
+include_pec_image: bool = True,
+> physics\thin_wire_mpiemom.py:863:    
+image_scalar_sign: float = -1.0,
+> physics\thin_wire_mpiemom.py:864:    
+image_vector_sign_vertical: float = +1.0,
+> physics\thin_wire_mpiemom.py:865:    
+image_vector_sign_horizontal: float = -1.0,
+  physics\thin_wire_mpiemom.py:866:) -> 
+tuple[np.ndarray, InteractionDiagnostics]:
+  physics\thin_wire_mpiemom.py:867:    
+"""Assemble the production matrix and track 
+interaction-category norms.
+  physics\thin_wire_mpiemom.py:868:
+  physics\thin_wire_mpiemom.py:869:    This 
+function mirrors ``assemble_galerkin_matrix`` 
+exactly for direct
+  physics\thin_wire_mpiemom.py:870:    and 
+PEC-image interactions, including the new 
+adjacent near-singular
+  physics\thin_wire_mpiemom.py:871:    
+quadrature. It exists only for 
+verification/diagnostics.
+  physics\thin_wire_mpiemom.py:872:    """
+  physics\thin_wire_mpiemom.py:873:    k = 
+wavenumber(frequency_hz)
+  physics\thin_wire_mpiemom.py:874:    eta = ETA0
+  physics\thin_wire_mpiemom.py:875:    
+unknown_nodes = list(range(mesh.open_end_node))
+  physics\thin_wire_mpiemom.py:876:    
+node_to_col = {node: col for col, node in 
+enumerate(unknown_nodes)}
+  physics\thin_wire_mpiemom.py:877:    n_unknown 
+= len(unknown_nodes)
+  physics\thin_wire_mpiemom.py:888:
+  physics\thin_wire_mpiemom.py:889:    qdata = 
+[element_quadrature(mesh, e.index, 
+quadrature_order) for e in mesh.elements]
+  physics\thin_wire_mpiemom.py:890:
+  physics\thin_wire_mpiemom.py:891:    for em in 
+mesh.elements:
+  physics\thin_wire_mpiemom.py:892:        xm, 
+wm, bm_left, bm_right, sm = qdata[em.index]
+> physics\thin_wire_mpiemom.py:893:        dphi_m 
+= {em.start_node: -1.0 / em.length_m, 
+em.end_node: +1.0 / em.length_m}
+  physics\thin_wire_mpiemom.py:894:        tm = 
+np.array([em.tx, em.ty, em.tz])
+  physics\thin_wire_mpiemom.py:895:
+  physics\thin_wire_mpiemom.py:896:        for en 
+in mesh.elements:
+  physics\thin_wire_mpiemom.py:897:            
+is_self = em.index == en.index
+  physics\thin_wire_mpiemom.py:898:            
+is_adjacent = _is_adjacent(em, en)
+  physics\thin_wire_mpiemom.py:899:            
+category = "self" if is_self else ("adjacent" if 
+is_adjacent else "nonadjacent")
+  physics\thin_wire_mpiemom.py:900:
+  physics\thin_wire_mpiemom.py:901:            if 
+is_adjacent:
+  physics\thin_wire_mpiemom.py:902:               
+ (xmo, wmo, bmo_left, bmo_right,
+  physics\thin_wire_mpiemom.py:903:               
+  xns, wns, bns_left, bns_right) = 
+_adjacent_pair_quadrature(
+  physics\thin_wire_mpiemom.py:904:               
+     mesh, em, en, base_order=quadrature_order
+  physics\thin_wire_mpiemom.py:905:               
+ )
+  physics\thin_wire_mpiemom.py:908:               
+ xmo, wmo, bmo_left, bmo_right, sm_pair = 
+qdata[em.index]
+  physics\thin_wire_mpiemom.py:909:               
+ xns, wns, bns_left, bns_right, sn_pair = 
+qdata[en.index]
+  physics\thin_wire_mpiemom.py:910:
+  physics\thin_wire_mpiemom.py:911:            
+src_basis = [(en.start_node, bns_left), 
+(en.end_node, bns_right)]
+  physics\thin_wire_mpiemom.py:912:            
+obs_basis = [(em.start_node, bmo_left), 
+(em.end_node, bmo_right)]
+> physics\thin_wire_mpiemom.py:913:            
+dphi_n = {en.start_node: -1.0 / en.length_m, 
+en.end_node: +1.0 / en.length_m}
+  physics\thin_wire_mpiemom.py:914:            tn 
+= np.array([en.tx, en.ty, en.tz])
+  physics\thin_wire_mpiemom.py:915:
+  physics\thin_wire_mpiemom.py:916:            R 
+= np.linalg.norm(xmo[:, None, :] - xns[None, :, 
+:], axis=2)
+  physics\thin_wire_mpiemom.py:917:            if 
+is_self:
+  physics\thin_wire_mpiemom.py:918:               
+ ds = sm_pair[:, None] - sn_pair[None, :]
+  physics\thin_wire_mpiemom.py:919:               
+ R_kernel = np.sqrt(ds * ds + mesh.radius_m * 
+mesh.radius_m)
+  physics\thin_wire_mpiemom.py:920:               
+ G = green_regularized(R_kernel, 
+frequency_hz=frequency_hz, radius_m=mesh.radius_m)
+  physics\thin_wire_mpiemom.py:921:            
+elif is_adjacent:
+  physics\thin_wire_mpiemom.py:922:               
+ R_kernel = np.sqrt(R * R + mesh.radius_m * 
+mesh.radius_m)
+  physics\thin_wire_mpiemom.py:923:               
+ G = green_regularized(R_kernel, 
+frequency_hz=frequency_hz, radius_m=mesh.radius_m)
+  physics\thin_wire_mpiemom.py:924:            
+else:
+  physics\thin_wire_mpiemom.py:925:               
+ G = green_regularized(R, 
+frequency_hz=frequency_hz, radius_m=mesh.radius_m)
+  physics\thin_wire_mpiemom.py:931:               
+ xn_img = xns.copy()
+  physics\thin_wire_mpiemom.py:932:               
+ xn_img[:, 1] *= -1.0
+  physics\thin_wire_mpiemom.py:933:               
+ R_img = np.linalg.norm(xmo[:, None, :] - 
+xn_img[None, :, :], axis=2)
+  physics\thin_wire_mpiemom.py:934:               
+ G_img = green_regularized(R_img, 
+frequency_hz=frequency_hz, radius_m=mesh.radius_m)
+  physics\thin_wire_mpiemom.py:935:               
+ vector_sign = (
+> physics\thin_wire_mpiemom.py:936:               
+     image_vector_sign_vertical
+  physics\thin_wire_mpiemom.py:937:               
+     if abs(tn[1]) >= abs(tn[0])
+> physics\thin_wire_mpiemom.py:938:               
+     else image_vector_sign_horizontal
+  physics\thin_wire_mpiemom.py:939:               
+ )
+  physics\thin_wire_mpiemom.py:940:
+  physics\thin_wire_mpiemom.py:941:            
+for node_m, phi_m in obs_basis:
+  physics\thin_wire_mpiemom.py:942:               
+ if node_m not in node_to_col:
+  physics\thin_wire_mpiemom.py:943:               
+     continue
+  physics\thin_wire_mpiemom.py:944:               
+ col_m = node_to_col[node_m]
+  physics\thin_wire_mpiemom.py:945:               
+ for node_n, phi_n in src_basis:
+  physics\thin_wire_mpiemom.py:946:               
+     if node_n not in node_to_col:
+  physics\thin_wire_mpiemom.py:947:               
+         continue
+  physics\thin_wire_mpiemom.py:948:               
+     col_n = node_to_col[node_n]
+  physics\thin_wire_mpiemom.py:949:
+  physics\thin_wire_mpiemom.py:950:               
+     A_integral = np.sum(W * phi_m[:, None] * 
+phi_n[None, :] * tangent_dot * G)
+> physics\thin_wire_mpiemom.py:951:               
+     phi_integral = np.sum(W * dphi_m[node_m] * 
+dphi_n[node_n] * G)
+  physics\thin_wire_mpiemom.py:952:               
+     direct = 1j * k * eta * A_integral - 1j * 
+eta / k * phi_integral
+  physics\thin_wire_mpiemom.py:953:               
+     Z[col_m, col_n] += direct
+  physics\thin_wire_mpiemom.py:954:               
+     
+category_matrices[f"direct_{category}"][col_m, 
+col_n] += direct
+  physics\thin_wire_mpiemom.py:955:
+  physics\thin_wire_mpiemom.py:956:               
+     if include_pec_image:
+> physics\thin_wire_mpiemom.py:957:               
+         A_img = np.sum(W * phi_m[:, None] * 
+phi_n[None, :] * tangent_dot * G_img)
+> physics\thin_wire_mpiemom.py:958:               
+         phi_img = np.sum(W * dphi_m[node_m] * 
+dphi_n[node_n] * G_img)
+> physics\thin_wire_mpiemom.py:959:               
+         image = 1j * k * eta * vector_sign * 
+A_img - 1j * eta / k * image_scalar_sign * phi_img
+  physics\thin_wire_mpiemom.py:960:               
+         Z[col_m, col_n] += image
+  physics\thin_wire_mpiemom.py:961:               
+         
+category_matrices[f"image_{category}"][col_m, 
+col_n] += image
+  physics\thin_wire_mpiemom.py:962:
+  physics\thin_wire_mpiemom.py:963:    
+direct_matrix = sum(
+  physics\thin_wire_mpiemom.py:964:        
+(category_matrices[k] for k in ("direct_self", 
+"direct_adjacent", "direct_nonadjacent")),
+  physics\thin_wire_mpiemom.py:965:        
+start=np.zeros_like(Z),
+  physics\thin_wire_mpiemom.py:966:    )
+  physics\thin_wire_mpiemom.py:967:    
+image_matrix = sum(
+  physics\thin_wire_mpiemom.py:968:        
+(category_matrices[k] for k in ("image_self", 
+"image_adjacent", "image_nonadjacent")),
+  physics\thin_wire_mpiemom.py:969:        
+start=np.zeros_like(Z),
+  physics\thin_wire_mpiemom.py:970:    )
+  physics\thin_wire_mpiemom.py:971:
+
+
